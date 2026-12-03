@@ -69,13 +69,13 @@
   "E09a": {
     "tinh_huong": "Đối chiếu công nợ cuối năm: Cát Tường ghi phải thu Đại An nhiều hơn số Đại An ghi phải trả 150. Nguyên nhân là ngày cuối năm Đại An đã chuyển tiền, nhưng Cát Tường chưa nhận được nên chưa ghi.",
     "vi_sao": "Hai bên phải khớp số thì mới bù trừ được. Không được bù trừ ép cho khớp: phải tìm nguyên nhân rồi điều chỉnh đúng bản chất. Ở đây tiền đã rời tài khoản Đại An nhưng chưa về tài khoản Cát Tường, tức là tiền đang chuyển.",
-    "cach_nghi": "Lập ma trận đối chiếu (WP 23300.T01), xác định chênh lệch và nguyên nhân. Điều chỉnh bên chưa ghi: Nợ 113 tiền đang chuyển, Có 136 phải thu của Cát Tường, số 150. Sau bước này hai bên khớp nhau.",
+    "cach_nghi": "Lập ma trận đối chiếu (WP 23300.T01), xác định chênh lệch và nguyên nhân. Điều chỉnh bên chưa ghi: Nợ 113 tiền đang chuyển, Có 131 phải thu khách hàng của Cát Tường, số 150. Sau bước này hai bên khớp nhau.",
     "neu_khong": "E09 sẽ để lại một khoản lệch 150 không có chủ; tiền của tập đoàn bị thiếu đúng khoản đang trên đường chuyển."
   },
   "E09": {
     "tinh_huong": "Cát Tường ghi phải thu Đại An, Đại An ghi phải trả Cát Tường cùng một khoản. Cộng ngang lại thì tập đoàn vừa có khoản phải thu vừa có khoản phải trả với chính mình.",
     "vi_sao": "Một tập đoàn không thể nợ chính nó. Hai khoản này phải triệt tiêu lẫn nhau để chỉ còn công nợ với bên ngoài.",
-    "cach_nghi": "Sau khi xử lý chênh lệch (E09a), số hai bên bằng nhau. Ghi Nợ 336 phải trả nội bộ, Có 136 phải thu nội bộ, cùng số tiền.",
+    "cach_nghi": "Sau khi xử lý chênh lệch (E09a), số hai bên bằng nhau. Loại trừ theo từng cặp tài khoản: Nợ 331 / Có 131 cho tiền mua bán hàng, Nợ 338 / Có 138 cho khoản chi hộ, mỗi cặp cùng số tiền.",
     "neu_khong": "Tổng tài sản và nợ phải trả cùng bị phóng to, làm sai các chỉ số thanh khoản."
   },
   "E10": {
