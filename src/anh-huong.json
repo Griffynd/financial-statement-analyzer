@@ -1029,5 +1029,64 @@
    }
   ],
   "ghi": "Cột cuối của bảng lưu chuyển: giá thanh toán trừ phần trả bằng trái phiếu, cổ phiếu hay tài sản, rồi trừ tiền của công ty con đi theo nó. Tài sản, nợ của công ty con mua hoặc bán trong kỳ không phải dòng tiền, nên phải loại khỏi số đầu kỳ trước khi tính biến động. Tập đoàn không bán TSCĐ mà bán công ty con, nên dòng thu thanh lý TSCĐ bằng 0."
+ },
+ "Lãi mua rẻ công ty liên kết": {
+  "bang": [
+   {
+    "ten": "Bảng cân đối",
+    "slide": "Ảnh hưởng tới bảng cân đối",
+    "cot": [
+     "Chỉ tiêu",
+     "Sổ riêng Đại An",
+     "Điều chỉnh",
+     "Hợp nhất"
+    ],
+    "dong": [
+     [
+      "Đầu tư vào công ty liên kết",
+      270,
+      75,
+      345
+     ],
+     [
+      "Lợi nhuận sau thuế chưa phân phối (phần năm nay)",
+      15,
+      75,
+      90
+     ]
+    ]
+   },
+   {
+    "ten": "Kết quả kinh doanh năm 2025",
+    "slide": "Ảnh hưởng tới kết quả kinh doanh",
+    "cot": [
+     "Chỉ tiêu",
+     "Sổ riêng Đại An",
+     "Điều chỉnh",
+     "Hợp nhất"
+    ],
+    "dong": [
+     [
+      "Doanh thu tài chính (cổ tức)",
+      15,
+      -15,
+      0
+     ],
+     [
+      "Phần lãi trong công ty liên kết",
+      "",
+      90,
+      90
+     ],
+     [
+      "Ảnh hưởng tới lợi nhuận",
+      15,
+      75,
+      90
+     ]
+    ]
+   }
+  ],
+  "ghi": "Lãi mua rẻ 30 cùng phần lãi 60 tạo thành dòng phần lãi liên kết 90. Cổ tức 15 chỉ làm giảm giá trị khoản đầu tư, không phải thu nhập. Giá trị cuối năm 345 bằng 30% tài sản thuần cuối năm của Lam Viên."
  }
 }

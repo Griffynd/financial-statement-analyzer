@@ -508,6 +508,19 @@ const LY_THUYET = {
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 72, 73; Phụ lục 3 Ví dụ 23.',
   },
+  'Lãi mua rẻ công ty liên kết': {
+    y: 'Khi giá mua khoản đầu tư vào công ty liên kết nhỏ hơn phần của nhà đầu tư trong giá trị hợp lý tài sản thuần, phần chênh là lãi mua rẻ.',
+    n: [
+      'Lãi mua rẻ = phần sở hữu × giá trị hợp lý tài sản thuần − giá phí, sau khi đã soát lại cách xác định cả hai.',
+      'Lãi mua rẻ được tính vào phần lãi trong công ty liên kết của kỳ mua và làm tăng giá trị khoản đầu tư, không ghi vào thu nhập khác.',
+      'Các năm sau, phần đã ghi nằm trong lũy kế đưa vào giá trị khoản đầu tư qua lợi nhuận chưa phân phối.',
+    ],
+    b: [
+      'Năm mua: Nợ 222 / Có Phần lãi trong công ty liên kết',
+      'Năm sau: Nợ 222 / Có 421',
+    ],
+    c: 'VAS 07; VAS 11 (đoạn 55); Thông tư 202/2014/TT-BTC (phương pháp vốn chủ).',
+  },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval
 // Sua boi Ngo Ba Hung - Ngay: 2026-11-16 (v46): khung ly thuyet gap duoc, giu trang thai khi chuyen bai
