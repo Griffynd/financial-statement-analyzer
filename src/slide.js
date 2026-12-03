@@ -8,6 +8,13 @@ let bo = S.bo[0], so = 0;
 const cau = s => esc(s).replace(/^(Câu \d+[.:])/, '<b>$1</b>').replace(/^(Căn cứ:)/, '<b>$1</b>');
 const veBT = e => `<div class="bt">${e.ten ? `<p class="bt-ten">${esc(e.ten)}</p>` : ''}
   ${e.no.map(v => `<p class="bt-no"><span>Nợ</span>${esc(v)}</p>`).join('')}${e.co.map(v => `<p class="bt-co"><span>Có</span>${esc(v)}</p>`).join('')}</div>`;
+// v53b 2026-12-03 (Ngo Ba Hung): cot toan so (bang anh huong BS, PL) can phai
+const laSo = o => /^[\d.,()–\s]*$/.test(o);
+function veBang(g) {
+  const so = g.cot.map((_, j) => j > 0 && g.dong.every(d => laSo(String(d[j]))));
+  const c = j => so[j] ? ' class="so"' : '';
+  return `<table${g.dong.length > 7 ? ' class="dai"' : ''}><thead><tr>${g.cot.map((h, j) => `<th${c(j)}>${esc(h)}</th>`).join('')}</tr></thead><tbody>${g.dong.map(d => `<tr>${d.map((o, j) => `<td${c(j)}>${esc(o)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
 function veSlide(s, i, n, b) {
   if (s.bia) return `<section class="slide bia">${b.so ? `<p class="bia-so" aria-hidden="true">${String(b.so).padStart(2, '0')}</p>` : ''}
     <h2>${esc(b.ten.replace(/^Bài \d+: /, ''))}</h2><p class="bia-phu">${esc(b.phu)}</p><p class="chan">Học hợp nhất báo cáo tài chính</p></section>`;
@@ -16,7 +23,7 @@ function veSlide(s, i, n, b) {
     + (s.buoc ? `<ol class="buoc">${s.buoc.map(x => `<li>${esc(x)}</li>`).join('')}</ol>` : '')
     + (s.y ? (chinh ? `<p class="y-chinh">${esc(s.y[0])}</p>` : `<ul>${s.y.map(y => `<li>${cau(y)}</li>`).join('')}</ul>`) : '')
     + (s.bt ? `<div class="bts">${s.bt.map(veBT).join('')}</div>` : '')
-    + (s.bang ? `<table><thead><tr>${s.bang.cot.map(c => `<th>${esc(c)}</th>`).join('')}</tr></thead><tbody>${s.bang.dong.map(d => `<tr>${d.map(o => `<td>${esc(o)}</td>`).join('')}</tr>`).join('')}</tbody></table>` : '')
+    + (s.bang ? veBang(s.bang) : '')
     + `</div><p class="chan"><span>${esc(b.ten)}</span><span>${i + 1} / ${n}</span></p></section>`;
 }
 const dsSlide = b => [{ bia: 1 }, ...b.slide];

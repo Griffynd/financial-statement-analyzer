@@ -16,6 +16,7 @@ def doc(ten):
 def build():
     du_lieu = json.loads(doc('du-lieu.json'))
     js = 'const D = ' + json.dumps(du_lieu, ensure_ascii=False) + ';\n' + doc('ly-thuyet.js') + doc('bai-hoc.js')  # v41: them ly thuyet co ban
+    js = 'const AH = ' + json.dumps(json.loads(doc('anh-huong.json')), ensure_ascii=False) + ';\n' + js  # v53b (Ngo Ba Hung): bang anh huong BS, PL bai Phu luc 3
     trang = doc('trang.html').replace('{{CSS}}', doc('giao-dien.css'), 1).replace('{{JS}}', js, 1)
     # Sua boi Ngo Ba Hung - Ngay: 2026-11-12 (v40): cong dang nhap cho ca hai trang
     # Script nho trong <head> an trang ngay tu dau neu chua dang nhap, tranh loe noi dung.
@@ -41,6 +42,7 @@ def slide_bai():
     bh = doc('bai-hoc.js')
     MCQ = json.loads(re.search(r'^const MCQ = (\{.*\});$', bh, re.M).group(1))
     ten_tk = {a['ma']: a['ten'] for a in json.loads(doc('du-lieu.json'))['tai_khoan']}
+    AH = json.loads(doc('anh-huong.json'))  # v53b
     ds, nhom = [], 'Phần cơ bản'
     for g, t in re.findall(r"^  \{ (?:g: '([^']*)', )?t: '([^']+)'", bh[bh.index('const LESSONS = ['):], re.M):
         nhom = g or nhom
@@ -53,6 +55,11 @@ def slide_bai():
             s.append({'t': 'Nguyên tắc' + (' (tiếp)' if i else ''), 'y': nt[i:i + k]})
         if x.get('b'):
             s.append({'t': 'Bút toán khung', 'bt': [but_toan(b, ten_tk) for b in x['b']]})
+        # Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v53b): them 2 slide bang anh huong BS, PL neu bai co
+        if t in AH:
+            for g in AH[t]['bang']:
+                s.append({'t': g['slide'], 'bang': {'cot': g['cot'], 'dong': [[o if j == 0 else so_vn(o) for j, o in enumerate(d)] for d in g['dong']]}})
+        #--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v53b) ---*
         q = MCQ.get(t, [])
         if q:
             s.append({'t': 'Tự kiểm tra', 'y': ['Câu %d. %s' % (i + 1, c['q']) for i, c in enumerate(q)]})
@@ -60,6 +67,14 @@ def slide_bai():
         s.append({'t': 'Căn cứ và học tiếp', 'y': ['Căn cứ: ' + x['c'], 'Học bài %d trên web để làm bài tập với số liệu của tập đoàn mẫu.' % n]})
         ds.append({'id': 'bai-%02d' % n, 'ten': 'Bài %d: %s' % (n, t), 'so': n, 'phu': nhom, 'slide': s})
     return ds
+
+
+def so_vn(o):
+    # v53b (Ngo Ba Hung): so kieu web - 54.200; 174,8; so am trong ngoac; o trong giu trong
+    if not isinstance(o, (int, float)):
+        return o
+    t = '{:,.1f}'.format(abs(o)).rstrip('0').rstrip('.').replace(',', ' ').replace('.', ',').replace(' ', '.')
+    return '(%s)' % t if o < 0 else ('–' if o == 0 else t)
 
 
 def but_toan(b, ten_tk):
