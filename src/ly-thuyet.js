@@ -65,7 +65,7 @@ const LY_THUYET = {
       'Ngân hàng con: tiền gửi của đơn vị trong tập đoàn bù trừ với tiền gửi của khách hàng, khoản ngân hàng cho đơn vị vay bù trừ với khoản vay của đơn vị; thu lãi của ngân hàng là doanh thu, chi lãi là giá vốn (WP 24400.T03).',
     ],
     b: [
-      'Bù trừ công nợ theo từng cặp tài khoản: Nợ 336 / Có 136, Nợ 331 / Có 131, Nợ 338 / Có 138',
+      'Bù trừ công nợ theo từng cặp tài khoản: Nợ 331 / Có 131, Nợ 338 / Có 138',
       'Bù trừ khoản vay: Nợ 341NB / Có 1283NB',
       'Loại lãi vay nội bộ: Nợ 515 / Có 635',
     ],
