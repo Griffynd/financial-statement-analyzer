@@ -115,7 +115,7 @@ const xongBai = i => {
   if (!i) return pl1Done();
   if (!YEARS.some(y => seen.has(seenKey(i, y)))) return false;
   const coBan = i <= LESSONS.findIndex(l => l.t === BASIC_LAST);
-  return (MCQ[LESSONS[i].t] || []).every((q, k) => (coBan && /2025/.test(q.q) && !chot) || mcqAns[i + '-' + k] === q.c);
+  return (MCQ[LESSONS[i].t] || []).every((q, k) => (coBan && /2025/.test(q.q) && year !== 2025) || mcqAns[i + '-' + k] === q.c);
 };
 function lkDauBai(main) {
   const t = LESSONS[lesson].t, nut = (i, ve, moTa) => {
@@ -1150,7 +1150,13 @@ function baoKhoa(nd, l) {
   document.querySelector('#main .bai-dau').insertAdjacentHTML('afterend', `<div class="bao-khoa" role="alert"><p>🔒 ${nd}</p>${nut}</div>`);
   document.querySelector('#main .bao-khoa').scrollIntoView({ block: 'center' });
 }
+// v67 (Ngo Ba Hung 2026-12-03): mo bai theo thu tu, bai i chi mo khi bai i-1 hoan thanh (dung het trac nghiem)
+const moBai = i => !i || xongBai(i - 1);
 const khoaBai = i => {
+  if (pl1Done()) {
+    const dau = LESSONS.findIndex((l, k) => k < i && !xongBai(k));
+    return baoKhoa(`Bài ${i + 1} đang khóa. Các bài mở theo thứ tự: hoàn thành bài ${dau + 1} "${LESSONS[dau].t}" (học bài và trả lời đúng hết câu trắc nghiệm${dau < 11 && year === 2025 ? ' năm 2025' : ''}) để mở bài tiếp theo.`, dau);
+  }
   const con = plKeys().filter(e => pl1[e] !== plRight(e)).length;
   baoKhoa(`Bài ${i + 1} đang khóa. Hoàn thành bài 1 "${LESSONS[0].t}" trước: phân loại đúng hết ${plKeys().length} công ty (còn ${con} công ty chưa đúng) để mở các bài từ bài 2 trở đi.`, 0);
 };
@@ -1166,9 +1172,9 @@ function render(focus) {
   const need = needKeys(), xong = need.filter(k => seen.has(k)).length;
   const nhom = nhomBai(), cua = nhom.find(g => g.bai.includes(lesson));
   const nutBai = i => {
-    const khoa = i && !pl1Done(), da = seen.has(seenKey(i, year)), dang = i === lesson;
+    const khoa = !moBai(i), da = seen.has(seenKey(i, year)), dang = i === lesson;
     const dau = khoa ? '🔒<span class="an">đang khóa</span>' : dang ? '●<span class="an">đang mở</span>' : da ? '✓<span class="an">đã học</span>' : '';
-    return `<button type="button" data-l="${i}" aria-current="${dang}"${khoa ? ' class="locked" aria-disabled="true" title="Phân loại xong ở bài 1 để mở"' : ''}><span class="dau" aria-hidden="${!dau}">${dau}</span><span>${i + 1}. ${LESSONS[i].t}</span></button>`;
+    return `<button type="button" data-l="${i}" aria-current="${dang}"${khoa ? ` class="locked" aria-disabled="true" title="Hoàn thành bài ${i} để mở"` : ''}><span class="dau" aria-hidden="${!dau}">${dau}</span><span>${i + 1}. ${LESSONS[i].t}</span></button>`;
   };
   document.getElementById('nav').innerHTML = `<div class="tien-do"><p>Tiến độ <span>${xong}/${need.length}</span></p><div class="vach" role="progressbar" aria-label="Tiến độ học" aria-valuemin="0" aria-valuemax="${need.length}" aria-valuenow="${xong}"><i style="width:${need.length ? xong / need.length * 100 : 0}%"></i></div></div>`
     + nhom.map(g => `<details class="nhom" data-nhom="${g.ten}" ${g === cua || nhomMo[g.ten] ? 'open' : ''}><summary><span class="ten">${g.ten}</span><span class="so">${g.bai.filter(i => seen.has(seenKey(i, year))).length}/${g.bai.length}</span></summary>${g.bai.map(nutBai).join('')}</details>`).join('')
@@ -1179,7 +1185,7 @@ function render(focus) {
   const main = document.getElementById('main');
   main.innerHTML = `<header class="bai-dau"><p class="bai-vi">Bài ${lesson + 1} trên ${LESSONS.length} · ${cua.ten}</p><h2 class="bai-ten">${LESSONS[lesson].t}</h2><button type="button" class="btn ghost nut-ghi" id="an-ghi" aria-pressed="${anGhi}">${anGhi ? '📝 Hiện ghi chú' : '📝 Ẩn ghi chú'}</button> <a class="btn ghost nut-ghi" href="slide.html#bai-${String(lesson + 1).padStart(2, '0')}" target="_blank" rel="noopener">🖥 Slide bài này</a></header>` /* v51 2026-12-03 (Ngo Ba Hung): link slide tung bai */ + yearBanner() + lyThuyet() + LESSONS[lesson].r() + mcqHtml() + noteHtml() + (lesson === LESSONS.length - 1 ? excelBox() : '') + `<div class="pager">
     <button class="btn ghost" data-l="${lesson - 1}" ${lesson ? '' : 'hidden'}>← Bài trước</button>
-    <button class="btn" data-l="${lesson + 1}" ${lesson < LESSONS.length - 1 ? '' : 'hidden'} ${lesson === 0 && !pl1Done() ? 'disabled' : ''}>${lesson === 0 && !pl1Done() ? 'Phân loại đúng hết để sang bài sau' : 'Bài sau →'}</button></div>`;
+    <button class="btn" data-l="${lesson + 1}" ${lesson < LESSONS.length - 1 ? '' : 'hidden'} ${!moBai(lesson + 1) ? 'disabled' : ''}>${lesson === 0 && !pl1Done() ? 'Phân loại đúng hết để sang bài sau' : !moBai(lesson + 1) ? 'Trả lời đúng hết trắc nghiệm để sang bài sau' : 'Bài sau →'}</button></div>`;
   // v46 (Ngo Ba Hung): the dau bai co tieu de trung ten bai thi an, tranh hai tieu de giong nhau
   const h2Dau = main.querySelector('.card > h2');
   if (h2Dau && h2Dau.textContent.trim() === LESSONS[lesson].t) h2Dau.hidden = true;
@@ -1209,8 +1215,8 @@ document.addEventListener('click', ev => {
   else if (t.dataset.chot) { chot = true; year = 2025; lesson = LESSONS.findIndex(l => l.t === 'Cộng ngang'); render(true); }
   else if (t.dataset.y) { if (t.getAttribute('aria-disabled') === 'true') return khoaNam(); year = +t.dataset.y; render(); } // v48 (Ngo Ba Hung)
   else if (t.dataset.pl) { pl1[t.dataset.pl] = t.dataset.plo; render(); saveProgress(); }
-  else if (t.dataset.lk !== undefined) { if (t.getAttribute('aria-disabled') === 'true') { t.closest('.lk-dau').querySelector('.lk-tb').textContent = t.title + '.'; return; } if (+t.dataset.lk > 0 && !pl1Done()) return khoaBai(+t.dataset.lk); lesson = +t.dataset.lk; render(true); } // v63 (Ngo Ba Hung)
-  else if (t.dataset.l !== undefined) { if (+t.dataset.l > 0 && !pl1Done()) return khoaBai(+t.dataset.l); lesson = +t.dataset.l; render(true); }
+  else if (t.dataset.lk !== undefined) { if (t.getAttribute('aria-disabled') === 'true') { t.closest('.lk-dau').querySelector('.lk-tb').textContent = t.title + '.'; return; } if (!moBai(+t.dataset.lk)) return khoaBai(+t.dataset.lk); lesson = +t.dataset.lk; render(true); } // v63 (Ngo Ba Hung)
+  else if (t.dataset.l !== undefined) { if (!moBai(+t.dataset.l)) return khoaBai(+t.dataset.l); lesson = +t.dataset.l; render(true); }
   else if (t.dataset.all) { entries().forEach(e => t.dataset.all === 'off' ? off.add(year + e.id) : off.delete(year + e.id)); render(); }
   else if (t.dataset.quiz) {
     quizDone.add(t.dataset.quiz);
@@ -1260,6 +1266,7 @@ document.addEventListener('click', ev => {
   mcqAns[id] = +b.dataset.o;
   document.getElementById('mcq-' + id).outerHTML = mcqOne(id, q);
   const m = document.getElementById('main'), lk = m.querySelector('.lk-dau'); if (lk) { lk.remove(); lkDauBai(m); } // v66: cap nhat khoa lien ket sau khi tra loi
+  if (xongBai(lesson)) { const y = scrollY; render(); scrollTo(0, y); } // v67: vua hoan thanh thi mo bai sau tren thanh ben va nut Bai sau
 });
 document.addEventListener('click', ev => {
   if (ev.target.id === 'reset') {
