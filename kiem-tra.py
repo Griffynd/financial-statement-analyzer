@@ -20,7 +20,7 @@ def git_files():
 
 def chu(f):
     p = os.path.join(ROOT, f)
-    if f.endswith('.xlsx'):
+    if f.endswith(('.xlsx', '.pptx')):  # v51 (Ngo Ba Hung): quet ca file slide
         z = zipfile.ZipFile(p)
         return '\n'.join(z.read(n).decode('utf-8', 'ignore') for n in z.namelist() if n.endswith('.xml'))
     if f.endswith(('.html', '.js', '.css', '.json', '.md', '.py', '.ps1', '.txt')):
