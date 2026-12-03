@@ -23,23 +23,45 @@ const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')
 // v56 (Ngo Ba Hung 2026-12-03): chi ro sheet trong file ung voi chi muc WP
 const WP_SHEET = { '23700.T02': 'sheet "T02 Phan loai": phân loại khoản đầu tư (công ty con, liên kết, khác)', '23700.T03': 'sheet "T03 Cong ty con": loại khoản đầu tư, tính LTTM và NCI ngày mua', '23700.T04': 'sheet "T04 Lien ket": phương pháp vốn chủ cho công ty liên kết', '23700.T09': 'sheet "T09 NCI": lợi ích cổ đông không kiểm soát trong kỳ', '23300.T01': 'sheet "T01 Ma tran": ma trận đối chiếu công nợ nội bộ', '23400.T01': 'sheet "T01 Lai chua TH": lãi chưa thực hiện trong hàng tồn kho', '24400.T01': 'sheet "T01 Vay noi bo": đối chiếu vay, cho vay nội bộ', '24400.T03': 'sheet "T03 Ngan hang TV": tiền gửi, cho vay với ngân hàng thành viên', '25100': 'sheet "Control component" và "AJE": vốn chủ sở hữu', '26010': 'sheet "AJE": doanh thu, giá vốn nội bộ', '26300': 'sheet "AJE": doanh thu, chi phí tài chính nội bộ', '23100': 'sheet "Summary": tiền và tương đương tiền' };
 const wpCho = ma => WP_SHEET[ma] || 'sheet "Summary" và "AJE"';
-const wpTag = ma => `<a class="wp" data-wp="${ma}" href="${wpUrl(ma)}" download title="Tải WP ${ma} (số kỳ ${year}); mở ${wpCho(ma)}">WP ${ma}</a>`;
+// v57 (Ngo Ba Hung 2026-12-03): bam ten WP mo xem sheet ngay tren web (du lieu wp/xem.json do tao-wp-xem.py sinh); nut ⬇ ben canh de tai file
+const wpTag = (ma, bt = '') => `<button type="button" class="wp" data-xem="${ma}" data-bt="${bt}" title="Xem ${wpCho(ma)} ngay trên web">WP ${ma}</button><a class="wp-tai" href="${wpUrl(ma)}" download title="Tải file WP ${ma.split('.')[0]} (số kỳ ${year})" aria-label="Tải file WP ${ma}">⬇</a>`;
+const wpData = {};
+async function xemWp(ma, bt) {
+  const goc = ma.split('.')[0], url = year === 2024 ? 'wp/2024/xem.json' : 'wp/xem.json';
+  let dl = document.getElementById('wp-xem');
+  if (!dl) { dl = document.createElement('dialog'); dl.id = 'wp-xem'; document.body.append(dl); dl.addEventListener('click', ev => { if (ev.target === dl || ev.target.closest('[data-dong]')) dl.close(); const tb = ev.target.closest('[data-tab]'); if (tb) veWp(dl, tb.dataset.tab); }); }
+  dl.innerHTML = '<p>Đang tải…</p>'; dl.showModal();
+  try { wpData[url] = wpData[url] || await (await fetch(url)).json(); } catch { dl.innerHTML = '<p>Không tải được dữ liệu WP.</p><button type="button" class="btn" data-dong>Đóng</button>'; return; }
+  const tep = wpData[url][goc], t = ma.split('.')[1];
+  dl.ctx = { ma, goc, bt, tep };
+  veWp(dl, (t && Object.keys(tep).find(k => k.startsWith(t + ' '))) || (bt ? 'AJE' : 'Summary'));
+}
+function veWp(dl, ten) {
+  const { ma, goc, bt, tep } = dl.ctx, fmt = v => v == null ? '' : typeof v === 'number' ? v.toLocaleString('vi-VN', { maximumFractionDigits: 2 }) : String(v);
+  const sang = r => bt && /^AJE/.test(ten) && (String(r[0]) === bt || String(r[0]).split('.')[0] === bt);
+  const rows = tep[ten] || [];
+  dl.innerHTML = `<div class="wp-xem-dau"><strong>WP ${goc} · số kỳ ${year}</strong><span><a class="btn ghost" href="${wpUrl(ma)}" download>⬇ Tải file</a> <button type="button" class="btn" data-dong>Đóng</button></span></div>
+  <div class="wp-tabs">${Object.keys(tep).map(k => `<button type="button" data-tab="${k}" aria-pressed="${k === ten}">${k}</button>`).join('')}</div>
+  ${bt && /^AJE/.test(ten) ? `<p class="small">Dòng tô màu là bút toán ${bt} của bài.</p>` : ''}
+  <div class="wp-bang"><table>${rows.map((r, i) => `<tr${sang(r) ? ' class="sang"' : ''}>${r.map(v => { const c = i < 3 && !r.some(x => typeof x === 'number') ? 'th' : 'td'; return `<${c}${typeof v === 'number' ? ' class="so"' : ''}>${fmt(v)}</${c}>`; }).join('')}</tr>`).join('')}</table></div>`;
+  dl.querySelector('tr.sang')?.scrollIntoView({ block: 'center' });
+}
 // v56: khung tai file o dau bai, gom moi WP bai co, ghi sheet va but toan tuong ung
 function wpDauBai(main) {
   const g = new Map();
-  main.querySelectorAll('a.wp[data-wp]').forEach(a => {
-    const ma = a.dataset.wp; if (!g.has(ma)) g.set(ma, new Set());
+  main.querySelectorAll('button.wp[data-xem]').forEach(a => {
+    const ma = a.dataset.xem; if (!g.has(ma)) g.set(ma, new Set());
     const h = a.closest('.entry h3'); const id = h && h.textContent.match(/^(E\d+)/); if (id) g.get(ma).add(id[1]);
   });
   if (!g.size) return;
   const d = document.createElement('div'); d.className = 'card wp-dau';
-  d.innerHTML = `<h3>📥 Hồ sơ làm việc mẫu của bài (số kỳ ${year})</h3><ul>${[...g].map(([ma, ids]) => `<li><a class="wp" href="${wpUrl(ma)}" download>Tải WP ${ma.split('.')[0]}</a> → mở ${wpCho(ma)}${ids.size ? `; ứng với bút toán ${[...ids].join(', ')} bên dưới (tìm mã này ở sheet "AJE")` : ''}.</li>`).join('')}</ul>`;
+  d.innerHTML = `<h3>📥 Hồ sơ làm việc mẫu của bài (số kỳ ${year})</h3><ul>${[...g].map(([ma, ids]) => `<li>${wpTag(ma, [...ids][0] || '')} → mở ${wpCho(ma)}${ids.size ? `; ứng với bút toán ${[...ids].join(', ')} bên dưới (tìm mã này ở sheet "AJE")` : ''}.</li>`).join('')}</ul>`;
   main.querySelector('.bai-dau').after(d);
 }
 //--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v55) ---*
 function entryHtml(e) {
   const rows = e.dong.map(l => `<tr><td class="l">${l.no ? 'Nợ' : 'Có'} ${l.tk} – ${accName[l.tk]}</td><td>${fmt(l.no)}</td><td>${fmt(l.co)}</td></tr>`).join('');
-  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp) : ''}</h3><p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
+  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp, e.id) : ''}</h3><p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
     <div class="scroll"><table><thead><tr><th class="l">Tài khoản</th><th>Nợ</th><th>Có</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 function entriesCard(ids) {
@@ -1078,6 +1100,7 @@ function render(focus) {
 document.addEventListener('click', ev => {
   const t = ev.target.closest('button');
   if (!t) return;
+  if (t.dataset.xem) return xemWp(t.dataset.xem, t.dataset.bt); // v57 (Ngo Ba Hung)
   if (t.dataset.xall) {
     xoff.clear();
     if (t.dataset.xall === 'off') XT.en.forEach(e => xoff.add(e.id));
