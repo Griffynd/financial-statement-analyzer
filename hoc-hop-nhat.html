@@ -1017,9 +1017,20 @@ const lv = e => D.linh_vuc ? ` <small class="lv">${D.linh_vuc[e]}</small>` : '';
 const entries = () => D.but_toan_hop_nhat[year];
 const pick = ids => entries().filter(e => idIn(e.id, ids));
 
+// Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v55): nhan WP bam de tai file WP mau trong thu muc wp/
+const WP_FILE = {
+  '00000': '00000 Danh muc WPs V2', 'RPT-001': 'RPT-001 Bang hop nhat tong V1',
+  '23100': '23100 Tiền và tương đương tiền V1', '23300': '23300 Bù trừ công nợ nội bộ V1', '23400': '23400 Hàng tồn kho V1',
+  '23700': '23700 Đầu tư, LTTM và NCI V1', '24400': '24400 Vay và ngân hàng thành viên V2', '25100': '25100 Vốn chủ sở hữu V1',
+  '26010': '26010 Doanh thu, giá vốn, chi phí V1', '26300': '26300 Doanh thu và chi phí tài chính V1'
+};
+// v55b: bo WP ky 2024 nam o wp/2024/, ten file deu la V1
+const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]].replace(/ V\d+$/, ' V1') + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
+const wpTag = ma => `<a class="wp" href="${wpUrl(ma)}" download title="Tải hồ sơ làm việc mẫu (WP) ${ma}, số kỳ ${year}">WP ${ma}</a>`;
+//--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v55) ---*
 function entryHtml(e) {
   const rows = e.dong.map(l => `<tr><td class="l">${l.no ? 'Nợ' : 'Có'} ${l.tk} – ${accName[l.tk]}</td><td>${fmt(l.no)}</td><td>${fmt(l.co)}</td></tr>`).join('');
-  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ` <span class="wp" title="Chỉ mục hồ sơ làm việc (WP)">WP ${e.wp}</span>` : ''}</h3><p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
+  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp) : ''}</h3><p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
     <div class="scroll"><table><thead><tr><th class="l">Tài khoản</th><th>Nợ</th><th>Có</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 function entriesCard(ids) {
@@ -1087,7 +1098,7 @@ function overview() {
     ${table(['Nội dung', ...YS.map(String)], [
       per('Doanh thu bán hàng nội bộ', y => entrySum(y, ['E05'])),
       per('Lãi chưa thực hiện trong tồn kho cuối năm', y => entrySum(y, ['E07'])),
-      per('Phải thu nội bộ cuối năm', y => D.cong_no_noi_bo[y].phai_thu_Charlie),
+      per('Phải thu nội bộ cuối năm', y => D.cong_no_noi_bo[y].phai_thu_Cat_Tuong),
       per('Chênh lệch công nợ nội bộ', y => D.cong_no_noi_bo[y].chenh_lech),
       per('Vay nội bộ', y => entrySum(y, ['E10'])),
       per('Lãi vay nội bộ', y => entrySum(y, ['E11'])),
@@ -1233,7 +1244,7 @@ const LESSONS = [
       <div class="flow"><strong>Bắt đầu từ đây.</strong><ol class="start-steps"><li>Học bài 1 đến bài 11 với năm 2024, năm đầu tiên sau ngày mua.</li><li>Ở bài 11, xem báo cáo cuối cùng rồi bấm chốt số 2024.</li><li>Học lại từ bài 2 với năm 2025: đầu kỳ chính là số vừa chốt, có thêm các bút toán mang sang.</li><li>Xong hai năm, học phần nâng cao và chuyên đề. Các bài đó dùng tình huống riêng, không phụ thuộc năm.</li></ol></div>
       <p>Hợp nhất là trình bày cả tập đoàn như <strong>một doanh nghiệp duy nhất</strong>. Mọi quan hệ bên trong tập đoàn phải được loại bỏ. Ngày mua của các khoản đầu tư là 31/12/2023.</p>
       ${pl1Done() ? groupTree() : plainTree()}</div>
-      ${pl1Done() ? overview() : plExercise()}<div class="card"><h3>Lộ trình</h3><p>Cộng ngang BCTC riêng → ghi bút toán hợp nhất → ra số hợp nhất → đối chiếu. Làm năm 2024 trước, chốt số rồi mang sang năm 2025. Đơn vị: triệu VND.</p></div>${excelBox()}` },
+      ${pl1Done() ? overview() : plExercise()}<div class="card"><h3>Lộ trình</h3><p>Cộng ngang BCTC riêng → ghi bút toán hợp nhất → ra số hợp nhất → đối chiếu. Làm năm 2024 trước, chốt số rồi mang sang năm 2025. Đơn vị: triệu VND.</p><p>Mỗi bút toán có nhãn WP là chỉ mục hồ sơ làm việc; bấm vào nhãn để tải file WP mẫu của năm đang học (${year}). Danh sách đủ các WP: <a href="${wpUrl('00000')}" download>danh mục WP</a>, bảng tổng <a href="${wpUrl('RPT-001')}" download>RPT-001</a>.</p></div>${excelBox()}` }, /* v55 (Ngo Ba Hung): link bo WP mau */
   { t: 'Cộng ngang', r: () => {
       const tb = D.tb[year];
       const rows = D.tai_khoan.filter(a => CONSOL.some(e => tb[e][a.ma])).map(a => [`${a.ma} – ${a.ten}`, ...CONSOL.map(e => tb[e][a.ma]), CONSOL.reduce((s, e) => s + tb[e][a.ma], 0)]);
@@ -1708,7 +1719,7 @@ function bankCard() {
     ${table(['Đối chiếu ' + year + ' (WP 24400.T03)', 'Bên đơn vị ghi', b + ' ghi', 'Chênh lệch'], [
       [short(g.ben_gui) + ' gửi tiền không kỳ hạn', g.so_du, g.so_du, 0], [short(v.ben_vay) + ' vay ' + b, v.so_du, v.so_du, 0],
       ['Lãi tiền gửi trong năm', g.lai, g.lai, 0], ['Lãi cho vay trong năm', v.lai, v.lai, 0]])}
-    ${box('Cách làm theo hồ sơ làm việc', '<ol><li>Đối chiếu từng đơn vị: số ngân hàng ghi (tiền gửi khách hàng, cho vay khách hàng) với số đơn vị ghi (tiền gửi, khoản vay). Lệch thì tìm nguyên nhân trước.</li><li>Bù trừ tiền gửi nội bộ với tiền gửi của khách hàng (E18), khoản cho vay với khoản vay (E19).</li><li>Loại thu nhập và chi phí lãi (E20, E21); nếu có lãi dự thu, dự trả cuối kỳ thì bù trừ tương tự.</li><li>Khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ.</li><li>Tiền gửi không kỳ hạn hoặc kỳ hạn từ 3 tháng trở xuống là tiền và tương đương tiền (WP 23100); dài hơn là đầu tư nắm giữ đến ngày đáo hạn.</li></ol>')}
+    ${box('Cách làm theo hồ sơ làm việc', '<ol><li>Đối chiếu từng đơn vị: số ngân hàng ghi (tiền gửi khách hàng, cho vay khách hàng) với số đơn vị ghi (tiền gửi, khoản vay). Lệch thì tìm nguyên nhân trước.</li><li>Bù trừ tiền gửi nội bộ với tiền gửi của khách hàng (E18), khoản cho vay với khoản vay (E19).</li><li>Loại thu nhập và chi phí lãi (E20, E21); nếu có lãi dự thu, dự trả cuối kỳ thì bù trừ tương tự.</li><li>Khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ.</li><li>Tiền gửi không kỳ hạn hoặc kỳ hạn từ 3 tháng trở xuống là tiền và tương đương tiền (' + wpTag('23100') + '); dài hơn là đầu tư nắm giữ đến ngày đáo hạn.</li></ol><p>Hồ sơ mẫu: ' + wpTag('24400.T03') + '</p>')}
     ${quiz('q-bank', 'Năm ' + year + ': tiền gửi của khách hàng trên sổ ' + b + ' là ' + fmt(-D.tb[year][nh.dv]['311TG']) + '. Trên hợp nhất còn bao nhiêu?', Math.round(-D.tb[year][nh.dv]['311TG'] - g.so_du), 'Trừ phần tiền gửi của ' + short(g.ben_gui) + ': ' + fmt(-D.tb[year][nh.dv]['311TG']) + ' − ' + fmt(g.so_du) + '.')}
     ${entriesCard(['E18', 'E19', 'E20', 'E21'])}</div>`;
 }
