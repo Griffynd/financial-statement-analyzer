@@ -1149,12 +1149,18 @@ const LK_BAI = {
   'Lãi mua rẻ công ty liên kết': [['Mua rẻ và mua nhiều lần', 'lãi mua rẻ khi mua công ty con'], ['Công ty liên kết', 'phương pháp vốn chủ']],
 };
 const idxBai = t => LESSONS.findIndex(l => l.t === t);
-const xongBai = i => YEARS.some(y => seen.has(seenKey(i, y)));
+// v66 (Ngo Ba Hung 2026-12-03): hoan thanh = da mo bai va tra loi dung het cau trac nghiem (bai 1: phan loai dung het); truoc day chi can mo bai la tinh xong
+const xongBai = i => {
+  if (!i) return pl1Done();
+  if (!YEARS.some(y => seen.has(seenKey(i, y)))) return false;
+  const coBan = i <= LESSONS.findIndex(l => l.t === BASIC_LAST);
+  return (MCQ[LESSONS[i].t] || []).every((q, k) => (coBan && /2025/.test(q.q) && !chot) || mcqAns[i + '-' + k] === q.c);
+};
 function lkDauBai(main) {
   const t = LESSONS[lesson].t, nut = (i, ve, moTa) => {
-    const mo = xongBai(ve) && xongBai(i); // v65 (Ngo Ba Hung 2026-12-03): bai dang mo luon tinh la da hoc, nen lien ket toi bai sau chi mo khi da hoc toi bai do
+    const mo = xongBai(ve) && xongBai(i); // v65/v66 (Ngo Ba Hung 2026-12-03): ca hai bai phai hoan thanh
     const can = xongBai(ve) ? i : ve;
-    return `<li><button type="button" class="lk-bai" data-lk="${i}" ${mo ? '' : `aria-disabled="true" title="Học đến bài ${can + 1} ${LESSONS[can].t} để mở liên kết"`}>${mo ? '' : '🔒 '}Bài ${i + 1}. ${LESSONS[i].t}</button> <span class="small">${moTa}</span></li>`;
+    return `<li><button type="button" class="lk-bai" data-lk="${i}" ${mo ? '' : `aria-disabled="true" title="Hoàn thành bài ${can + 1} ${LESSONS[can].t} (học bài và trả lời đúng hết câu trắc nghiệm) để mở liên kết"`}>${mo ? '' : '🔒 '}Bài ${i + 1}. ${LESSONS[i].t}</button> <span class="small">${moTa}</span></li>`;
   };
   const truoc = (LK_BAI[t] || []).map(([b, m]) => [idxBai(b), m]).filter(([i]) => i >= 0 && i < lesson);
   const sau = Object.entries(LK_BAI).flatMap(([s2, ds]) => ds.filter(([b]) => b === t).map(([, m]) => [idxBai(s2), m])).filter(([i]) => i > lesson);
@@ -2292,6 +2298,7 @@ document.addEventListener('click', ev => {
   const id = b.dataset.mcq, q = MCQ[LESSONS[lesson].t][+id.split('-')[1]];
   mcqAns[id] = +b.dataset.o;
   document.getElementById('mcq-' + id).outerHTML = mcqOne(id, q);
+  const m = document.getElementById('main'), lk = m.querySelector('.lk-dau'); if (lk) { lk.remove(); lkDauBai(m); } // v66: cap nhat khoa lien ket sau khi tra loi
 });
 document.addEventListener('click', ev => {
   if (ev.target.id === 'reset') {
