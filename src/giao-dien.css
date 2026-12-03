@@ -297,3 +297,11 @@ button.wp { border: 0; cursor: pointer; font-family: inherit; }
 .wp-bang tr.sang td { background: #fff3c4; font-weight: 700; } .wp-bang tr.sang td:first-child { box-shadow: inset 3px 0 #d99a00; } /* v58 */
 .dan-dat { margin: 8px 0 10px; padding: 10px 14px; border-left: 3px solid var(--thong); background: var(--thong-nhat); border-radius: var(--bo); font-size: .9375rem; } .dan-dat p { margin: 4px 0; } /* v59 (Ngo Ba Hung) */
 .lk-dau ul { margin: 4px 0 8px; padding-left: 20px; } .lk-dau li { margin: 4px 0; } .lk-bai { border: 1px solid var(--thong); background: var(--thong-nhat); color: var(--thong); border-radius: var(--bo); padding: 2px 10px; cursor: pointer; font: inherit; font-weight: 600; } .lk-bai[aria-disabled=true] { opacity: .55; cursor: not-allowed; } /* v63 (Ngo Ba Hung) */
+
+/* v71 (Ngo Ba Hung 2026-12-03): cay bai chia phan anh huong BS, PL final va nang cao */
+.nav-phan { margin: 10px 0 4px; padding: 4px 8px; font-size: .78rem; font-weight: 700; text-transform: uppercase; letter-spacing: .02em; color: var(--thong); border-left: 3px solid var(--thong); }
+.nav-phan.nc { border-left-color: #b26a00; color: #b26a00; }
+#nav small.rieng { display: block; font-size: .72rem; color: #b26a00; font-weight: 400; }
+.bai-final { margin: 4px 0 0; font-size: .85rem; padding: 4px 8px; border-radius: 6px; display: inline-block; }
+.bai-final.co { background: #e6f4ea; color: #1e6b34; }
+.bai-final.khong { background: #fff3e0; color: #8a4f00; }
