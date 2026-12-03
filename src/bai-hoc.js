@@ -113,8 +113,9 @@ const idxBai = t => LESSONS.findIndex(l => l.t === t);
 const xongBai = i => YEARS.some(y => seen.has(seenKey(i, y)));
 function lkDauBai(main) {
   const t = LESSONS[lesson].t, nut = (i, ve, moTa) => {
-    const mo = xongBai(ve);
-    return `<li><button type="button" class="lk-bai" data-lk="${i}" ${mo ? '' : `aria-disabled="true" title="Học xong bài ${ve + 1} ${LESSONS[ve].t} để mở liên kết"`}>${mo ? '' : '🔒 '}Bài ${i + 1}. ${LESSONS[i].t}</button> <span class="small">${moTa}</span></li>`;
+    const mo = xongBai(ve) && xongBai(i); // v65 (Ngo Ba Hung 2026-12-03): bai dang mo luon tinh la da hoc, nen lien ket toi bai sau chi mo khi da hoc toi bai do
+    const can = xongBai(ve) ? i : ve;
+    return `<li><button type="button" class="lk-bai" data-lk="${i}" ${mo ? '' : `aria-disabled="true" title="Học đến bài ${can + 1} ${LESSONS[can].t} để mở liên kết"`}>${mo ? '' : '🔒 '}Bài ${i + 1}. ${LESSONS[i].t}</button> <span class="small">${moTa}</span></li>`;
   };
   const truoc = (LK_BAI[t] || []).map(([b, m]) => [idxBai(b), m]).filter(([i]) => i >= 0 && i < lesson);
   const sau = Object.entries(LK_BAI).flatMap(([s2, ds]) => ds.filter(([b]) => b === t).map(([, m]) => [idxBai(s2), m])).filter(([i]) => i > lesson);
