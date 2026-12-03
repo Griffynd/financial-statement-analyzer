@@ -1,160 +1,691 @@
 {
-  "_ghi": "v59b (Ngo Ba Hung 2026-12-03): loi dan dat cho but toan trong cac bai tinh huong rieng. Khoa: ten bai > tieu de but toan. t = tinh huong, v = vi sao, c = cach ra but toan, n = neu bo sot.",
-  "Đầu tư và LTTM": {
-    "Ghi hết LTTM còn lại": {"t": "Công ty con không còn hoạt động liên tục, ví dụ sắp giải thể. LTTM gốc 1.000, đã phân bổ 600, trên hợp nhất còn 400.", "v": "LTTM là khoản trả cho khả năng sinh lời trong tương lai. Công ty con không còn hoạt động thì khả năng đó không còn, nên LTTM phải ghi hết vào chi phí ngay, không chờ phân bổ đủ 10 năm.", "c": "Phần còn lại = gốc − đã phân bổ = 1.000 − 600 = 400. Ghi Nợ 642 (chi phí kỳ này), Có 269 (xóa hết LTTM).", "n": "Bảng cân đối giữ một tài sản không còn giá trị; chi phí kỳ này thấp hơn thực tế."}
-  },
-  "Cổ tức nội bộ": {
-    "Công ty mẹ 100% vốn Nhà nước": {"t": "Công ty con trả cổ tức bằng cổ phiếu cho công ty mẹ 100% vốn Nhà nước. Theo quy định riêng, mẹ ghi 200 vào doanh thu tài chính và tăng giá trị khoản đầu tư.", "v": "Trên tập đoàn không có tiền hay tài sản nào đi vào: công ty con chỉ chuyển lợi nhuận thành vốn. Doanh thu 200 là doanh thu với chính mình, còn khoản đầu tư tăng 200 sẽ làm lệch bút toán loại trừ đầu tư.", "c": "Đảo đúng cái mẹ đã ghi: Nợ 515 (loại doanh thu), Có 221 (đưa khoản đầu tư về giá gốc ban đầu). Các năm sau doanh thu đó đã nằm trong lợi nhuận lũy kế, nên ghi Nợ 421 thay cho Nợ 515.", "n": "Lợi nhuận hợp nhất cao lên 200, và bút toán loại trừ đầu tư bị lệch đúng 200."}
-  },
-  "Phạm vi và tỷ lệ": {
-    "Đơn vị khác trong tập đoàn cũng góp vốn vào Liên Minh": {"t": "Cát Tường góp 90 vào Liên Minh và ghi là đầu tư khác (228), vì riêng Cát Tường không kiểm soát Liên Minh.", "v": "Gộp cả nhóm thì Liên Minh đã là công ty con của Đại An. Phần vốn Cát Tường góp là tiền trong nội bộ, không còn là khoản đầu tư ra bên ngoài. Trên hợp nhất, 100% tài sản của Liên Minh đã được cộng vào, và phần vốn không thuộc Đại An trực tiếp đang nằm trong NCI. Phần Cát Tường góp phải lấy ra khỏi NCI.", "c": "Bỏ khoản đầu tư khác: Có 228 số 90. Đối ứng giảm NCI: Nợ 429 số 90, vì phần đó không thuộc cổ đông ngoài tập đoàn.", "n": "Tập đoàn vừa có một khoản đầu tư khác vào chính công ty con của mình, vừa có NCI cao hơn thực tế."}
-  },
-  "Bảng tách chênh lệch đầu tư": {
-    "Chuyển phần vốn tăng của Đại An sang vốn khác": {"t": "Sau ngày mua, Cát Tường chia cổ tức bằng cổ phiếu 1.000: lợi nhuận sau ngày mua chuyển thành vốn góp (4111). Đại An chỉ ghi tăng số cổ phiếu, không ghi tăng giá trị đầu tư.", "v": "Bút toán loại trừ đầu tư được cố định theo vốn tại ngày mua. Phần vốn góp tăng thêm thực chất là lợi nhuận của tập đoàn sau ngày mua, không phải vốn đã mua. Để cột vốn góp vẫn khớp với số loại trừ, phần của Đại An phải chuyển về đúng bản chất.", "c": "Phần của Đại An = 70% × 1.000 = 700. Ghi Nợ 4111, Có 4118 vốn khác. Phần 30% của NCI đã nằm trong NCI theo từng thành phần vốn, nên không cần bút toán riêng.", "n": "Vốn góp hợp nhất còn sót 700 vốn của công ty con, còn lợi nhuận tập đoàn tạo ra sau ngày mua thì không thấy trên báo cáo."}
-  },
-  "Make up và Revert": {
-    "Phân loại lại": {"t": "Cát Tường nắm một công ty và ghi là đầu tư khác (228) theo giá gốc 100. Gộp cả tập đoàn thì đó là công ty liên kết.", "v": "Trên hợp nhất, khoản đầu tư phải nằm đúng chỉ tiêu theo phân loại của tập đoàn. Bước này mới chuyển tài khoản, chưa đổi giá trị.", "c": "Ghi Nợ 222, Có 228 đúng giá gốc 100.", "n": "Không có chỗ để ghi phương pháp vốn chủ ở bước sau; khoản đầu tư liên kết bị trình bày thành đầu tư khác."}
-    ,"Tính theo vốn chủ": {"t": "Sau khi chuyển sang 222, khoản đầu tư vẫn đang ở giá gốc. Từ ngày đầu tư, phần của Cát Tường trong lãi của công ty liên kết là 40 các năm trước và 20 năm nay.", "v": "Đây là bước Make up: bổ sung phương pháp vốn chủ mà đơn vị chưa làm. Khoản đầu tư do Cát Tường nắm, mà Cát Tường có 30% NCI, nên phần lãi các năm trước cũng phải chia cho NCI.", "c": "Tăng đầu tư 40 + 20 = 60 (Nợ 222). Lãi các năm trước 40: 70% = 28 vào 421, 30% = 12 vào NCI (429). Lãi năm nay 20 vào dòng Phần lãi liên kết; phần 6 của NCI sẽ nằm trong lợi nhuận của NCI năm nay.", "n": "Thiếu phần lãi liên kết; NCI không nhận phần lãi của mình."}
-    ,"Đảo vốn chủ của đơn vị": {"t": "Một đơn vị đã tự ghi khoản đầu tư theo vốn chủ và đã tăng giá trị 50: 30 của các năm trước, 20 năm nay. Nhưng trên tập đoàn khoản này là công ty con hoặc đầu tư khác.", "v": "Đây là bước Revert. Công ty con sẽ được hợp nhất từng dòng, còn đầu tư khác thì giữ ở giá gốc, nên phần vốn chủ đơn vị đã ghi phải đảo hết, nếu không lãi bị tính hai lần.", "c": "Đảo đúng từng phần: Nợ 421 số 30 (các năm trước), Nợ LK số 20 (năm nay); Có 222 số 50.", "n": "Lãi của đơn vị bị đầu tư được tính hai lần: một lần qua cộng từng dòng (nếu là con), một lần qua phần lãi liên kết."}
-  },
-  "Mua rẻ và mua nhiều lần": {
-    "Loại trừ đầu tư, ghi lãi mua rẻ": {"t": "Đại An trả 800 để mua toàn bộ một công ty có tài sản thuần theo giá trị hợp lý 1.000.", "v": "Giá phí thấp hơn phần tài sản thuần mua được nên không có LTTM mà có lãi mua rẻ. Theo VAS 11, sau khi đã soát lại giá trị hợp lý và giá phí mà vẫn còn chênh thì phần chênh ghi ngay vào kết quả kỳ mua.", "c": "Loại toàn bộ vốn của công ty con (Nợ 4111 số 1.000), loại khoản đầu tư (Có 221 số 800), phần chênh 200 ghi Có 711 thu nhập khác. Các kỳ sau, 200 này đã nằm trong lợi nhuận lũy kế nên ghi Có 421.", "n": "Bút toán không cân (Nợ 1.000, Có 800), hoặc bị ghi nhầm thành LTTM âm."}
-    ,"Chênh lệch từ giá gốc lên vốn chủ": {"t": "Trước đây Đại An đã nắm một phần công ty này như liên kết, trên sổ riêng ghi giá gốc 300. Theo vốn chủ, phần đó đã là 380. Nay Đại An mua thêm và đạt kiểm soát.", "v": "Khi đạt kiểm soát, phần đã nắm trước phải tính theo giá trị hợp lý. Bước 1 là đưa từ giá gốc lên giá trị theo vốn chủ, tức là ghi lại phần lãi liên kết các năm trước, nên đối ứng vào vốn chủ chứ không vào kết quả kinh doanh.", "c": "380 − 300 = 80. Ghi Nợ 221, Có 421.", "n": "LTTM tính sai vì phần đã nắm trước bị đánh giá thấp; lãi liên kết các năm trước bị mất."}
-    ,"Chênh lệch từ vốn chủ lên giá trị hợp lý": {"t": "Tại ngày đạt kiểm soát, giá trị hợp lý của phần đã nắm trước là 420, cao hơn 380 theo vốn chủ.", "v": "Bước 2: đánh giá lại phần cũ theo giá trị hợp lý. Phần tăng này là lãi phát sinh tại thời điểm đạt kiểm soát, nên ghi vào kết quả kinh doanh của kỳ đó.", "c": "420 − 380 = 40. Ghi Nợ 221, Có 515. Sau bước này, giá phí khoản đầu tư = giá trị hợp lý phần cũ + giá mua thêm, rồi mới tính LTTM.", "n": "LTTM bị tính thấp hơn, lãi đánh giá lại bị bỏ sót."}
-  },
-  "Vốn công ty con biến động": {
-    "Phần tăng lớn hơn vốn góp": {"t": "Công ty con phát hành thêm vốn, và cổ đông bên ngoài góp 100. Sau phát hành, phần NCI trong tài sản thuần chỉ tăng từ 400 lên 450.", "v": "Đây là giao dịch giữa các chủ sở hữu, không tạo lãi lỗ và không tạo LTTM. Cổ đông ngoài góp 100 nhưng chỉ được 50 tài sản thuần; 50 còn lại chuyển sang làm tăng phần của công ty mẹ.", "c": "Trên bảng cộng ngang, NCI đang được ghi theo tiền góp (100), trong khi đúng ra chỉ tăng 50. Ghi Nợ 429 số 50 (giảm NCI về đúng), Có 421 số 50 (phần của mẹ tăng).", "n": "NCI cao hơn phần tài sản thuần thật sự của cổ đông ngoài; phần của mẹ thấp hơn."}
-    ,"Phần của mẹ giảm": {"t": "Công ty con mua lại cổ phiếu quỹ từ cổ đông ngoài với giá cao hơn phần tài sản thuần của số cổ phiếu đó.", "v": "Tiền trả ra lấy từ tài sản chung của công ty con, nên phần của mẹ trong tài sản thuần bị giảm, dù tỷ lệ của mẹ tăng. Đây vẫn là giao dịch giữa các chủ sở hữu, không qua kết quả kinh doanh.", "c": "So phần của mẹ trong tài sản thuần trước và sau giao dịch, chênh 75. Ghi Nợ 421 (mẹ giảm), Có 429 (NCI tăng tương ứng). Các kỳ sau mang sang qua 421 lũy kế.", "n": "Vốn chủ của mẹ và NCI bị chia sai."}
-    ,"Trình bày là cổ phiếu quỹ": {"t": "Bảo Tín (con) mua cổ phiếu của Đại An (mẹ) với giá 100 và ghi là đầu tư góp vốn (228).", "v": "Với tập đoàn, đây là việc tập đoàn mua lại cổ phiếu của chính mình, tức cổ phiếu quỹ, không phải khoản đầu tư ra ngoài.", "c": "Ghi Nợ 419 (giảm vốn chủ), Có 228 số 100. Nếu mẹ không phải công ty cổ phần thì thuyết minh rõ đây là vốn góp do công ty con nắm.", "n": "Tài sản và vốn chủ hợp nhất cùng bị cao lên 100."}
-    ,"Tách cổ tức ưu đãi lũy kế chưa trả": {"t": "Công ty con có cổ phiếu ưu đãi do cổ đông ngoài nắm, cổ tức lũy kế. Các kỳ trước còn 40 cổ tức ưu đãi chưa trả.", "v": "Cổ đông ưu đãi được ưu tiên nhận phần này trước, nên 40 thuộc NCI dù chưa trả. Phải tách ra trước rồi mới chia phần còn lại theo cổ phiếu phổ thông.", "c": "Ghi Nợ 421 số 40, Có 429 số 40. Sau đó mới tính NCI phổ thông trên lợi nhuận còn lại.", "n": "Phần của mẹ bị cao hơn, NCI thấp hơn quyền thật của cổ đông ưu đãi."}
-    ,"Ước trích trên hợp nhất": {"t": "Công ty con chưa trích quỹ khen thưởng, phúc lợi nhưng chắc chắn sẽ trích 100 từ lợi nhuận năm nay.", "v": "Quỹ này là nghĩa vụ với người lao động, làm giảm lợi nhuận còn lại cho chủ sở hữu. Phần giảm đó do cả mẹ và NCI cùng chịu theo tỷ lệ sở hữu.", "c": "Chia 100 theo tỷ lệ 70:30. Ghi Nợ 421 số 70, Nợ 429 số 30; Có 353 số 100.", "n": "Thiếu một khoản phải trả; lợi nhuận chưa phân phối và NCI bị cao."}
-  },
-  "Đổi trạng thái": {
-    "Dừng hợp nhất, phần còn lại theo vốn chủ": {"t": "Đại An bán 60% Hoa Sen và chỉ còn giữ 40%: mất kiểm soát, Hoa Sen trở thành liên kết. Trên sổ riêng, lãi bán tính theo giá gốc. Lãi sau ngày mua của phần 60% (300) đã nằm trong hợp nhất các năm trước.", "v": "Lãi bán trên hợp nhất phải tính trên phần tài sản thuần đã bán, không theo giá gốc. Phần lãi 300 các năm trước đã được ghi một lần, nay lãi bán trên sổ riêng lại tính lại, nên phải giảm. Phần 40% còn lại phải tính theo vốn chủ: trên hợp nhất có giá trị 600 so với giá gốc 400.", "c": "Tăng đầu tư liên kết lên theo vốn chủ: Nợ 222 số 200. Giảm lãi bán bị tính trùng: Nợ 515 số 100. Đối ứng phần lãi các năm trước đã có: Có 421 số 300.", "n": "Lãi bán trên hợp nhất bị tính trùng; phần còn giữ bị ghi ở giá gốc."}
-    ,"Giảm NCI, chênh lệch vào 421": {"t": "Đại An mua thêm cổ phần của công ty con từ cổ đông ngoài, trả 180, trong khi phần NCI mua được chỉ là 150. Đại An vẫn kiểm soát như trước.", "v": "Không có thay đổi kiểm soát nên không tạo LTTM mới. Theo TT202 đây là giao dịch vốn chủ sở hữu: phần trả cao hơn đi thẳng vào lợi nhuận chưa phân phối.", "c": "Loại khoản đầu tư mua thêm (Có 221 số 180), giảm NCI (Nợ 429 số 150), chênh lệch 30 ghi Nợ 421.", "n": "Ghi nhầm thành LTTM mới, hoặc NCI vẫn giữ phần đã bán cho mẹ."}
-  },
-  "Chuyển giao trong tập đoàn": {
-    "Loại lãi của Cát Tường": {"t": "Cát Tường bán công ty con của mình cho Đại An với giá 650, giá gốc 500, và ghi lãi 150 trên sổ riêng.", "v": "Công ty đó vẫn nằm trong tập đoàn, chỉ đổi đơn vị nắm, nên tập đoàn không có lãi. Khoản đầu tư của Đại An đang ghi 650, cao hơn số gốc của tập đoàn 150.", "c": "Ghi Nợ 515 (loại lãi 150), Có 221 (đưa khoản đầu tư về 500). Các kỳ sau lãi này đã vào lũy kế nên ghi Nợ 421.", "n": "Lợi nhuận hợp nhất có khoản lãi với chính mình; LTTM tính sai."}
-    ,"Ghi lại phần sở hữu": {"t": "Trước đây công ty là con cấp 2 qua Cát Tường (Đại An nắm 70%), nên NCI của Cát Tường gián tiếp có phần ở đó. Nay Đại An nắm trực tiếp.", "v": "Tỷ lệ lợi ích của mẹ và NCI trong công ty đổi theo cơ cấu sở hữu mới, nên phần chia vốn chủ giữa mẹ và NCI phải tính lại. Theo số liệu bài, NCI tăng 15.", "c": "NCI tăng thì phần của mẹ giảm đúng số đó: Nợ 421, Có 429 số 15.", "n": "Vốn chủ của mẹ và NCI không phản ánh cơ cấu sở hữu mới."}
-  },
-  "Sáp nhập công ty con": {
-    "Đại An nhận tài sản thuần của Quế Lâm": {"t": "Quế Lâm là con 100% của Đại An, nay sáp nhập vào Đại An. Đại An nhận tài sản 1.800 và nợ 500, tài sản thuần 1.300, trong khi khoản đầu tư đang ghi 1.000.", "v": "Đây là sáp nhập dưới kiểm soát chung, nên ghi theo giá trị ghi sổ, không đánh giá lại và không tạo LTTM. Khoản đầu tư biến mất, thay bằng chính tài sản và nợ của Quế Lâm.", "c": "Nợ các tài sản 1.800; Có các khoản nợ 500; Có 221 số 1.000 (dừng ghi khoản đầu tư). Chênh 1.300 − 1.000 = 300 ghi Có 4118 vốn khác.", "n": "Trên sổ Đại An còn khoản đầu tư vào một công ty không còn tồn tại."}
-    ,"Kết chuyển hằng năm": {"t": "Sau sáp nhập, 4118 có số dư Có 300.", "v": "Bài chọn kết chuyển dần khoản chênh lệch này vào lợi nhuận chưa phân phối theo đường thẳng 10 năm.", "c": "300 / 10 = 30 mỗi năm. Ghi Nợ 4118, Có 421. Nếu giá phí lớn hơn tài sản thuần thì 4118 dư Nợ và bút toán đảo chiều.", "n": "Số dư 4118 giữ nguyên mãi, không theo cách đã chọn."}
-    ,"Loại công nợ giữa hai bên": {"t": "Quế Lâm còn nợ Đại An 200. Sau sáp nhập, phải thu và phải trả nằm trên cùng một sổ.", "v": "Một đơn vị không thể nợ chính mình.", "c": "Ghi Nợ 331, Có 131 số 200.", "n": "Tài sản và nợ phải trả cùng bị cao lên 200."}
-  },
-  "Thu chi khác chỉ tiêu": {
-    "Phí nhãn hiệu": {"t": "Đại An thu phí nhãn hiệu của Bảo Tín: Đại An ghi doanh thu 120, Bảo Tín ghi chi phí quản lý 120.", "v": "Thu chi nội bộ phải loại, nhưng loại đúng chỉ tiêu mỗi bên đã ghi. Bên mua ghi 642, không phải giá vốn.", "c": "Nợ 511 số 120, Có 642 số 120.", "n": "Nếu dùng loại trừ tự động Nợ 511 / Có 632, giá vốn bị giảm sai và chi phí quản lý còn thừa 120."}
-    ,"Sửa bút toán tự động": {"t": "Bút toán tự động đã ghi Có 632 số 80, nhưng bên mua lại ghi khoản này vào 642.", "v": "Giá vốn bị giảm sai, còn chi phí quản lý chưa được loại.", "c": "Đảo phần ghi sai và ghi đúng chỉ tiêu: Nợ 632 số 80, Có 642 số 80.", "n": "Tổng lợi nhuận không đổi nhưng giá vốn và chi phí quản lý đều sai, kéo theo biên lãi gộp sai."}
-    ,"Bút toán chung ghi vào 642 nhưng bên mua ghi 641": {"t": "Phí nhãn hiệu thường đi vào 642, nên bút toán chung đã Có 642. Nhưng một đơn vị lại ghi vào 641.", "v": "Phải loại đúng chỉ tiêu mà đơn vị đó đã ghi.", "c": "Chuyển 50 từ 641 sang 642: Nợ 642, Có 641.", "n": "Chi phí bán hàng còn thừa 50, chi phí quản lý bị loại thừa 50."}
-    ,"Thu nhập khác với chi phí bán hàng": {"t": "Cát Tường ghi thu nhập khác 30, Đông Hải ghi chi phí bán hàng 30 cho cùng một giao dịch.", "v": "Hai bên ghi khác chỉ tiêu, nên loại theo đúng từng bên.", "c": "Nợ 711 số 30, Có 641 số 30.", "n": "Thu nhập khác và chi phí bán hàng hợp nhất cùng bị cao."}
-    ,"Phí chỉ ghi ở một phía": {"t": "Đông Hải đã ghi chi phí 15 phải trả Đại An, nhưng Đại An chưa ghi doanh thu và phải thu.", "v": "Không thể loại trừ một cặp chỉ có một vế. Phải ghi bổ sung vế còn thiếu trước, rồi mới loại cả cặp.", "c": "Bước 1: ghi bổ sung cho Đại An: Nợ 136, Có 511 số 15. Bước 2: loại doanh thu với chi phí và phải thu với phải trả như bình thường.", "n": "Chi phí 15 và khoản phải trả còn lại trên hợp nhất như giao dịch với bên ngoài."}
-  },
-  "Dự phòng nội bộ": {
-    "Hoàn dự phòng phải thu nội bộ": {"t": "Đại An trích 100 dự phòng cho khoản phải thu Cát Tường, ghi vào chi phí quản lý.", "v": "Khoản phải thu nội bộ đã bị loại trừ, nên không còn gì để dự phòng. Tập đoàn không thể mất tiền vì chính mình.", "c": "Ghi Nợ 2293 (bỏ dự phòng), Có 642 (giảm chi phí) số 100.", "n": "Chi phí hợp nhất bị cao lên 100; dự phòng treo cho một khoản không tồn tại."}
-    ,"Thuế hoãn lại": {"t": "Sau khi hoàn dự phòng, lợi nhuận hợp nhất cao hơn lợi nhuận đơn vị đã dùng để tính thuế 100.", "v": "Đây là chênh lệch tạm thời chịu thuế, nên phải ghi thuế thu nhập hoãn lại phải trả.", "c": "100 × 20% = 20. Ghi Nợ 821, Có 347.", "n": "Chi phí thuế không khớp với lợi nhuận kế toán hợp nhất."}
-    ,"Hoàn dự phòng đầu tư vào công ty con": {"t": "Đại An trích 200 dự phòng tổn thất cho khoản đầu tư vào Bảo Tín, ghi vào chi phí tài chính.", "v": "Khoản đầu tư vào công ty con đã bị loại trừ. Lỗ của Bảo Tín đã nằm trong số liệu hợp nhất vì được cộng từng dòng, nên dự phòng sẽ tính trùng khoản lỗ đó.", "c": "Ghi Nợ 2292, Có 635 số 200.", "n": "Lỗ của công ty con bị ghi hai lần."}
-    ,"Thuế của khoản hoàn dự phòng đầu tư": {"t": "Hoàn dự phòng đầu tư làm lợi nhuận hợp nhất tăng 200 so với lợi nhuận đã tính thuế.", "v": "Nếu đây là chênh lệch tạm thời thì phải ghi thuế hoãn lại phải trả.", "c": "200 × 20% = 40. Ghi Nợ 821, Có 347.", "n": "Thiếu thuế hoãn lại phải trả."}
-    ,"Mang sang dự phòng phải thu": {"t": "Sang năm sau, dự phòng 100 vẫn còn trên sổ Đại An.", "v": "Bảng hợp nhất lập lại từ đầu. Khoản đã hoàn năm trước phải hoàn lại, nhưng ảnh hưởng lợi nhuận đã thuộc năm trước nên đi qua lợi nhuận chưa phân phối.", "c": "Ghi Nợ 2293, Có 421 số 100.", "n": "Dự phòng xuất hiện lại trên hợp nhất, số đầu kỳ không khớp năm trước."}
-    ,"Mang sang thuế": {"t": "Đi cùng việc mang sang dự phòng là thuế hoãn lại phải trả 20 đã ghi năm trước.", "v": "Thuế hoãn lại vẫn còn khi chênh lệch còn.", "c": "Ghi Nợ 421, Có 347 số 20.", "n": "Thiếu thuế hoãn lại phải trả đầu kỳ."}
-    ,"Loại số dư và khoản hoàn nhập": {"t": "Năm nay Đại An tự hoàn nhập 30 dự phòng (ghi giảm 642), số dư còn 70.", "v": "Khoản hoàn nhập 30 của đơn vị là lãi nội bộ vì trên hợp nhất đã hoàn từ năm trước, nên phải đảo. Số dư 70 còn lại vẫn phải loại.", "c": "Ghi lại số đã hoàn năm trước: Có 421 số 100. Loại số dư còn lại: Nợ 2293 số 70. Đảo khoản đơn vị hoàn nhập năm nay: Nợ 642 số 30.", "n": "Lợi nhuận năm nay có khoản lãi 30 đã được ghi từ năm trước."}
-    ,"Thuế đi kèm": {"t": "Thuế hoãn lại năm trước là 20; cuối năm nay chênh lệch còn 70, tức thuế còn 14.", "v": "Thuế hoãn lại phải khớp với chênh lệch còn lại.", "c": "Ghi lại số đầu kỳ: Nợ 421 số 20. Số dư cuối kỳ: Có 347 số 14. Phần giảm 6 ghi Có 821.", "n": "Thuế hoãn lại cuối kỳ không khớp với chênh lệch tạm thời."}
-  },
-  "Hàng thành TSCĐ, góp vốn, dự phòng hàng": {
-    "Loại doanh thu, giá vốn, lãi trong nguyên giá": {"t": "Công ty bán hàng tồn kho giá vốn 800 cho công ty khác trong tập đoàn với giá 1.000. Bên mua dùng làm TSCĐ, nguyên giá 1.000.", "v": "Với tập đoàn, đây là tự dùng hàng của mình làm tài sản. Không có doanh thu, và nguyên giá phải theo giá vốn của tập đoàn là 800.", "c": "Nợ 511 số 1.000; Có 632 số 800; phần lãi 200 trong nguyên giá ghi Có 211. Các kỳ sau ghi Nợ 421, Có 211 số 200.", "n": "Doanh thu và TSCĐ hợp nhất cùng cao; tập đoàn tự ghi lãi khi bán cho chính mình."}
-    ,"Giảm khấu hao": {"t": "Bên mua khấu hao TSCĐ trên nguyên giá 1.000 trong 5 năm, trong đó có phần khấu hao trên lãi nội bộ 200.", "v": "Nguyên giá trên hợp nhất chỉ là 800, nên khấu hao phải giảm tương ứng. Phần giảm này chính là phần lãi nội bộ được thực hiện dần qua thời gian sử dụng.", "c": "200 / 5 = 40 mỗi năm. Ghi Nợ 214, Có 642.", "n": "Chi phí khấu hao hợp nhất cao hơn thực tế."}
-    ,"Thuế hoãn lại": {"t": "Sau hai bút toán trên, giá trị TSCĐ trên hợp nhất thấp hơn cơ sở tính thuế (theo sổ bên mua) 200 − 40 = 160.", "v": "Đây là chênh lệch tạm thời được khấu trừ, nên phải ghi tài sản thuế hoãn lại.", "c": "160 × 20% = 32. Ghi Nợ 243, Có 821.", "n": "Thiếu tài sản thuế hoãn lại; chi phí thuế không khớp lợi nhuận hợp nhất."}
-    ,"Loại lãi góp vốn": {"t": "Công ty mẹ góp vốn vào công ty con bằng một tài sản, được đánh giá cao hơn giá trị ghi sổ 200, và mẹ ghi thu nhập khác 200.", "v": "Tài sản chỉ chuyển từ mẹ sang con trong cùng tập đoàn, nên lãi đánh giá lại là lãi nội bộ.", "c": "Ghi Nợ 711, Có 211 số 200. Khấu hao và thuế hoãn lại điều chỉnh tiếp như trường hợp hàng thành TSCĐ.", "n": "Tập đoàn ghi lãi từ việc chuyển tài sản cho chính mình."}
-    ,"Loại dự phòng": {"t": "Bên mua lập dự phòng giảm giá hàng mua nội bộ, vì giá thị trường thấp hơn giá mua. Nhưng giá mua đã gồm lãi nội bộ, đã bị loại trên hợp nhất.", "v": "Trên hợp nhất, hàng tồn kho đã ở giá gốc của tập đoàn. Chỉ được giữ phần dự phòng làm giá trị xuống dưới giá gốc đó. Ở trường hợp giá thị trường 90, phần dự phòng 10 vượt mức cần.", "c": "Ghi Nợ 2294, Có 632 số 10. Kỳ sau nếu hàng chưa bán và chưa hoàn nhập thì ghi Có 421.", "n": "Hàng tồn kho bị ghi giảm hai lần: một lần do loại lãi, một lần do dự phòng."}
-    ,"Loại doanh thu và chi phí bảo hành": {"t": "Một đơn vị trong tập đoàn bảo hành cho sản phẩm của đơn vị khác và thu phí 50; bên kia ghi chi phí bảo hành.", "v": "Thu chi bảo hành giữa hai đơn vị là nội bộ.", "c": "Ghi Nợ 511, Có 641 số 50 (công trình xây dựng thì Có 632). Bảo hành phát sinh kỳ sau kỳ lập dự phòng thì Có 421. Không ghi thuế hoãn lại.", "n": "Doanh thu và chi phí cùng bị cao."}
-  },
-  "Ngân hàng thành viên": {
-    "Tiền gửi của Đại An tại Khải Hoàn": {"t": "Đại An gửi 500 tại ngân hàng Khải Hoàn trong tập đoàn. Đại An ghi tiền gửi ngân hàng (112); Khải Hoàn ghi tiền gửi của khách hàng, chuyển sang mẫu chung là 311.", "v": "Với tập đoàn, đây là tiền nằm trong chính nó, không phải khoản phải trả cho khách hàng nào.", "c": "Ghi Nợ 311, Có 112 số 500. Nếu Đại An ghi 128 thì Có 128; nếu kỳ hạn dài thì Khải Hoàn ở 341.", "n": "Tiền và nợ phải trả hợp nhất cùng cao lên 500."}
-    ,"Khoản vay nội bộ": {"t": "Khải Hoàn cho các đơn vị trong tập đoàn vay 300 + 80.", "v": "Cho vay và đi vay trong cùng tập đoàn phải bù trừ, trừ khoản đồng tài trợ (chỉ bù phần Khải Hoàn giải ngân) và khoản đã bán nợ cho bên ngoài.", "c": "Ghi Nợ 341, Có 1283 số 380.", "n": "Nợ vay và cho vay cùng bị cao."}
-    ,"Lãi cho vay": {"t": "Khải Hoàn ghi thu lãi cho vay; bên vay ghi chi phí lãi 30.", "v": "Thu chi lãi nội bộ triệt tiêu nhau.", "c": "Ghi Nợ 515, Có 635 số 30. Nếu thu lãi của ngân hàng đã đưa vào doanh thu ở mẫu chung thì Nợ 511.", "n": "Thu nhập và chi phí tài chính cùng cao."}
-    ,"Lãi tiền gửi": {"t": "Đại An ghi thu lãi tiền gửi 25; Khải Hoàn ghi chi phí trả lãi.", "v": "Với ngân hàng, chi phí lãi là giá vốn hoạt động, không phải chi phí tài chính.", "c": "Ghi Nợ 515, Có 632 số 25.", "n": "Thu nhập tài chính và giá vốn cùng cao."}
-    ,"Lãi dự thu, dự trả": {"t": "Cuối kỳ có lãi nội bộ chưa trả 12: một bên ghi dự thu, bên kia ghi dự trả.", "v": "Số dư lãi nội bộ cũng là công nợ với chính mình, không chỉ có tiền gốc.", "c": "Ghi Nợ 335, Có 138 số 12.", "n": "Tài sản và nợ phải trả cùng cao."}
-  },
-  "Công trình và tài sản nội bộ": {
-    "Chi phí dở dang của nhà thầu": {"t": "Trường Sơn là nhà thầu nội bộ, đang có 200 chi phí dở dang (154) cho công trình mà chủ đầu tư là đơn vị trong tập đoàn.", "v": "Với tập đoàn, đây là tự xây dựng tài sản, nên chi phí dở dang là xây dựng cơ bản dở dang, không phải hàng tồn kho của nhà thầu.", "c": "Ghi Nợ 241, Có 154 số 200. Công trình cho bên ngoài thì giữ ở 154. Nếu chủ đầu tư đã trích trước hoặc ứng tiền thì một phần đối ứng là 335, 338.", "n": "Hàng tồn kho bị cao, xây dựng cơ bản dở dang bị thấp."}
-    ,"Doanh thu nội bộ và lãi trong XDCB": {"t": "Trường Sơn nghiệm thu công trình cho chủ đầu tư nội bộ với giá 1.000, biên lãi 10%. Chủ đầu tư ghi XDCB 1.000.", "v": "Tập đoàn không bán cho chính mình, nên không có doanh thu. Công trình phải theo giá gốc của tập đoàn là 900; lãi 100 là lãi chưa thực hiện.", "c": "Nợ 511 số 1.000; Có 632 số 900; Có 241 số 100.", "n": "Doanh thu và giá trị công trình hợp nhất cùng cao."}
-    ,"Thuế hoãn lại": {"t": "Giá trị công trình trên hợp nhất thấp hơn cơ sở tính thuế 100.", "v": "Đây là chênh lệch tạm thời được khấu trừ.", "c": "100 × 20% = 20. Ghi Nợ 243, Có 821.", "n": "Thiếu tài sản thuế hoãn lại."}
-    ,"Đại An cho Bảo Tín thuê tòa nhà": {"t": "Đại An ghi tòa nhà là bất động sản đầu tư (217), vì đang cho Bảo Tín thuê.", "v": "Trên tập đoàn, tòa nhà do chính tập đoàn sử dụng nên là TSCĐ, không phải bất động sản đầu tư.", "c": "Chuyển nguyên giá: Nợ 211, Có 217 số 800. Chuyển hao mòn: Nợ 2147, Có 2141 số 300. Doanh thu và chi phí thuê cũng phải loại.", "n": "Tài sản bị trình bày sai loại, sai chỉ tiêu trên bảng cân đối."}
-  },
-  "BCC có báo cáo riêng": {
-    "BT1: cộng BCC vào tập đoàn": {"t": "Phương Nam BCC giữa Cát Tường và Đông Hải có báo cáo riêng, không nằm trong cột của đơn vị nào.", "v": "Nếu không cộng vào, tài sản và nợ của BCC bị thiếu trên hợp nhất.", "c": "Cộng từng dòng tài sản (Nợ 111, 156, 131, 138, 133) và nợ (Có 331, 333, 335, 338) của BCC. Lợi nhuận đã chia hết nên tổng tài sản bằng tổng nợ.", "n": "Hợp nhất thiếu toàn bộ tài sản và nợ của BCC."}
-    ,"BT2: BCC phải trả Đông Hải": {"t": "BCC ghi phải trả Đông Hải 900 và lợi nhuận phải chia 13; Đông Hải ghi phải thu BCC 913.", "v": "Sau BT1, BCC là một phần của tập đoàn, nên công nợ với Đông Hải là nội bộ.", "c": "Ghi Nợ 331 số 900, Nợ 338 số 13; Có 138 số 913.", "n": "Phải thu và phải trả cùng cao."}
-    ,"BT3: BCC phải thu Đông Hải": {"t": "BCC ghi phải thu Đông Hải 140 và phải thu khác 60; Đông Hải ghi phải trả tương ứng.", "v": "Lý do như BT2, ở chiều ngược lại.", "c": "Ghi Nợ 331 số 140, Nợ 338 số 60; Có 131 số 140, Có 138 số 60.", "n": "Phải thu và phải trả cùng cao."}
-    ,"BT4: BCC phải trả Cát Tường": {"t": "Cát Tường ghi lợi nhuận được chia 8, còn BCC chỉ ghi 7.", "v": "Phải bù trừ, nhưng không được ép cho khớp. Phần lệch 1 phải để riêng và đưa vào danh sách chênh lệch cần tìm nguyên nhân.", "c": "Bù trừ các khoản khớp: Nợ 331 số 320, Có 131 số 320; Nợ 338 số 7, Có 138 số 8. Phần lệch 1 ghi Nợ 138 xử lý chênh lệch.", "n": "Chênh lệch bị che đi, không ai tìm nguyên nhân."}
-    ,"Loại lãi trong tồn kho": {"t": "BCC bán hàng cho đơn vị trong tập đoàn; cuối kỳ còn 50 đơn vị tồn, mua giá 16, giá vốn của BCC là 14.", "v": "Hàng chưa bán ra ngoài nên lãi là lãi chưa thực hiện.", "c": "50 × (16 − 14) = 100. Ghi Nợ 632, Có 156. Nếu dưới ngưỡng trọng yếu thì có thể chưa ghi, nhưng phải có phép tính và lý do.", "n": "Hàng tồn kho và lợi nhuận cùng cao."}
-    ,"Loại thu nhập được chia": {"t": "Các bên tham gia đã ghi thu nhập được chia từ BCC (8) và thuế tương ứng (2), trong khi kết quả của BCC đã được cộng vào ở BT1.", "v": "Nếu giữ lại, lợi nhuận của BCC bị tính hai lần.", "c": "Theo hồ sơ mẫu: Nợ 515 số 8, Nợ 821 số 2, Có 632 số 10. Đối ứng 632 là cách hiểu của bài, hồ sơ không giải thích.", "n": "Lợi nhuận hợp nhất cao hơn thực tế."}
-  },
-  "Bao tiêu và khí trả trước": {
-    "Chuyển phần giảm thừa từ 632 sang 242": {"t": "Bảo Tín bao tiêu khí của mỏ, trong đó Đại An có phần doanh thu. Phần đã trả nhưng chưa nhận khí được Bảo Tín treo ở chi phí trả trước 242. Loại trừ tự động theo doanh thu nội bộ lại giảm hết vào giá vốn.", "v": "Phần nội bộ còn treo ở 242 phải loại khỏi 242, không phải khỏi giá vốn. Chỉ loại theo tỷ lệ của Đại An trong doanh thu mỏ.", "c": "Phần của Đại An trong số dư 242 là 10. Ghi Nợ 632 (trả lại phần giảm thừa), Có 242.", "n": "Giá vốn bị giảm thừa, chi phí trả trước còn phần nội bộ."}
-    ,"Khi số dư tăng": {"t": "Sang năm sau, lũy kế phần nội bộ trong 242 cần loại là 62, đầu năm đã có 50.", "v": "Bảng hợp nhất lập lại từ đầu: phần năm trước đi qua 421, phần tăng năm nay vào giá vốn.", "c": "Nợ 421 số 50, Nợ 632 số 12; Có 242 số 62.", "n": "Chi phí trả trước và lợi nhuận đầu kỳ sai."}
-    ,"Khi số dư giảm": {"t": "Lũy kế cần loại chỉ còn 40, tức một phần khí đã nhận năm nay.", "v": "Phần năm trước vẫn đi qua 421; phần giảm 10 nghĩa là chi phí nội bộ năm nay giảm.", "c": "Nợ 421 số 50; Có 632 số 10; Có 242 số 40. Đây là phép tính suy ra từ nguyên tắc.", "n": "Giá vốn năm nay sai."}
-  },
-  "Chuyển đổi ngoại tệ": {
-    "Chuyển 20% chênh lệch sang NCI": {"t": "Hoàng Mai USD là con 80% của Đại An. Khi quy đổi báo cáo sang VND, dùng nhiều tỷ giá khác nhau nên phát sinh chênh lệch quy đổi 2.600, ghi ở 413.", "v": "Chênh lệch này thuộc vốn chủ của Hoàng Mai, nên chia cho cả mẹ và NCI theo tỷ lệ.", "c": "2.600 × 20% = 520. Ghi Nợ 413, Có 429. Phần còn lại ở 413 thuộc mẹ.", "n": "Phần của mẹ trong chênh lệch quy đổi bị cao, NCI thấp."}
-  },
-  "Qua nhà điều hành": {
-    "Loại doanh thu nội bộ qua nhà điều hành": {"t": "Trường Sơn bán dịch vụ cho Lam Sơn JOC, nhà điều hành ngoài tập đoàn. Tập đoàn có góp vốn vào dự án nên thực gánh một phần chi phí đó: phần nội bộ là 1.100 doanh thu.", "v": "Phần tập đoàn thực gánh là chi phí của chính mình. Một phần đã vào giá vốn, một phần còn nằm trên tài sản thăm dò, phát triển mỏ (246, 247) và có lãi chưa thực hiện.", "c": "Phần nội bộ = doanh thu × tỷ lệ thực gánh. Ghi Nợ 511 số 1.100; Có 632 số 1.040; Có 246, 247 số 60 (lãi nằm trên tài sản).", "n": "Doanh thu và tài sản mỏ hợp nhất cùng cao."}
-    ,"Đảo phần đã off thừa": {"t": "Loại trừ tự động đã loại hết doanh thu, kể cả phần bán cho bên ngoài (40).", "v": "Phần với bên ngoài là doanh thu thật của tập đoàn.", "c": "Ghi Nợ 632, Có 511 số 40.", "n": "Doanh thu hợp nhất bị thiếu."}
-  },
-  "Chuẩn hóa số liệu": {
-    "Đưa về chính sách mẹ": {"t": "Một đơn vị vốn hóa một khoản chi phí vào 242 (100), trong khi chính sách của mẹ ghi vào chi phí ngay.", "v": "Trên hợp nhất, mọi đơn vị phải dùng cùng chính sách kế toán với mẹ.", "c": "Phần thuộc năm nay vào giá vốn (Nợ 632 số 40), phần các năm trước vào lũy kế (Nợ 421 số 60); Có 242 số 100.", "n": "Số hợp nhất cộng các con số lập theo những chính sách khác nhau."}
-    ,"Thuế hoãn lại": {"t": "Chi phí trên hợp nhất tăng sau khi đưa về chính sách mẹ. Đơn vị đang có số dư 347 thuế hoãn lại phải trả liên quan.", "v": "Chi phí tăng thì thuế hoãn lại phải trả giảm.", "c": "Năm trước 50 × 20% + 10 × 50% = 15; năm nay 29 − 15 = 14. Ghi Nợ 347 số 29; Có 821 số 14; Có 421 số 15.", "n": "Thuế hoãn lại không khớp số liệu sau chuẩn hóa."}
-  },
-  "Thay đổi theo TT99": {
-    "Loại cổ tức nội bộ từ năm 2026": {"t": "Bảo Tín còn phải trả Đại An cổ tức 50. Năm 2025 khoản này ở 338; từ 2026 theo TT99, số dư đã chuyển sang 332.", "v": "Bút toán loại trừ phải đổi theo mã tài khoản mới, số tiền giữ nguyên.", "c": "Ghi Nợ 332, Có 138 số 50.", "n": "Bút toán ghi vào tài khoản cũ đã hết số dư, nên công nợ nội bộ không được loại."}
-  },
-  "Giá trị hợp lý khác ghi sổ": {
-    "Loại trừ đầu tư, ghi tăng TSCĐ": {"t": "A mua 80% B với giá 18.000. Tài sản thuần trên sổ B là 20.000, nhưng giá trị hợp lý là 21.000: TSCĐ cao hơn sổ sách 1.000.", "v": "LTTM và NCI phải tính trên giá trị hợp lý. Phần chênh 1.000 không có trên sổ của B nên phải ghi thẳng vào TSCĐ trên hợp nhất.", "c": "Phần của A: 80% × 21.000 = 16.800; LTTM = 18.000 − 16.800 = 1.200. Loại 80% vốn trên sổ (Nợ 4111, 421), Nợ 211 số 1.000, Nợ 269 số 1.200; Có 221 số 18.000; Có 429 số 200 (20% phần chênh lệch).", "n": "LTTM bị tính thừa 800; TSCĐ hợp nhất thấp hơn giá trị hợp lý."}
-    ,"Tách NCI phần trên sổ": {"t": "20% vốn chủ trên sổ B thuộc cổ đông ngoài.", "v": "Phần NCI ngày mua gồm phần trên sổ và phần chênh lệch giá trị hợp lý.", "c": "Ghi Nợ 4111 số 3.400, Nợ 421 số 600; Có 429 số 4.000. Kiểm tra: tổng NCI 200 + 4.000 = 4.200 = 20% × 21.000.", "n": "Vốn của B còn sót trên hợp nhất, NCI thiếu."}
-    ,"Khấu hao thêm": {"t": "Phần TSCĐ tăng 1.000 trên hợp nhất cũng phải khấu hao, nhưng B không ghi vì phần này không có trên sổ của B.", "v": "Khấu hao thêm làm giảm lợi nhuận hợp nhất.", "c": "Ghi Nợ 642, Có 214 số 200 mỗi năm. Năm sau, phần lũy kế ghi lại qua 421.", "n": "TSCĐ và lợi nhuận hợp nhất cùng cao."}
-    ,"NCI trong năm": {"t": "B lãi 1.400 trên sổ, nhưng trên hợp nhất phải trừ 200 khấu hao thêm.", "v": "NCI được tính trên lợi nhuận đã điều chỉnh theo giá trị hợp lý.", "c": "20% × (1.400 − 200) = 240. Ghi Nợ NCI – lãi của NCI, Có 429.", "n": "NCI được hưởng cả phần lãi không có thật."}
-  },
-  "Cổ tức trước ngày mua": {
-    "Loại trừ đầu tư": {"t": "Sau ngày mua, B chia lợi nhuận có từ trước ngày mua: một phần chuyển sang quỹ, một phần chia tiền. A nhận cổ tức và ghi giảm giá gốc đầu tư xuống 16.400.", "v": "A đã trả tiền cho phần lợi nhuận đó khi mua, nên nhận lại là thu hồi vốn, không phải thu nhập. Giá phí và phần tài sản thuần ngày mua cùng giảm, nên LTTM không đổi.", "c": "Lợi nhuận ngày mua giờ nằm ở quỹ, nên dòng Nợ 421 trong bút toán ngày mua thay bằng Nợ 418 số 800. Có 221 số 16.400 (giá phí sau khi giảm).", "n": "Bút toán loại trừ không khớp số dư hiện tại của B và A."}
-    ,"Tách NCI đầu kỳ": {"t": "Vốn và quỹ của B còn phần 20% thuộc NCI.", "v": "Như bút toán ngày mua nhưng theo thành phần vốn mới.", "c": "Ghi Nợ 4111 số 3.400, Nợ 418 số 200; Có 429 số 3.600. Cộng 200 phần chênh lệch và 240 lãi năm nay, NCI cuối năm là 4.040.", "n": "NCI thiếu."}
-    ,"Chuyển về giảm giá trị đầu tư": {"t": "A ghi nhầm cổ tức từ lợi nhuận trước ngày mua (1.600) vào doanh thu tài chính, khoản đầu tư vẫn ở giá cũ.", "v": "Khoản này là thu hồi vốn. Đúng nhất là sửa trên báo cáo riêng; nếu sổ đã khóa thì điều chỉnh khi hợp nhất.", "c": "Ghi Nợ 515, Có 221 số 1.600, để giá phí khớp 16.400.", "n": "Lợi nhuận hợp nhất cao lên, bút toán loại trừ lệch 1.600."}
-  },
-  "Bán TSCĐ cũ trong nội bộ": {
-    "Loại lãi bán, khôi phục nguyên giá và hao mòn": {"t": "Bên bán bán TSCĐ nguyên giá 2.000, đã hao mòn 1.000, cho đơn vị khác trong tập đoàn với giá 1.500. Bên bán ghi thu nhập 1.500, chi phí 1.000 (lãi 500). Bên mua ghi nguyên giá 1.500.", "v": "Tài sản không rời khỏi tập đoàn. Nguyên giá và hao mòn phải giữ như cũ, và tập đoàn không có lãi bán.", "c": "Loại thu chi: Nợ 711 số 1.500, Có 811 số 1.000. Đưa nguyên giá từ 1.500 về 2.000: Nợ 211 số 500. Ghi lại hao mòn cũ: Có 214 số 1.000.", "n": "TSCĐ hợp nhất sai cả nguyên giá lẫn hao mòn, và tập đoàn ghi lãi bán cho chính mình."}
-    ,"Giảm khấu hao": {"t": "Bên mua khấu hao trên 1.500 trong 5 năm còn lại, gồm cả 500 lãi.", "v": "Trên hợp nhất, giá trị còn lại là 1.000, nên khấu hao giảm đúng bằng phần lãi chia cho thời gian còn lại. Đó là phần lãi được thực hiện mỗi năm.", "c": "500 / 5 = 100. Ghi Nợ 214, Có 642.", "n": "Chi phí khấu hao cao hơn thực tế."}
-    ,"Thuế hoãn lại của lãi bị loại": {"t": "Bên bán đã nộp thuế trên lãi 500, nhưng trên hợp nhất lãi này bị loại.", "v": "Đây là chênh lệch tạm thời được khấu trừ.", "c": "500 × 25% = 125. Ghi Nợ 243, Có 8212.", "n": "Thiếu tài sản thuế hoãn lại."}
-    ,"Thuế hoãn lại của phần khấu hao giảm": {"t": "Mỗi năm, 100 lãi được thực hiện qua khấu hao.", "v": "Chênh lệch tạm thời giảm thì tài sản thuế hoãn lại giảm theo.", "c": "100 × 25% = 25. Ghi Nợ 8212, Có 243. Cuối năm tài sản thuế hoãn lại còn 100.", "n": "Tài sản thuế hoãn lại không giảm theo chênh lệch."}
-    ,"Nguyên giá và hao mòn": {"t": "Sang năm 20X7, bảng hợp nhất lập lại từ đầu.", "v": "Ghi lại bút toán năm 20X6, phần ảnh hưởng lợi nhuận đi qua 421.", "c": "Nợ 211 số 500, Nợ 421 số 500 (lãi đã loại năm trước); Có 214 số 1.000.", "n": "Nguyên giá và hao mòn đầu kỳ sai."}
-    ,"Khấu hao lũy kế và năm nay": {"t": "Đã có hai năm khấu hao giảm: 20X6 và 20X7.", "v": "Phần năm trước đi qua 421, phần năm nay vào chi phí.", "c": "Nợ 214 số 200; Có 421 số 100; Có 642 số 100.", "n": "Hao mòn và lợi nhuận sai."}
-    ,"Thuế hoãn lại": {"t": "Tài sản thuế hoãn lại cuối 20X6 là 100; năm 20X7 giảm thêm 25.", "v": "Ghi lại số đầu kỳ qua 421, rồi giảm theo phần khấu hao năm nay.", "c": "Gộp: Nợ 243 số 125, Nợ 8212 số 25; Có 421 số 100; Có 243 số 50. Số dư còn 75.", "n": "Thuế hoãn lại cuối kỳ sai."}
-  },
-  "Giao dịch với liên kết": {
-    "Loại phần lãi chưa thực hiện": {"t": "A (nhà đầu tư) bán hàng cho X (liên kết, A nắm 30%). X còn tồn một phần hàng chưa bán ra ngoài.", "v": "Với liên kết, chỉ loại phần lãi tương ứng tỷ lệ của nhà đầu tư; phần còn lại là giao dịch thật với các cổ đông khác của X.", "c": "Doanh thu và giá vốn cùng giảm theo 30% × 20%. Theo Phụ lục: Nợ 511 số 600; Có 632 số 360; phần lãi 240 Có 3387 doanh thu chưa thực hiện.", "n": "Tập đoàn ghi lãi trên phần bán cho chính mình (qua tỷ lệ sở hữu ở X)."}
-    ,"Thuế hoãn lại": {"t": "Lãi 240 bị hoãn trên hợp nhất nhưng A đã nộp thuế.", "v": "Đây là chênh lệch tạm thời được khấu trừ.", "c": "240 × 25% = 60. Ghi Nợ 243, Có 8212.", "n": "Thiếu tài sản thuế hoãn lại."}
-    ,"Năm 20X6, X bán nốt 30%": {"t": "X đã bán hết hàng ra ngoài.", "v": "Lãi bị hoãn năm trước nay đã thực hiện. Bảng hợp nhất lập lại từ đầu nên phải ghi lại phần năm trước qua 421 rồi ghi nhận vào năm nay.", "c": "Nợ 632 số 360, Nợ 421 số 240; Có 511 số 600. Kèm hoàn nhập thuế: Nợ 8212, Có 421 số 60.", "n": "Lợi nhuận năm nay thiếu phần lãi đã thực hiện."}
-    ,"Ghi phần lãi liên kết": {"t": "Trên sổ riêng, A ghi khoản đầu tư vào X theo giá gốc.", "v": "Hợp nhất phải áp dụng phương pháp vốn chủ.", "c": "Phần lãi của A trong lợi nhuận X là 800. Ghi Nợ 222, Có LK.", "n": "Thiếu lãi liên kết."}
-    ,"Loại lãi chưa thực hiện": {"t": "Bán ngược: X bán hàng cho A, A còn tồn hàng. Lợi nhuận X đã gồm lãi trên hàng đó.", "v": "Phần lãi của A trong khoản lãi này chưa thực hiện. Vì A không cộng từng dòng của X nên giảm thẳng vào phần lãi liên kết, không đụng doanh thu và giá vốn của A.", "c": "Ghi Nợ LK, Có 222 số 240. Năm 20X6: Nợ 421, Có LK số 240.", "n": "Phần lãi liên kết và khoản đầu tư cùng cao."}
-  },
-  "Cổ phiếu quỹ ở con và liên kết": {
-    "Giảm NCI theo số tiền trả": {"t": "Y (con của X) mua lại cổ phiếu quỹ từ cổ đông ngoài, trả 60.", "v": "Cổ đông ngoài nhận tiền và rời đi, nên NCI giảm đúng số tiền trả.", "c": "Ghi Nợ 429, Có 419 số 60.", "n": "NCI còn phần của cổ đông đã rời đi."}
-    ,"Phần của X giảm": {"t": "Sau khi mua cổ phiếu quỹ, tỷ lệ của X tăng nhưng tài sản thuần của Y giảm do tiền trả ra. Phần của X trong tài sản thuần giảm 21.", "v": "Giao dịch giữa các chủ sở hữu nên không qua kết quả kinh doanh; chênh lệch vào 421.", "c": "Ghi Nợ 421, Có 429 số 21.", "n": "Vốn chủ của mẹ và NCI chia sai."}
-    ,"Đưa khoản đầu tư lên vốn chủ": {"t": "Z là liên kết của X. Z mua cổ phiếu quỹ, làm tỷ lệ của X tăng lên trên 50%, và Z thành công ty con.", "v": "Bước 1 khi liên kết thành con: đưa khoản đầu tư từ giá gốc lên giá trị theo vốn chủ.", "c": "Phần chênh 9,2 tỷ. Ghi Nợ 221, Có 421.", "n": "Phần lãi liên kết lũy kế bị bỏ sót."}
-    ,"Đánh giá lại theo giá trị hợp lý": {"t": "Tại ngày đạt kiểm soát, giá trị hợp lý của phần cũ là 460 tỷ, giá trị theo vốn chủ là 285,2 tỷ.", "v": "Phần đã nắm trước phải đánh giá lại theo giá trị hợp lý; chênh lệch vào doanh thu tài chính.", "c": "460 − 285,2 = 174,8. Ghi Nợ 221, Có 515.", "n": "LTTM bị tính thấp, lãi đánh giá lại bị bỏ sót."}
-    ,"Loại trừ đầu tư vào Z": {"t": "Giá phí đã là 460 tỷ. Phần của X trong tài sản thuần của Z là 215.", "v": "Loại trừ như mua công ty con, dùng tỷ lệ trên cổ phiếu đang lưu hành (46/90).", "c": "Mỗi dòng vốn của Z × 46/90: Nợ 4111 số 102, Nợ 421 số 164, Có 419 số 51; LTTM 460 − 215 = 245 (Nợ 269); Có 221 số 460.", "n": "Khoản đầu tư bị tính trùng."}
-    ,"Tách NCI của Z": {"t": "44/90 vốn của Z thuộc cổ đông ngoài.", "v": "Phụ lục chỉ trình bày phần của X; phần NCI phải tách thêm.", "c": "Theo 44/90, làm tròn để cộng với phần của X đúng bằng số của Z: Nợ 4111 số 98, Nợ 421 số 156; Có 419 số 49; Có 429 số 205.", "n": "Vốn của Z còn sót trên hợp nhất."}
-    ,"NCI trong lãi năm 20X5 của Z": {"t": "Z lãi 110 tỷ trong năm.", "v": "Phần của cổ đông ngoài phải tách khỏi lợi nhuận của mẹ.", "c": "110 × 44/90 = 54. Ghi Nợ NCI – lãi của NCI, Có 429.", "n": "Lợi nhuận của mẹ cao hơn thực tế."}
-  },
-  "Cổ phiếu ưu đãi và NCI": {
-    "Tách NCI đầu kỳ": {"t": "Công ty con có cổ phiếu phổ thông và cổ phiếu ưu đãi (phân loại vốn chủ). Cổ đông ngoài nắm 40% cổ phiếu phổ thông và 75% cổ phiếu ưu đãi.", "v": "NCI phải tính riêng cho từng loại: mệnh giá ưu đãi theo tỷ lệ ưu đãi; thặng dư và lợi nhuận giữ lại theo tỷ lệ phổ thông.", "c": "Nợ 4111 phổ thông 40.000, Nợ 4111 ưu đãi 75.000, Nợ 4112 số 28.000, Nợ 421 số 8.800; Có 429 số 151.800.", "n": "NCI tính theo một tỷ lệ chung sẽ sai."}
-    ,"NCI trong năm": {"t": "Lợi nhuận năm của công ty con phải chia giữa mẹ và NCI.", "v": "Cổ tức ưu đãi trừ trước, phần còn lại mới chia theo tỷ lệ phổ thông.", "c": "Theo số liệu Phụ lục, NCI năm nay 71.000. Ghi Nợ NCI – lãi của NCI, Có 429.", "n": "Lợi nhuận của mẹ cao."}
-    ,"Cổ tức trả cho NCI": {"t": "Công ty con trả cổ tức ưu đãi 12.000 và cổ tức phổ thông 17.000.", "v": "Phần trả cho cổ đông ngoài làm giảm NCI; phần A nhận được loại như cổ tức nội bộ.", "c": "75% × 12.000 + 40% × 17.000 = 15.800. Ghi Nợ 429, Có 421.", "n": "NCI cao hơn thực tế."}
-  },
-  "Công ty con cấp 2": {
-    "Loại trừ đầu tư của cấp 1 vào cấp 2": {"t": "Công ty con cấp 1 mua 80% cấp 2 với giá 190.000. Vốn cấp 2 gồm vốn góp 100.000 và quỹ 80.000.", "v": "Khoản đầu tư của cấp 1 vào cấp 2 cũng là nội bộ, phải loại như loại trừ đầu tư thông thường.", "c": "80% × vốn 100.000 = 80.000; 80% × quỹ 80.000 = 64.000; LTTM 190.000 − 144.000 = 46.000. Có 221 số 190.000.", "n": "Khoản đầu tư bị tính trùng."}
-    ,"Tách NCI trực tiếp 20% ở cấp 2": {"t": "20% cấp 2 thuộc cổ đông ngoài trực tiếp.", "v": "Tách phần vốn của họ sang NCI.", "c": "Nợ 4111 số 20.000, Nợ 418 số 16.000; Có 429 số 36.000.", "n": "Vốn cấp 2 còn sót trên hợp nhất."}
-    ,"Bỏ phần LTTM của NCI ở cấp 1": {"t": "LTTM 46.000 do cấp 1 trả, mà cấp 1 có 30% NCI.", "v": "LTTM trên hợp nhất chỉ là phần của tập đoàn. Phần NCI ở cấp 1 đã gián tiếp gánh 30% khoản trả đó.", "c": "30% × 46.000 = 13.800. Ghi Nợ 429, Có 269. LTTM còn 32.200.", "n": "LTTM bị cao hơn phần thật của tập đoàn."}
-    ,"NCI trong lãi": {"t": "Cấp 1 lãi 2.800, cấp 2 lãi 2.100.", "v": "NCI gồm phần ở cấp 1 và phần ở cấp 2 (trực tiếp và gián tiếp).", "c": "Cấp 1: 10% × 2.800 = 280. Cấp 2: 37% × 2.100 = 777. Cộng 1.057: Nợ NCI – lãi của NCI, Có 429.", "n": "Lợi nhuận của mẹ cao."}
-    ,"Cổ tức cấp 1 và cấp 2": {"t": "Cấp 1 và cấp 2 đều chia cổ tức. Phần nội bộ 1.800 + 700, phần trả NCI 200 + 300.", "v": "Phần nội bộ loại khỏi thu nhập; phần trả NCI làm giảm NCI.", "c": "Nợ 515 số 2.500, Nợ 429 số 500; Có 421 số 3.000.", "n": "Thu nhập tài chính bị tính trùng."}
-    ,"Tính lại NCI ở cấp 1": {"t": "Lãi 2.800 của cấp 1 có 700 cổ tức từ cấp 2, vừa bị loại.", "v": "NCI cấp 1 đã được tính trên lãi gồm cả 700, nên phải giảm.", "c": "10% × 700 = 70. Ghi Nợ 429, Có NCI – lãi của NCI.", "n": "NCI cấp 1 được hưởng phần lãi đã bị loại."}
-    ,"Lãi chưa thực hiện": {"t": "Cấp 2 bán hàng nội bộ; bên mua còn tồn 30%, gồm hai lô có biên lãi 25% và 50%.", "v": "Loại doanh thu, giá vốn và lãi trong tồn kho. Bên bán là cấp 2 nên NCI chịu theo tỷ lệ NCI tại cấp 2.", "c": "600 × 30% × 25% = 45; 400 × 30% × 50% = 60. Nợ 511 số 1.000; Có 632 số 895; Có 156 số 105. NCI chịu 37% × 105 = 39.", "n": "Hàng tồn kho và lợi nhuận cùng cao."}
+ "_ghi": "v59b (Ngo Ba Hung 2026-12-03): loi dan dat cho but toan trong cac bai tinh huong rieng. Khoa: ten bai > tieu de but toan. t = tinh huong, v = vi sao, c = cach ra but toan, n = neu bo sot.",
+ "Đầu tư và LTTM": {
+  "Ghi hết LTTM còn lại": {
+   "t": "Công ty con không còn hoạt động liên tục, ví dụ sắp giải thể. LTTM gốc 1.000, đã phân bổ 600, trên hợp nhất còn 400.",
+   "v": "LTTM là khoản trả cho khả năng sinh lời trong tương lai. Công ty con không còn hoạt động thì khả năng đó không còn, nên LTTM phải ghi hết vào chi phí ngay, không chờ phân bổ đủ 10 năm.",
+   "c": "Phần còn lại = gốc − đã phân bổ = 1.000 − 600 = 400. Ghi Nợ 642 (chi phí kỳ này), Có 269 (xóa hết LTTM).",
+   "n": "Bảng cân đối giữ một tài sản không còn giá trị; chi phí kỳ này thấp hơn thực tế."
   }
+ },
+ "Cổ tức nội bộ": {
+  "Công ty mẹ 100% vốn Nhà nước": {
+   "t": "Công ty con trả cổ tức bằng cổ phiếu cho công ty mẹ 100% vốn Nhà nước. Theo quy định riêng, mẹ ghi 200 vào doanh thu tài chính và tăng giá trị khoản đầu tư.",
+   "v": "Trên tập đoàn không có tiền hay tài sản nào đi vào: công ty con chỉ chuyển lợi nhuận thành vốn. Doanh thu 200 là doanh thu với chính mình, còn khoản đầu tư tăng 200 sẽ làm lệch bút toán loại trừ đầu tư.",
+   "c": "Đảo đúng cái mẹ đã ghi: Nợ 515 (loại doanh thu), Có 221 (đưa khoản đầu tư về giá gốc ban đầu). Các năm sau doanh thu đó đã nằm trong lợi nhuận lũy kế, nên ghi Nợ 421 thay cho Nợ 515.",
+   "n": "Lợi nhuận hợp nhất cao lên 200, và bút toán loại trừ đầu tư bị lệch đúng 200."
+  }
+ },
+ "Phạm vi và tỷ lệ": {
+  "Đơn vị khác trong tập đoàn cũng góp vốn vào Liên Minh": {
+   "t": "Cát Tường góp 90 vào Liên Minh và ghi là đầu tư khác (228), vì riêng Cát Tường không kiểm soát Liên Minh.",
+   "v": "Gộp cả nhóm thì Liên Minh đã là công ty con của Đại An. Phần vốn Cát Tường góp là tiền trong nội bộ, không còn là khoản đầu tư ra bên ngoài. Trên hợp nhất, 100% tài sản của Liên Minh đã được cộng vào, và phần vốn không thuộc Đại An trực tiếp đang nằm trong NCI. Phần Cát Tường góp phải lấy ra khỏi NCI.",
+   "c": "Bỏ khoản đầu tư khác: Có 228 số 90. Đối ứng giảm NCI: Nợ 429 số 90, vì phần đó không thuộc cổ đông ngoài tập đoàn.",
+   "n": "Tập đoàn vừa có một khoản đầu tư khác vào chính công ty con của mình, vừa có NCI cao hơn thực tế."
+  }
+ },
+ "Bảng tách chênh lệch đầu tư": {
+  "Chuyển phần vốn tăng của Đại An sang vốn khác": {
+   "t": "Sau ngày mua, Cát Tường chia cổ tức bằng cổ phiếu 1.000: lợi nhuận sau ngày mua chuyển thành vốn góp (4111). Đại An chỉ ghi tăng số cổ phiếu, không ghi tăng giá trị đầu tư.",
+   "v": "Bút toán loại trừ đầu tư được cố định theo vốn tại ngày mua. Phần vốn góp tăng thêm thực chất là lợi nhuận của tập đoàn sau ngày mua, không phải vốn đã mua. Để cột vốn góp vẫn khớp với số loại trừ, phần của Đại An phải chuyển về đúng bản chất.",
+   "c": "Phần của Đại An = 70% × 1.000 = 700. Ghi Nợ 4111, Có 4118 vốn khác. Phần 30% của NCI đã nằm trong NCI theo từng thành phần vốn, nên không cần bút toán riêng.",
+   "n": "Vốn góp hợp nhất còn sót 700 vốn của công ty con, còn lợi nhuận tập đoàn tạo ra sau ngày mua thì không thấy trên báo cáo."
+  }
+ },
+ "Make up và Revert": {
+  "Phân loại lại": {
+   "t": "Cát Tường nắm một công ty và ghi là đầu tư khác (228) theo giá gốc 100. Gộp cả tập đoàn thì đó là công ty liên kết.",
+   "v": "Trên hợp nhất, khoản đầu tư phải nằm đúng chỉ tiêu theo phân loại của tập đoàn. Bước này mới chuyển tài khoản, chưa đổi giá trị.",
+   "c": "Ghi Nợ 222, Có 228 đúng giá gốc 100.",
+   "n": "Không có chỗ để ghi phương pháp vốn chủ ở bước sau; khoản đầu tư liên kết bị trình bày thành đầu tư khác."
+  },
+  "Tính theo vốn chủ": {
+   "t": "Sau khi chuyển sang 222, khoản đầu tư vẫn đang ở giá gốc. Từ ngày đầu tư, phần của Cát Tường trong lãi của công ty liên kết là 40 các năm trước và 20 năm nay.",
+   "v": "Đây là bước Make up: bổ sung phương pháp vốn chủ mà đơn vị chưa làm. Khoản đầu tư do Cát Tường nắm, mà Cát Tường có 30% NCI, nên phần lãi các năm trước cũng phải chia cho NCI.",
+   "c": "Tăng đầu tư 40 + 20 = 60 (Nợ 222). Lãi các năm trước 40: 70% = 28 vào 421, 30% = 12 vào NCI (429). Lãi năm nay 20 vào dòng Phần lãi liên kết; phần 6 của NCI sẽ nằm trong lợi nhuận của NCI năm nay.",
+   "n": "Thiếu phần lãi liên kết; NCI không nhận phần lãi của mình."
+  },
+  "Đảo vốn chủ của đơn vị": {
+   "t": "Một đơn vị đã tự ghi khoản đầu tư theo vốn chủ và đã tăng giá trị 50: 30 của các năm trước, 20 năm nay. Nhưng trên tập đoàn khoản này là công ty con hoặc đầu tư khác.",
+   "v": "Đây là bước Revert. Công ty con sẽ được hợp nhất từng dòng, còn đầu tư khác thì giữ ở giá gốc, nên phần vốn chủ đơn vị đã ghi phải đảo hết, nếu không lãi bị tính hai lần.",
+   "c": "Đảo đúng từng phần: Nợ 421 số 30 (các năm trước), Nợ LK số 20 (năm nay); Có 222 số 50.",
+   "n": "Lãi của đơn vị bị đầu tư được tính hai lần: một lần qua cộng từng dòng (nếu là con), một lần qua phần lãi liên kết."
+  }
+ },
+ "Mua rẻ và mua nhiều lần": {
+  "Loại trừ đầu tư, ghi lãi mua rẻ": {
+   "t": "Đại An trả 800 để mua toàn bộ một công ty có tài sản thuần theo giá trị hợp lý 1.000.",
+   "v": "Giá phí thấp hơn phần tài sản thuần mua được nên không có LTTM mà có lãi mua rẻ. Theo VAS 11, sau khi đã soát lại giá trị hợp lý và giá phí mà vẫn còn chênh thì phần chênh ghi ngay vào kết quả kỳ mua.",
+   "c": "Loại toàn bộ vốn của công ty con (Nợ 4111 số 1.000), loại khoản đầu tư (Có 221 số 800), phần chênh 200 ghi Có 711 thu nhập khác. Các kỳ sau, 200 này đã nằm trong lợi nhuận lũy kế nên ghi Có 421.",
+   "n": "Bút toán không cân (Nợ 1.000, Có 800), hoặc bị ghi nhầm thành LTTM âm."
+  },
+  "Chênh lệch từ giá gốc lên vốn chủ": {
+   "t": "Trước đây Đại An đã nắm một phần công ty này như liên kết, trên sổ riêng ghi giá gốc 300. Theo vốn chủ, phần đó đã là 380. Nay Đại An mua thêm và đạt kiểm soát.",
+   "v": "Khi đạt kiểm soát, phần đã nắm trước phải tính theo giá trị hợp lý. Bước 1 là đưa từ giá gốc lên giá trị theo vốn chủ, tức là ghi lại phần lãi liên kết các năm trước, nên đối ứng vào vốn chủ chứ không vào kết quả kinh doanh.",
+   "c": "380 − 300 = 80. Ghi Nợ 221, Có 421.",
+   "n": "LTTM tính sai vì phần đã nắm trước bị đánh giá thấp; lãi liên kết các năm trước bị mất."
+  },
+  "Chênh lệch từ vốn chủ lên giá trị hợp lý": {
+   "t": "Tại ngày đạt kiểm soát, giá trị hợp lý của phần đã nắm trước là 420, cao hơn 380 theo vốn chủ.",
+   "v": "Bước 2: đánh giá lại phần cũ theo giá trị hợp lý. Phần tăng này là lãi phát sinh tại thời điểm đạt kiểm soát, nên ghi vào kết quả kinh doanh của kỳ đó.",
+   "c": "420 − 380 = 40. Ghi Nợ 221, Có 515. Sau bước này, giá phí khoản đầu tư = giá trị hợp lý phần cũ + giá mua thêm, rồi mới tính LTTM.",
+   "n": "LTTM bị tính thấp hơn, lãi đánh giá lại bị bỏ sót."
+  }
+ },
+ "Vốn công ty con biến động": {
+  "Phần tăng lớn hơn vốn góp": {
+   "t": "Công ty con phát hành thêm vốn, và cổ đông bên ngoài góp 100. Sau phát hành, phần NCI trong tài sản thuần chỉ tăng từ 400 lên 450.",
+   "v": "Đây là giao dịch giữa các chủ sở hữu, không tạo lãi lỗ và không tạo LTTM. Cổ đông ngoài góp 100 nhưng chỉ được 50 tài sản thuần; 50 còn lại chuyển sang làm tăng phần của công ty mẹ.",
+   "c": "Trên bảng cộng ngang, NCI đang được ghi theo tiền góp (100), trong khi đúng ra chỉ tăng 50. Ghi Nợ 429 số 50 (giảm NCI về đúng), Có 421 số 50 (phần của mẹ tăng).",
+   "n": "NCI cao hơn phần tài sản thuần thật sự của cổ đông ngoài; phần của mẹ thấp hơn."
+  },
+  "Phần của mẹ giảm": {
+   "t": "Công ty con mua lại cổ phiếu quỹ từ cổ đông ngoài với giá cao hơn phần tài sản thuần của số cổ phiếu đó.",
+   "v": "Tiền trả ra lấy từ tài sản chung của công ty con, nên phần của mẹ trong tài sản thuần bị giảm, dù tỷ lệ của mẹ tăng. Đây vẫn là giao dịch giữa các chủ sở hữu, không qua kết quả kinh doanh.",
+   "c": "So phần của mẹ trong tài sản thuần trước và sau giao dịch, chênh 75. Ghi Nợ 421 (mẹ giảm), Có 429 (NCI tăng tương ứng). Các kỳ sau mang sang qua 421 lũy kế.",
+   "n": "Vốn chủ của mẹ và NCI bị chia sai."
+  },
+  "Trình bày là cổ phiếu quỹ": {
+   "t": "Bảo Tín (con) mua cổ phiếu của Đại An (mẹ) với giá 100 và ghi là đầu tư góp vốn (228).",
+   "v": "Với tập đoàn, đây là việc tập đoàn mua lại cổ phiếu của chính mình, tức cổ phiếu quỹ, không phải khoản đầu tư ra ngoài.",
+   "c": "Ghi Nợ 419 (giảm vốn chủ), Có 228 số 100. Nếu mẹ không phải công ty cổ phần thì thuyết minh rõ đây là vốn góp do công ty con nắm.",
+   "n": "Tài sản và vốn chủ hợp nhất cùng bị cao lên 100."
+  },
+  "Tách cổ tức ưu đãi lũy kế chưa trả": {
+   "t": "Công ty con có cổ phiếu ưu đãi do cổ đông ngoài nắm, cổ tức lũy kế. Các kỳ trước còn 40 cổ tức ưu đãi chưa trả.",
+   "v": "Cổ đông ưu đãi được ưu tiên nhận phần này trước, nên 40 thuộc NCI dù chưa trả. Phải tách ra trước rồi mới chia phần còn lại theo cổ phiếu phổ thông.",
+   "c": "Ghi Nợ 421 số 40, Có 429 số 40. Sau đó mới tính NCI phổ thông trên lợi nhuận còn lại.",
+   "n": "Phần của mẹ bị cao hơn, NCI thấp hơn quyền thật của cổ đông ưu đãi."
+  },
+  "Ước trích trên hợp nhất": {
+   "t": "Công ty con chưa trích quỹ khen thưởng, phúc lợi nhưng chắc chắn sẽ trích 100 từ lợi nhuận năm nay.",
+   "v": "Quỹ này là nghĩa vụ với người lao động, làm giảm lợi nhuận còn lại cho chủ sở hữu. Phần giảm đó do cả mẹ và NCI cùng chịu theo tỷ lệ sở hữu.",
+   "c": "Chia 100 theo tỷ lệ 70:30. Ghi Nợ 421 số 70, Nợ 429 số 30; Có 353 số 100.",
+   "n": "Thiếu một khoản phải trả; lợi nhuận chưa phân phối và NCI bị cao."
+  }
+ },
+ "Đổi trạng thái": {
+  "Dừng hợp nhất, phần còn lại theo vốn chủ": {
+   "t": "Đại An bán 60% Hoa Sen và chỉ còn giữ 40%: mất kiểm soát, Hoa Sen trở thành liên kết. Trên sổ riêng, lãi bán tính theo giá gốc. Lãi sau ngày mua của phần 60% (300) đã nằm trong hợp nhất các năm trước.",
+   "v": "Lãi bán trên hợp nhất phải tính trên phần tài sản thuần đã bán, không theo giá gốc. Phần lãi 300 các năm trước đã được ghi một lần, nay lãi bán trên sổ riêng lại tính lại, nên phải giảm. Phần 40% còn lại phải tính theo vốn chủ: trên hợp nhất có giá trị 600 so với giá gốc 400.",
+   "c": "Tăng đầu tư liên kết lên theo vốn chủ: Nợ 222 số 200. Giảm lãi bán bị tính trùng: Nợ 515 số 100. Đối ứng phần lãi các năm trước đã có: Có 421 số 300.",
+   "n": "Lãi bán trên hợp nhất bị tính trùng; phần còn giữ bị ghi ở giá gốc."
+  },
+  "Giảm NCI, chênh lệch vào 421": {
+   "t": "Đại An mua thêm cổ phần của công ty con từ cổ đông ngoài, trả 180, trong khi phần NCI mua được chỉ là 150. Đại An vẫn kiểm soát như trước.",
+   "v": "Không có thay đổi kiểm soát nên không tạo LTTM mới. Theo TT202 đây là giao dịch vốn chủ sở hữu: phần trả cao hơn đi thẳng vào lợi nhuận chưa phân phối.",
+   "c": "Loại khoản đầu tư mua thêm (Có 221 số 180), giảm NCI (Nợ 429 số 150), chênh lệch 30 ghi Nợ 421.",
+   "n": "Ghi nhầm thành LTTM mới, hoặc NCI vẫn giữ phần đã bán cho mẹ."
+  }
+ },
+ "Chuyển giao trong tập đoàn": {
+  "Loại lãi của Cát Tường": {
+   "t": "Cát Tường bán công ty con của mình cho Đại An với giá 650, giá gốc 500, và ghi lãi 150 trên sổ riêng.",
+   "v": "Công ty đó vẫn nằm trong tập đoàn, chỉ đổi đơn vị nắm, nên tập đoàn không có lãi. Khoản đầu tư của Đại An đang ghi 650, cao hơn số gốc của tập đoàn 150.",
+   "c": "Ghi Nợ 515 (loại lãi 150), Có 221 (đưa khoản đầu tư về 500). Các kỳ sau lãi này đã vào lũy kế nên ghi Nợ 421.",
+   "n": "Lợi nhuận hợp nhất có khoản lãi với chính mình; LTTM tính sai."
+  },
+  "Ghi lại phần sở hữu": {
+   "t": "Trước đây công ty là con cấp 2 qua Cát Tường (Đại An nắm 70%), nên NCI của Cát Tường gián tiếp có phần ở đó. Nay Đại An nắm trực tiếp.",
+   "v": "Tỷ lệ lợi ích của mẹ và NCI trong công ty đổi theo cơ cấu sở hữu mới, nên phần chia vốn chủ giữa mẹ và NCI phải tính lại. Theo số liệu bài, NCI tăng 15.",
+   "c": "NCI tăng thì phần của mẹ giảm đúng số đó: Nợ 421, Có 429 số 15.",
+   "n": "Vốn chủ của mẹ và NCI không phản ánh cơ cấu sở hữu mới."
+  }
+ },
+ "Sáp nhập công ty con": {
+  "Đại An nhận tài sản thuần của Quế Lâm": {
+   "t": "Quế Lâm là con 100% của Đại An, nay sáp nhập vào Đại An. Đại An nhận tài sản 1.800 và nợ 500, tài sản thuần 1.300, trong khi khoản đầu tư đang ghi 1.000.",
+   "v": "Đây là sáp nhập dưới kiểm soát chung, nên ghi theo giá trị ghi sổ, không đánh giá lại và không tạo LTTM. Khoản đầu tư biến mất, thay bằng chính tài sản và nợ của Quế Lâm.",
+   "c": "Nợ các tài sản 1.800; Có các khoản nợ 500; Có 221 số 1.000 (dừng ghi khoản đầu tư). Chênh 1.300 − 1.000 = 300 ghi Có 4118 vốn khác.",
+   "n": "Trên sổ Đại An còn khoản đầu tư vào một công ty không còn tồn tại."
+  },
+  "Kết chuyển hằng năm": {
+   "t": "Sau sáp nhập, 4118 có số dư Có 300.",
+   "v": "Bài chọn kết chuyển dần khoản chênh lệch này vào lợi nhuận chưa phân phối theo đường thẳng 10 năm.",
+   "c": "300 / 10 = 30 mỗi năm. Ghi Nợ 4118, Có 421. Nếu giá phí lớn hơn tài sản thuần thì 4118 dư Nợ và bút toán đảo chiều.",
+   "n": "Số dư 4118 giữ nguyên mãi, không theo cách đã chọn."
+  },
+  "Loại công nợ giữa hai bên": {
+   "t": "Quế Lâm còn nợ Đại An 200. Sau sáp nhập, phải thu và phải trả nằm trên cùng một sổ.",
+   "v": "Một đơn vị không thể nợ chính mình.",
+   "c": "Ghi Nợ 331, Có 131 số 200.",
+   "n": "Tài sản và nợ phải trả cùng bị cao lên 200."
+  }
+ },
+ "Thu chi khác chỉ tiêu": {
+  "Phí nhãn hiệu": {
+   "t": "Đại An thu phí nhãn hiệu của Bảo Tín: Đại An ghi doanh thu 120, Bảo Tín ghi chi phí quản lý 120.",
+   "v": "Thu chi nội bộ phải loại, nhưng loại đúng chỉ tiêu mỗi bên đã ghi. Bên mua ghi 642, không phải giá vốn.",
+   "c": "Nợ 511 số 120, Có 642 số 120.",
+   "n": "Nếu dùng loại trừ tự động Nợ 511 / Có 632, giá vốn bị giảm sai và chi phí quản lý còn thừa 120."
+  },
+  "Sửa bút toán tự động": {
+   "t": "Bút toán tự động đã ghi Có 632 số 80, nhưng bên mua lại ghi khoản này vào 642.",
+   "v": "Giá vốn bị giảm sai, còn chi phí quản lý chưa được loại.",
+   "c": "Đảo phần ghi sai và ghi đúng chỉ tiêu: Nợ 632 số 80, Có 642 số 80.",
+   "n": "Tổng lợi nhuận không đổi nhưng giá vốn và chi phí quản lý đều sai, kéo theo biên lãi gộp sai."
+  },
+  "Bút toán chung ghi vào 642 nhưng bên mua ghi 641": {
+   "t": "Phí nhãn hiệu thường đi vào 642, nên bút toán chung đã Có 642. Nhưng một đơn vị lại ghi vào 641.",
+   "v": "Phải loại đúng chỉ tiêu mà đơn vị đó đã ghi.",
+   "c": "Chuyển 50 từ 641 sang 642: Nợ 642, Có 641.",
+   "n": "Chi phí bán hàng còn thừa 50, chi phí quản lý bị loại thừa 50."
+  },
+  "Thu nhập khác với chi phí bán hàng": {
+   "t": "Cát Tường ghi thu nhập khác 30, Đông Hải ghi chi phí bán hàng 30 cho cùng một giao dịch.",
+   "v": "Hai bên ghi khác chỉ tiêu, nên loại theo đúng từng bên.",
+   "c": "Nợ 711 số 30, Có 641 số 30.",
+   "n": "Thu nhập khác và chi phí bán hàng hợp nhất cùng bị cao."
+  },
+  "Phí chỉ ghi ở một phía": {
+   "t": "Đông Hải đã ghi chi phí 15 phải trả Đại An, nhưng Đại An chưa ghi doanh thu và phải thu.",
+   "v": "Không thể loại trừ một cặp chỉ có một vế. Phải ghi bổ sung vế còn thiếu trước, rồi mới loại cả cặp.",
+   "c": "Bước 1: ghi bổ sung cho Đại An: Nợ 136, Có 511 số 15. Bước 2: loại doanh thu với chi phí và phải thu với phải trả như bình thường.",
+   "n": "Chi phí 15 và khoản phải trả còn lại trên hợp nhất như giao dịch với bên ngoài."
+  }
+ },
+ "Dự phòng nội bộ": {
+  "Hoàn dự phòng phải thu nội bộ": {
+   "t": "Đại An trích 100 dự phòng cho khoản phải thu Cát Tường, ghi vào chi phí quản lý.",
+   "v": "Khoản phải thu nội bộ đã bị loại trừ, nên không còn gì để dự phòng. Tập đoàn không thể mất tiền vì chính mình.",
+   "c": "Ghi Nợ 2293 (bỏ dự phòng), Có 642 (giảm chi phí) số 100.",
+   "n": "Chi phí hợp nhất bị cao lên 100; dự phòng treo cho một khoản không tồn tại."
+  },
+  "Thuế hoãn lại": {
+   "t": "Sau khi hoàn dự phòng, lợi nhuận hợp nhất cao hơn lợi nhuận đơn vị đã dùng để tính thuế 100.",
+   "v": "Đây là chênh lệch tạm thời chịu thuế, nên phải ghi thuế thu nhập hoãn lại phải trả.",
+   "c": "100 × 20% = 20. Ghi Nợ 821, Có 347.",
+   "n": "Chi phí thuế không khớp với lợi nhuận kế toán hợp nhất."
+  },
+  "Hoàn dự phòng đầu tư vào công ty con": {
+   "t": "Đại An trích 200 dự phòng tổn thất cho khoản đầu tư vào Bảo Tín, ghi vào chi phí tài chính.",
+   "v": "Khoản đầu tư vào công ty con đã bị loại trừ. Lỗ của Bảo Tín đã nằm trong số liệu hợp nhất vì được cộng từng dòng, nên dự phòng sẽ tính trùng khoản lỗ đó.",
+   "c": "Ghi Nợ 2292, Có 635 số 200.",
+   "n": "Lỗ của công ty con bị ghi hai lần."
+  },
+  "Thuế của khoản hoàn dự phòng đầu tư": {
+   "t": "Hoàn dự phòng đầu tư làm lợi nhuận hợp nhất tăng 200 so với lợi nhuận đã tính thuế.",
+   "v": "Nếu đây là chênh lệch tạm thời thì phải ghi thuế hoãn lại phải trả.",
+   "c": "200 × 20% = 40. Ghi Nợ 821, Có 347.",
+   "n": "Thiếu thuế hoãn lại phải trả."
+  },
+  "Mang sang dự phòng phải thu": {
+   "t": "Sang năm sau, dự phòng 100 vẫn còn trên sổ Đại An.",
+   "v": "Bảng hợp nhất lập lại từ đầu. Khoản đã hoàn năm trước phải hoàn lại, nhưng ảnh hưởng lợi nhuận đã thuộc năm trước nên đi qua lợi nhuận chưa phân phối.",
+   "c": "Ghi Nợ 2293, Có 421 số 100.",
+   "n": "Dự phòng xuất hiện lại trên hợp nhất, số đầu kỳ không khớp năm trước."
+  },
+  "Mang sang thuế": {
+   "t": "Đi cùng việc mang sang dự phòng là thuế hoãn lại phải trả 20 đã ghi năm trước.",
+   "v": "Thuế hoãn lại vẫn còn khi chênh lệch còn.",
+   "c": "Ghi Nợ 421, Có 347 số 20.",
+   "n": "Thiếu thuế hoãn lại phải trả đầu kỳ."
+  },
+  "Loại số dư và khoản hoàn nhập": {
+   "t": "Năm nay Đại An tự hoàn nhập 30 dự phòng (ghi giảm 642), số dư còn 70.",
+   "v": "Khoản hoàn nhập 30 của đơn vị là lãi nội bộ vì trên hợp nhất đã hoàn từ năm trước, nên phải đảo. Số dư 70 còn lại vẫn phải loại.",
+   "c": "Ghi lại số đã hoàn năm trước: Có 421 số 100. Loại số dư còn lại: Nợ 2293 số 70. Đảo khoản đơn vị hoàn nhập năm nay: Nợ 642 số 30.",
+   "n": "Lợi nhuận năm nay có khoản lãi 30 đã được ghi từ năm trước."
+  },
+  "Thuế đi kèm": {
+   "t": "Thuế hoãn lại năm trước là 20; cuối năm nay chênh lệch còn 70, tức thuế còn 14.",
+   "v": "Thuế hoãn lại phải khớp với chênh lệch còn lại.",
+   "c": "Ghi lại số đầu kỳ: Nợ 421 số 20. Số dư cuối kỳ: Có 347 số 14. Phần giảm 6 ghi Có 821.",
+   "n": "Thuế hoãn lại cuối kỳ không khớp với chênh lệch tạm thời."
+  }
+ },
+ "Hàng thành TSCĐ, góp vốn, dự phòng hàng": {
+  "Loại doanh thu, giá vốn, lãi trong nguyên giá": {
+   "t": "Công ty bán hàng tồn kho giá vốn 800 cho công ty khác trong tập đoàn với giá 1.000. Bên mua dùng làm TSCĐ, nguyên giá 1.000.",
+   "v": "Với tập đoàn, đây là tự dùng hàng của mình làm tài sản. Không có doanh thu, và nguyên giá phải theo giá vốn của tập đoàn là 800.",
+   "c": "Nợ 511 số 1.000; Có 632 số 800; phần lãi 200 trong nguyên giá ghi Có 211. Các kỳ sau ghi Nợ 421, Có 211 số 200.",
+   "n": "Doanh thu và TSCĐ hợp nhất cùng cao; tập đoàn tự ghi lãi khi bán cho chính mình."
+  },
+  "Giảm khấu hao": {
+   "t": "Bên mua khấu hao TSCĐ trên nguyên giá 1.000 trong 5 năm, trong đó có phần khấu hao trên lãi nội bộ 200.",
+   "v": "Nguyên giá trên hợp nhất chỉ là 800, nên khấu hao phải giảm tương ứng. Phần giảm này chính là phần lãi nội bộ được thực hiện dần qua thời gian sử dụng.",
+   "c": "200 / 5 = 40 mỗi năm. Ghi Nợ 214, Có 642.",
+   "n": "Chi phí khấu hao hợp nhất cao hơn thực tế."
+  },
+  "Thuế hoãn lại": {
+   "t": "Sau hai bút toán trên, giá trị TSCĐ trên hợp nhất thấp hơn cơ sở tính thuế (theo sổ bên mua) 200 − 40 = 160.",
+   "v": "Đây là chênh lệch tạm thời được khấu trừ, nên phải ghi tài sản thuế hoãn lại.",
+   "c": "160 × 20% = 32. Ghi Nợ 243, Có 821.",
+   "n": "Thiếu tài sản thuế hoãn lại; chi phí thuế không khớp lợi nhuận hợp nhất."
+  },
+  "Loại lãi góp vốn": {
+   "t": "Công ty mẹ góp vốn vào công ty con bằng một tài sản, được đánh giá cao hơn giá trị ghi sổ 200, và mẹ ghi thu nhập khác 200.",
+   "v": "Tài sản chỉ chuyển từ mẹ sang con trong cùng tập đoàn, nên lãi đánh giá lại là lãi nội bộ.",
+   "c": "Ghi Nợ 711, Có 211 số 200. Khấu hao và thuế hoãn lại điều chỉnh tiếp như trường hợp hàng thành TSCĐ.",
+   "n": "Tập đoàn ghi lãi từ việc chuyển tài sản cho chính mình."
+  },
+  "Loại dự phòng": {
+   "t": "Bên mua lập dự phòng giảm giá hàng mua nội bộ, vì giá thị trường thấp hơn giá mua. Nhưng giá mua đã gồm lãi nội bộ, đã bị loại trên hợp nhất.",
+   "v": "Trên hợp nhất, hàng tồn kho đã ở giá gốc của tập đoàn. Chỉ được giữ phần dự phòng làm giá trị xuống dưới giá gốc đó. Ở trường hợp giá thị trường 90, phần dự phòng 10 vượt mức cần.",
+   "c": "Ghi Nợ 2294, Có 632 số 10. Kỳ sau nếu hàng chưa bán và chưa hoàn nhập thì ghi Có 421.",
+   "n": "Hàng tồn kho bị ghi giảm hai lần: một lần do loại lãi, một lần do dự phòng."
+  },
+  "Loại doanh thu và chi phí bảo hành": {
+   "t": "Một đơn vị trong tập đoàn bảo hành cho sản phẩm của đơn vị khác và thu phí 50; bên kia ghi chi phí bảo hành.",
+   "v": "Thu chi bảo hành giữa hai đơn vị là nội bộ.",
+   "c": "Ghi Nợ 511, Có 641 số 50 (công trình xây dựng thì Có 632). Bảo hành phát sinh kỳ sau kỳ lập dự phòng thì Có 421. Không ghi thuế hoãn lại.",
+   "n": "Doanh thu và chi phí cùng bị cao."
+  }
+ },
+ "Ngân hàng thành viên": {
+  "Tiền gửi của Đại An tại Khải Hoàn": {
+   "t": "Đại An gửi 500 tại ngân hàng Khải Hoàn trong tập đoàn. Đại An ghi tiền gửi ngân hàng (112); Khải Hoàn ghi tiền gửi của khách hàng, chuyển sang mẫu chung là 311.",
+   "v": "Với tập đoàn, đây là tiền nằm trong chính nó, không phải khoản phải trả cho khách hàng nào.",
+   "c": "Ghi Nợ 311, Có 112 số 500. Nếu Đại An ghi 128 thì Có 128; nếu kỳ hạn dài thì Khải Hoàn ở 341.",
+   "n": "Tiền và nợ phải trả hợp nhất cùng cao lên 500."
+  },
+  "Khoản vay nội bộ": {
+   "t": "Khải Hoàn cho các đơn vị trong tập đoàn vay 300 + 80.",
+   "v": "Cho vay và đi vay trong cùng tập đoàn phải bù trừ, trừ khoản đồng tài trợ (chỉ bù phần Khải Hoàn giải ngân) và khoản đã bán nợ cho bên ngoài.",
+   "c": "Ghi Nợ 341, Có 1283 số 380.",
+   "n": "Nợ vay và cho vay cùng bị cao."
+  },
+  "Lãi cho vay": {
+   "t": "Khải Hoàn ghi thu lãi cho vay; bên vay ghi chi phí lãi 30.",
+   "v": "Thu chi lãi nội bộ triệt tiêu nhau.",
+   "c": "Ghi Nợ 515, Có 635 số 30. Nếu thu lãi của ngân hàng đã đưa vào doanh thu ở mẫu chung thì Nợ 511.",
+   "n": "Thu nhập và chi phí tài chính cùng cao."
+  },
+  "Lãi tiền gửi": {
+   "t": "Đại An ghi thu lãi tiền gửi 25; Khải Hoàn ghi chi phí trả lãi.",
+   "v": "Với ngân hàng, chi phí lãi là giá vốn hoạt động, không phải chi phí tài chính.",
+   "c": "Ghi Nợ 515, Có 632 số 25.",
+   "n": "Thu nhập tài chính và giá vốn cùng cao."
+  },
+  "Lãi dự thu, dự trả": {
+   "t": "Cuối kỳ có lãi nội bộ chưa trả 12: một bên ghi dự thu, bên kia ghi dự trả.",
+   "v": "Số dư lãi nội bộ cũng là công nợ với chính mình, không chỉ có tiền gốc.",
+   "c": "Ghi Nợ 335, Có 138 số 12.",
+   "n": "Tài sản và nợ phải trả cùng cao."
+  }
+ },
+ "Công trình và tài sản nội bộ": {
+  "Chi phí dở dang của nhà thầu": {
+   "t": "Trường Sơn là nhà thầu nội bộ, đang có 200 chi phí dở dang (154) cho công trình mà chủ đầu tư là đơn vị trong tập đoàn.",
+   "v": "Với tập đoàn, đây là tự xây dựng tài sản, nên chi phí dở dang là xây dựng cơ bản dở dang, không phải hàng tồn kho của nhà thầu.",
+   "c": "Ghi Nợ 241, Có 154 số 200. Công trình cho bên ngoài thì giữ ở 154. Nếu chủ đầu tư đã trích trước hoặc ứng tiền thì một phần đối ứng là 335, 338.",
+   "n": "Hàng tồn kho bị cao, xây dựng cơ bản dở dang bị thấp."
+  },
+  "Doanh thu nội bộ và lãi trong XDCB": {
+   "t": "Trường Sơn nghiệm thu công trình cho chủ đầu tư nội bộ với giá 1.000, biên lãi 10%. Chủ đầu tư ghi XDCB 1.000.",
+   "v": "Tập đoàn không bán cho chính mình, nên không có doanh thu. Công trình phải theo giá gốc của tập đoàn là 900; lãi 100 là lãi chưa thực hiện.",
+   "c": "Nợ 511 số 1.000; Có 632 số 900; Có 241 số 100.",
+   "n": "Doanh thu và giá trị công trình hợp nhất cùng cao."
+  },
+  "Thuế hoãn lại": {
+   "t": "Giá trị công trình trên hợp nhất thấp hơn cơ sở tính thuế 100.",
+   "v": "Đây là chênh lệch tạm thời được khấu trừ.",
+   "c": "100 × 20% = 20. Ghi Nợ 243, Có 821.",
+   "n": "Thiếu tài sản thuế hoãn lại."
+  },
+  "Đại An cho Bảo Tín thuê tòa nhà": {
+   "t": "Đại An ghi tòa nhà là bất động sản đầu tư (217), vì đang cho Bảo Tín thuê.",
+   "v": "Trên tập đoàn, tòa nhà do chính tập đoàn sử dụng nên là TSCĐ, không phải bất động sản đầu tư.",
+   "c": "Chuyển nguyên giá: Nợ 211, Có 217 số 800. Chuyển hao mòn: Nợ 2147, Có 2141 số 300. Doanh thu và chi phí thuê cũng phải loại.",
+   "n": "Tài sản bị trình bày sai loại, sai chỉ tiêu trên bảng cân đối."
+  }
+ },
+ "BCC có báo cáo riêng": {
+  "BT1: cộng BCC vào tập đoàn": {
+   "t": "Phương Nam BCC giữa Cát Tường và Đông Hải có báo cáo riêng, không nằm trong cột của đơn vị nào.",
+   "v": "Nếu không cộng vào, tài sản và nợ của BCC bị thiếu trên hợp nhất.",
+   "c": "Cộng từng dòng tài sản (Nợ 111, 156, 131, 138, 133) và nợ (Có 331, 333, 335, 338) của BCC. Lợi nhuận đã chia hết nên tổng tài sản bằng tổng nợ.",
+   "n": "Hợp nhất thiếu toàn bộ tài sản và nợ của BCC."
+  },
+  "BT2: BCC phải trả Đông Hải": {
+   "t": "BCC ghi phải trả Đông Hải 900 và lợi nhuận phải chia 13; Đông Hải ghi phải thu BCC 913.",
+   "v": "Sau BT1, BCC là một phần của tập đoàn, nên công nợ với Đông Hải là nội bộ.",
+   "c": "Ghi Nợ 331 số 900, Nợ 338 số 13; Có 138 số 913.",
+   "n": "Phải thu và phải trả cùng cao."
+  },
+  "BT3: BCC phải thu Đông Hải": {
+   "t": "BCC ghi phải thu Đông Hải 140 và phải thu khác 60; Đông Hải ghi phải trả tương ứng.",
+   "v": "Lý do như BT2, ở chiều ngược lại.",
+   "c": "Ghi Nợ 331 số 140, Nợ 338 số 60; Có 131 số 140, Có 138 số 60.",
+   "n": "Phải thu và phải trả cùng cao."
+  },
+  "BT4: BCC phải trả Cát Tường": {
+   "t": "Cát Tường ghi lợi nhuận được chia 8, còn BCC chỉ ghi 7.",
+   "v": "Phải bù trừ, nhưng không được ép cho khớp. Phần lệch 1 phải để riêng và đưa vào danh sách chênh lệch cần tìm nguyên nhân.",
+   "c": "Bù trừ các khoản khớp: Nợ 331 số 320, Có 131 số 320; Nợ 338 số 7, Có 138 số 8. Phần lệch 1 ghi Nợ 138 xử lý chênh lệch.",
+   "n": "Chênh lệch bị che đi, không ai tìm nguyên nhân."
+  },
+  "Loại lãi trong tồn kho": {
+   "t": "BCC bán hàng cho đơn vị trong tập đoàn; cuối kỳ còn 50 đơn vị tồn, mua giá 16, giá vốn của BCC là 14.",
+   "v": "Hàng chưa bán ra ngoài nên lãi là lãi chưa thực hiện.",
+   "c": "50 × (16 − 14) = 100. Ghi Nợ 632, Có 156. Nếu dưới ngưỡng trọng yếu thì có thể chưa ghi, nhưng phải có phép tính và lý do.",
+   "n": "Hàng tồn kho và lợi nhuận cùng cao."
+  },
+  "Loại thu nhập được chia": {
+   "t": "Các bên tham gia đã ghi thu nhập được chia từ BCC (8) và thuế tương ứng (2), trong khi kết quả của BCC đã được cộng vào ở BT1.",
+   "v": "Nếu giữ lại, lợi nhuận của BCC bị tính hai lần.",
+   "c": "Theo hồ sơ mẫu: Nợ 515 số 8, Nợ 821 số 2, Có 632 số 10. Đối ứng 632 là cách hiểu của bài, hồ sơ không giải thích.",
+   "n": "Lợi nhuận hợp nhất cao hơn thực tế."
+  }
+ },
+ "Bao tiêu và khí trả trước": {
+  "Chuyển phần giảm thừa từ 632 sang 242": {
+   "t": "Bảo Tín bao tiêu khí của mỏ, trong đó Đại An có phần doanh thu. Phần đã trả nhưng chưa nhận khí được Bảo Tín treo ở chi phí trả trước 242. Loại trừ tự động theo doanh thu nội bộ lại giảm hết vào giá vốn.",
+   "v": "Phần nội bộ còn treo ở 242 phải loại khỏi 242, không phải khỏi giá vốn. Chỉ loại theo tỷ lệ của Đại An trong doanh thu mỏ.",
+   "c": "Phần của Đại An trong số dư 242 là 10. Ghi Nợ 632 (trả lại phần giảm thừa), Có 242.",
+   "n": "Giá vốn bị giảm thừa, chi phí trả trước còn phần nội bộ."
+  },
+  "Khi số dư tăng": {
+   "t": "Sang năm sau, lũy kế phần nội bộ trong 242 cần loại là 62, đầu năm đã có 50.",
+   "v": "Bảng hợp nhất lập lại từ đầu: phần năm trước đi qua 421, phần tăng năm nay vào giá vốn.",
+   "c": "Nợ 421 số 50, Nợ 632 số 12; Có 242 số 62.",
+   "n": "Chi phí trả trước và lợi nhuận đầu kỳ sai."
+  },
+  "Khi số dư giảm": {
+   "t": "Lũy kế cần loại chỉ còn 40, tức một phần khí đã nhận năm nay.",
+   "v": "Phần năm trước vẫn đi qua 421; phần giảm 10 nghĩa là chi phí nội bộ năm nay giảm.",
+   "c": "Nợ 421 số 50; Có 632 số 10; Có 242 số 40. Đây là phép tính suy ra từ nguyên tắc.",
+   "n": "Giá vốn năm nay sai."
+  }
+ },
+ "Chuyển đổi ngoại tệ": {
+  "Chuyển 20% chênh lệch sang NCI": {
+   "t": "Hoàng Mai USD là con 80% của Đại An. Khi quy đổi báo cáo sang VND, dùng nhiều tỷ giá khác nhau nên phát sinh chênh lệch quy đổi 2.600, ghi ở 413.",
+   "v": "Chênh lệch này thuộc vốn chủ của Hoàng Mai, nên chia cho cả mẹ và NCI theo tỷ lệ.",
+   "c": "2.600 × 20% = 520. Ghi Nợ 413, Có 429. Phần còn lại ở 413 thuộc mẹ.",
+   "n": "Phần của mẹ trong chênh lệch quy đổi bị cao, NCI thấp."
+  }
+ },
+ "Qua nhà điều hành": {
+  "Loại doanh thu nội bộ qua nhà điều hành": {
+   "t": "Trường Sơn bán dịch vụ cho Lam Sơn JOC, nhà điều hành ngoài tập đoàn. Tập đoàn có góp vốn vào dự án nên thực gánh một phần chi phí đó: phần nội bộ là 1.100 doanh thu.",
+   "v": "Phần tập đoàn thực gánh là chi phí của chính mình. Một phần đã vào giá vốn, một phần còn nằm trên tài sản thăm dò, phát triển mỏ (246, 247) và có lãi chưa thực hiện.",
+   "c": "Phần nội bộ = doanh thu × tỷ lệ thực gánh. Ghi Nợ 511 số 1.100; Có 632 số 1.040; Có 246, 247 số 60 (lãi nằm trên tài sản).",
+   "n": "Doanh thu và tài sản mỏ hợp nhất cùng cao."
+  },
+  "Đảo phần đã off thừa": {
+   "t": "Loại trừ tự động đã loại hết doanh thu, kể cả phần bán cho bên ngoài (40).",
+   "v": "Phần với bên ngoài là doanh thu thật của tập đoàn.",
+   "c": "Ghi Nợ 632, Có 511 số 40.",
+   "n": "Doanh thu hợp nhất bị thiếu."
+  }
+ },
+ "Chuẩn hóa số liệu": {
+  "Đưa về chính sách mẹ": {
+   "t": "Một đơn vị vốn hóa một khoản chi phí vào 242 (100), trong khi chính sách của mẹ ghi vào chi phí ngay.",
+   "v": "Trên hợp nhất, mọi đơn vị phải dùng cùng chính sách kế toán với mẹ.",
+   "c": "Phần thuộc năm nay vào giá vốn (Nợ 632 số 40), phần các năm trước vào lũy kế (Nợ 421 số 60); Có 242 số 100.",
+   "n": "Số hợp nhất cộng các con số lập theo những chính sách khác nhau."
+  },
+  "Thuế hoãn lại": {
+   "t": "Chi phí trên hợp nhất tăng sau khi đưa về chính sách mẹ. Đơn vị đang có số dư 347 thuế hoãn lại phải trả liên quan.",
+   "v": "Chi phí tăng thì thuế hoãn lại phải trả giảm.",
+   "c": "Năm trước 50 × 20% + 10 × 50% = 15; năm nay 29 − 15 = 14. Ghi Nợ 347 số 29; Có 821 số 14; Có 421 số 15.",
+   "n": "Thuế hoãn lại không khớp số liệu sau chuẩn hóa."
+  }
+ },
+ "Thay đổi theo TT99": {
+  "Loại cổ tức nội bộ từ năm 2026": {
+   "t": "Bảo Tín còn phải trả Đại An cổ tức 50. Năm 2025 khoản này ở 338; từ 2026 theo TT99, số dư đã chuyển sang 332.",
+   "v": "Bút toán loại trừ phải đổi theo mã tài khoản mới, số tiền giữ nguyên.",
+   "c": "Ghi Nợ 332, Có 138 số 50.",
+   "n": "Bút toán ghi vào tài khoản cũ đã hết số dư, nên công nợ nội bộ không được loại."
+  }
+ },
+ "Giá trị hợp lý khác ghi sổ": {
+  "Loại trừ đầu tư, ghi tăng TSCĐ": {
+   "t": "A mua 80% B với giá 18.000. Tài sản thuần trên sổ B là 20.000, nhưng giá trị hợp lý là 21.000: TSCĐ cao hơn sổ sách 1.000.",
+   "v": "LTTM và NCI phải tính trên giá trị hợp lý. Phần chênh 1.000 không có trên sổ của B nên phải ghi thẳng vào TSCĐ trên hợp nhất.",
+   "c": "Phần của A: 80% × 21.000 = 16.800; LTTM = 18.000 − 16.800 = 1.200. Loại 80% vốn trên sổ (Nợ 4111, 421), Nợ 211 số 1.000, Nợ 269 số 1.200; Có 221 số 18.000; Có 429 số 200 (20% phần chênh lệch).",
+   "n": "LTTM bị tính thừa 800; TSCĐ hợp nhất thấp hơn giá trị hợp lý."
+  },
+  "Tách NCI phần trên sổ": {
+   "t": "20% vốn chủ trên sổ B thuộc cổ đông ngoài.",
+   "v": "Phần NCI ngày mua gồm phần trên sổ và phần chênh lệch giá trị hợp lý.",
+   "c": "Ghi Nợ 4111 số 3.400, Nợ 421 số 600; Có 429 số 4.000. Kiểm tra: tổng NCI 200 + 4.000 = 4.200 = 20% × 21.000.",
+   "n": "Vốn của B còn sót trên hợp nhất, NCI thiếu."
+  },
+  "Khấu hao thêm": {
+   "t": "Phần TSCĐ tăng 1.000 trên hợp nhất cũng phải khấu hao, nhưng B không ghi vì phần này không có trên sổ của B.",
+   "v": "Khấu hao thêm làm giảm lợi nhuận hợp nhất.",
+   "c": "Ghi Nợ 642, Có 214 số 200 mỗi năm. Năm sau, phần lũy kế ghi lại qua 421.",
+   "n": "TSCĐ và lợi nhuận hợp nhất cùng cao."
+  },
+  "NCI trong năm": {
+   "t": "B lãi 1.400 trên sổ, nhưng trên hợp nhất phải trừ 200 khấu hao thêm.",
+   "v": "NCI được tính trên lợi nhuận đã điều chỉnh theo giá trị hợp lý.",
+   "c": "20% × (1.400 − 200) = 240. Ghi Nợ NCI – lãi của NCI, Có 429.",
+   "n": "NCI được hưởng cả phần lãi không có thật."
+  }
+ },
+ "Cổ tức trước ngày mua": {
+  "Loại trừ đầu tư": {
+   "t": "Sau ngày mua, B chia lợi nhuận có từ trước ngày mua: một phần chuyển sang quỹ, một phần chia tiền. A nhận cổ tức và ghi giảm giá gốc đầu tư xuống 16.400.",
+   "v": "A đã trả tiền cho phần lợi nhuận đó khi mua, nên nhận lại là thu hồi vốn, không phải thu nhập. Giá phí và phần tài sản thuần ngày mua cùng giảm, nên LTTM không đổi.",
+   "c": "Lợi nhuận ngày mua giờ nằm ở quỹ, nên dòng Nợ 421 trong bút toán ngày mua thay bằng Nợ 418 số 800. Có 221 số 16.400 (giá phí sau khi giảm).",
+   "n": "Bút toán loại trừ không khớp số dư hiện tại của B và A."
+  },
+  "Tách NCI đầu kỳ": {
+   "t": "Vốn và quỹ của B còn phần 20% thuộc NCI.",
+   "v": "Như bút toán ngày mua nhưng theo thành phần vốn mới.",
+   "c": "Ghi Nợ 4111 số 3.400, Nợ 418 số 200; Có 429 số 3.600. Cộng 200 phần chênh lệch và 240 lãi năm nay, NCI cuối năm là 4.040.",
+   "n": "NCI thiếu."
+  },
+  "Chuyển về giảm giá trị đầu tư": {
+   "t": "A ghi nhầm cổ tức từ lợi nhuận trước ngày mua (1.600) vào doanh thu tài chính, khoản đầu tư vẫn ở giá cũ.",
+   "v": "Khoản này là thu hồi vốn. Đúng nhất là sửa trên báo cáo riêng; nếu sổ đã khóa thì điều chỉnh khi hợp nhất.",
+   "c": "Ghi Nợ 515, Có 221 số 1.600, để giá phí khớp 16.400.",
+   "n": "Lợi nhuận hợp nhất cao lên, bút toán loại trừ lệch 1.600."
+  }
+ },
+ "Bán TSCĐ cũ trong nội bộ": {
+  "Loại lãi bán, khôi phục nguyên giá và hao mòn": {
+   "t": "Bên bán bán TSCĐ nguyên giá 2.000, đã hao mòn 1.000, cho đơn vị khác trong tập đoàn với giá 1.500. Bên bán ghi thu nhập 1.500, chi phí 1.000 (lãi 500). Bên mua ghi nguyên giá 1.500.",
+   "v": "Tài sản không rời khỏi tập đoàn. Nguyên giá và hao mòn phải giữ như cũ, và tập đoàn không có lãi bán.",
+   "c": "Loại thu chi: Nợ 711 số 1.500, Có 811 số 1.000. Đưa nguyên giá từ 1.500 về 2.000: Nợ 211 số 500. Ghi lại hao mòn cũ: Có 214 số 1.000.",
+   "n": "TSCĐ hợp nhất sai cả nguyên giá lẫn hao mòn, và tập đoàn ghi lãi bán cho chính mình."
+  },
+  "Giảm khấu hao": {
+   "t": "Bên mua khấu hao trên 1.500 trong 5 năm còn lại, gồm cả 500 lãi.",
+   "v": "Trên hợp nhất, giá trị còn lại là 1.000, nên khấu hao giảm đúng bằng phần lãi chia cho thời gian còn lại. Đó là phần lãi được thực hiện mỗi năm.",
+   "c": "500 / 5 = 100. Ghi Nợ 214, Có 642.",
+   "n": "Chi phí khấu hao cao hơn thực tế."
+  },
+  "Thuế hoãn lại của lãi bị loại": {
+   "t": "Bên bán đã nộp thuế trên lãi 500, nhưng trên hợp nhất lãi này bị loại.",
+   "v": "Đây là chênh lệch tạm thời được khấu trừ.",
+   "c": "500 × 25% = 125. Ghi Nợ 243, Có 8212.",
+   "n": "Thiếu tài sản thuế hoãn lại."
+  },
+  "Thuế hoãn lại của phần khấu hao giảm": {
+   "t": "Mỗi năm, 100 lãi được thực hiện qua khấu hao.",
+   "v": "Chênh lệch tạm thời giảm thì tài sản thuế hoãn lại giảm theo.",
+   "c": "100 × 25% = 25. Ghi Nợ 8212, Có 243. Cuối năm tài sản thuế hoãn lại còn 100.",
+   "n": "Tài sản thuế hoãn lại không giảm theo chênh lệch."
+  },
+  "Nguyên giá và hao mòn": {
+   "t": "Sang năm 20X7, bảng hợp nhất lập lại từ đầu.",
+   "v": "Ghi lại bút toán năm 20X6, phần ảnh hưởng lợi nhuận đi qua 421.",
+   "c": "Nợ 211 số 500, Nợ 421 số 500 (lãi đã loại năm trước); Có 214 số 1.000.",
+   "n": "Nguyên giá và hao mòn đầu kỳ sai."
+  },
+  "Khấu hao lũy kế và năm nay": {
+   "t": "Đã có hai năm khấu hao giảm: 20X6 và 20X7.",
+   "v": "Phần năm trước đi qua 421, phần năm nay vào chi phí.",
+   "c": "Nợ 214 số 200; Có 421 số 100; Có 642 số 100.",
+   "n": "Hao mòn và lợi nhuận sai."
+  },
+  "Thuế hoãn lại": {
+   "t": "Tài sản thuế hoãn lại cuối 20X6 là 100; năm 20X7 giảm thêm 25.",
+   "v": "Ghi lại số đầu kỳ qua 421, rồi giảm theo phần khấu hao năm nay.",
+   "c": "Gộp: Nợ 243 số 125, Nợ 8212 số 25; Có 421 số 100; Có 243 số 50. Số dư còn 75.",
+   "n": "Thuế hoãn lại cuối kỳ sai."
+  }
+ },
+ "Giao dịch với liên kết": {
+  "Loại phần lãi chưa thực hiện": {
+   "t": "A (nhà đầu tư) bán hàng cho X (liên kết, A nắm 30%). X còn tồn một phần hàng chưa bán ra ngoài.",
+   "v": "Với liên kết, chỉ loại phần lãi tương ứng tỷ lệ của nhà đầu tư; phần còn lại là giao dịch thật với các cổ đông khác của X.",
+   "c": "Doanh thu và giá vốn cùng giảm theo 30% × 20%. Theo Phụ lục: Nợ 511 số 600; Có 632 số 360; phần lãi 240 Có 3387 doanh thu chưa thực hiện.",
+   "n": "Tập đoàn ghi lãi trên phần bán cho chính mình (qua tỷ lệ sở hữu ở X)."
+  },
+  "Thuế hoãn lại": {
+   "t": "Lãi 240 bị hoãn trên hợp nhất nhưng A đã nộp thuế.",
+   "v": "Đây là chênh lệch tạm thời được khấu trừ.",
+   "c": "240 × 25% = 60. Ghi Nợ 243, Có 8212.",
+   "n": "Thiếu tài sản thuế hoãn lại."
+  },
+  "Năm 20X6, X bán nốt 30%": {
+   "t": "X đã bán hết hàng ra ngoài.",
+   "v": "Lãi bị hoãn năm trước nay đã thực hiện. Bảng hợp nhất lập lại từ đầu nên phải ghi lại phần năm trước qua 421 rồi ghi nhận vào năm nay.",
+   "c": "Nợ 632 số 360, Nợ 421 số 240; Có 511 số 600. Kèm hoàn nhập thuế: Nợ 8212, Có 421 số 60.",
+   "n": "Lợi nhuận năm nay thiếu phần lãi đã thực hiện."
+  },
+  "Ghi phần lãi liên kết": {
+   "t": "Trên sổ riêng, A ghi khoản đầu tư vào X theo giá gốc.",
+   "v": "Hợp nhất phải áp dụng phương pháp vốn chủ.",
+   "c": "Phần lãi của A trong lợi nhuận X là 800. Ghi Nợ 222, Có LK.",
+   "n": "Thiếu lãi liên kết."
+  },
+  "Loại lãi chưa thực hiện": {
+   "t": "Bán ngược: X bán hàng cho A, A còn tồn hàng. Lợi nhuận X đã gồm lãi trên hàng đó.",
+   "v": "Phần lãi của A trong khoản lãi này chưa thực hiện. Vì A không cộng từng dòng của X nên giảm thẳng vào phần lãi liên kết, không đụng doanh thu và giá vốn của A.",
+   "c": "Ghi Nợ LK, Có 222 số 240. Năm 20X6: Nợ 421, Có LK số 240.",
+   "n": "Phần lãi liên kết và khoản đầu tư cùng cao."
+  }
+ },
+ "Cổ phiếu quỹ ở con và liên kết": {
+  "Giảm NCI theo số tiền trả": {
+   "t": "Y (con của X) mua lại cổ phiếu quỹ từ cổ đông ngoài, trả 60.",
+   "v": "Cổ đông ngoài nhận tiền và rời đi, nên NCI giảm đúng số tiền trả.",
+   "c": "Ghi Nợ 429, Có 419 số 60.",
+   "n": "NCI còn phần của cổ đông đã rời đi."
+  },
+  "Phần của X giảm": {
+   "t": "Sau khi mua cổ phiếu quỹ, tỷ lệ của X tăng nhưng tài sản thuần của Y giảm do tiền trả ra. Phần của X trong tài sản thuần giảm 21.",
+   "v": "Giao dịch giữa các chủ sở hữu nên không qua kết quả kinh doanh; chênh lệch vào 421.",
+   "c": "Ghi Nợ 421, Có 429 số 21.",
+   "n": "Vốn chủ của mẹ và NCI chia sai."
+  },
+  "Đưa khoản đầu tư lên vốn chủ": {
+   "t": "Z là liên kết của X. Z mua cổ phiếu quỹ, làm tỷ lệ của X tăng lên trên 50%, và Z thành công ty con.",
+   "v": "Bước 1 khi liên kết thành con: đưa khoản đầu tư từ giá gốc lên giá trị theo vốn chủ.",
+   "c": "Phần chênh 9,2 tỷ. Ghi Nợ 221, Có 421.",
+   "n": "Phần lãi liên kết lũy kế bị bỏ sót."
+  },
+  "Đánh giá lại theo giá trị hợp lý": {
+   "t": "Tại ngày đạt kiểm soát, giá trị hợp lý của phần cũ là 460 tỷ, giá trị theo vốn chủ là 285,2 tỷ.",
+   "v": "Phần đã nắm trước phải đánh giá lại theo giá trị hợp lý; chênh lệch vào doanh thu tài chính.",
+   "c": "460 − 285,2 = 174,8. Ghi Nợ 221, Có 515.",
+   "n": "LTTM bị tính thấp, lãi đánh giá lại bị bỏ sót."
+  },
+  "Loại trừ đầu tư vào Z": {
+   "t": "Giá phí đã là 460 tỷ. Phần của X trong tài sản thuần của Z là 215.",
+   "v": "Loại trừ như mua công ty con, dùng tỷ lệ trên cổ phiếu đang lưu hành (46/90).",
+   "c": "Mỗi dòng vốn của Z × 46/90: Nợ 4111 số 102, Nợ 421 số 164, Có 419 số 51; LTTM 460 − 215 = 245 (Nợ 269); Có 221 số 460.",
+   "n": "Khoản đầu tư bị tính trùng."
+  },
+  "Tách NCI của Z": {
+   "t": "44/90 vốn của Z thuộc cổ đông ngoài.",
+   "v": "Phụ lục chỉ trình bày phần của X; phần NCI phải tách thêm.",
+   "c": "Theo 44/90, làm tròn để cộng với phần của X đúng bằng số của Z: Nợ 4111 số 98, Nợ 421 số 156; Có 419 số 49; Có 429 số 205.",
+   "n": "Vốn của Z còn sót trên hợp nhất."
+  },
+  "NCI trong lãi năm 20X5 của Z": {
+   "t": "Z lãi 110 tỷ trong năm.",
+   "v": "Phần của cổ đông ngoài phải tách khỏi lợi nhuận của mẹ.",
+   "c": "110 × 44/90 = 54. Ghi Nợ NCI – lãi của NCI, Có 429.",
+   "n": "Lợi nhuận của mẹ cao hơn thực tế."
+  }
+ },
+ "Cổ phiếu ưu đãi và NCI": {
+  "Tách NCI đầu kỳ": {
+   "t": "Công ty con có cổ phiếu phổ thông và cổ phiếu ưu đãi (phân loại vốn chủ). Cổ đông ngoài nắm 40% cổ phiếu phổ thông và 75% cổ phiếu ưu đãi.",
+   "v": "NCI phải tính riêng cho từng loại: mệnh giá ưu đãi theo tỷ lệ ưu đãi; thặng dư và lợi nhuận giữ lại theo tỷ lệ phổ thông.",
+   "c": "Nợ 4111 phổ thông 40.000, Nợ 4111 ưu đãi 75.000, Nợ 4112 số 28.000, Nợ 421 số 8.800; Có 429 số 151.800.",
+   "n": "NCI tính theo một tỷ lệ chung sẽ sai."
+  },
+  "NCI trong năm": {
+   "t": "Lợi nhuận năm của công ty con phải chia giữa mẹ và NCI.",
+   "v": "Cổ tức ưu đãi trừ trước, phần còn lại mới chia theo tỷ lệ phổ thông.",
+   "c": "Theo số liệu Phụ lục, NCI năm nay 71.000. Ghi Nợ NCI – lãi của NCI, Có 429.",
+   "n": "Lợi nhuận của mẹ cao."
+  },
+  "Cổ tức trả cho NCI": {
+   "t": "Công ty con trả cổ tức ưu đãi 12.000 và cổ tức phổ thông 17.000.",
+   "v": "Phần trả cho cổ đông ngoài làm giảm NCI; phần A nhận được loại như cổ tức nội bộ.",
+   "c": "75% × 12.000 + 40% × 17.000 = 15.800. Ghi Nợ 429, Có 421.",
+   "n": "NCI cao hơn thực tế."
+  }
+ },
+ "Công ty con cấp 2": {
+  "Loại trừ đầu tư của cấp 1 vào cấp 2": {
+   "t": "Công ty con cấp 1 mua 80% cấp 2 với giá 190.000. Vốn cấp 2 gồm vốn góp 100.000 và quỹ 80.000.",
+   "v": "Khoản đầu tư của cấp 1 vào cấp 2 cũng là nội bộ, phải loại như loại trừ đầu tư thông thường.",
+   "c": "80% × vốn 100.000 = 80.000; 80% × quỹ 80.000 = 64.000; LTTM 190.000 − 144.000 = 46.000. Có 221 số 190.000.",
+   "n": "Khoản đầu tư bị tính trùng."
+  },
+  "Tách NCI trực tiếp 20% ở cấp 2": {
+   "t": "20% cấp 2 thuộc cổ đông ngoài trực tiếp.",
+   "v": "Tách phần vốn của họ sang NCI.",
+   "c": "Nợ 4111 số 20.000, Nợ 418 số 16.000; Có 429 số 36.000.",
+   "n": "Vốn cấp 2 còn sót trên hợp nhất."
+  },
+  "Bỏ phần LTTM của NCI ở cấp 1": {
+   "t": "LTTM 46.000 do cấp 1 trả, mà cấp 1 có 30% NCI.",
+   "v": "LTTM trên hợp nhất chỉ là phần của tập đoàn. Phần NCI ở cấp 1 đã gián tiếp gánh 30% khoản trả đó.",
+   "c": "30% × 46.000 = 13.800. Ghi Nợ 429, Có 269. LTTM còn 32.200.",
+   "n": "LTTM bị cao hơn phần thật của tập đoàn."
+  },
+  "NCI trong lãi": {
+   "t": "Cấp 1 lãi 2.800, cấp 2 lãi 2.100.",
+   "v": "NCI gồm phần ở cấp 1 và phần ở cấp 2 (trực tiếp và gián tiếp).",
+   "c": "Cấp 1: 10% × 2.800 = 280. Cấp 2: 37% × 2.100 = 777. Cộng 1.057: Nợ NCI – lãi của NCI, Có 429.",
+   "n": "Lợi nhuận của mẹ cao."
+  },
+  "Cổ tức cấp 1 và cấp 2": {
+   "t": "Cấp 1 và cấp 2 đều chia cổ tức. Phần nội bộ 1.800 + 700, phần trả NCI 200 + 300.",
+   "v": "Phần nội bộ loại khỏi thu nhập; phần trả NCI làm giảm NCI.",
+   "c": "Nợ 515 số 2.500, Nợ 429 số 500; Có 421 số 3.000.",
+   "n": "Thu nhập tài chính bị tính trùng."
+  },
+  "Tính lại NCI ở cấp 1": {
+   "t": "Lãi 2.800 của cấp 1 có 700 cổ tức từ cấp 2, vừa bị loại.",
+   "v": "NCI cấp 1 đã được tính trên lãi gồm cả 700, nên phải giảm.",
+   "c": "10% × 700 = 70. Ghi Nợ 429, Có NCI – lãi của NCI.",
+   "n": "NCI cấp 1 được hưởng phần lãi đã bị loại."
+  },
+  "Lãi chưa thực hiện": {
+   "t": "Cấp 2 bán hàng nội bộ; bên mua còn tồn 30%, gồm hai lô có biên lãi 25% và 50%.",
+   "v": "Loại doanh thu, giá vốn và lãi trong tồn kho. Bên bán là cấp 2 nên NCI chịu theo tỷ lệ NCI tại cấp 2.",
+   "c": "600 × 30% × 25% = 45; 400 × 30% × 50% = 60. Nợ 511 số 1.000; Có 632 số 895; Có 156 số 105. NCI chịu 37% × 105 = 39.",
+   "n": "Hàng tồn kho và lợi nhuận cùng cao."
+  }
+ },
+ "Lãi mua rẻ công ty liên kết": {
+  "Ghi lãi mua rẻ": {
+   "t": "Đại An mua 30% Lam Viên giá 270, trong khi 30% tài sản thuần theo giá trị hợp lý là 300. Trên sổ riêng, Đại An chỉ ghi giá gốc 270.",
+   "v": "Tập đoàn mua được một phần tài sản thuần trị giá 300 mà chỉ trả 270, nên có lãi 30 ngay khi mua. Với công ty liên kết, mọi kết quả đi qua một dòng duy nhất là phần lãi trong công ty liên kết, nên lãi mua rẻ cũng vào dòng này, không vào 711 như công ty con.",
+   "c": "Soát lại giá trị hợp lý và giá phí. Còn chênh 300 − 270 = 30 thì ghi Nợ 222 (giá trị đầu tư lên đúng 300), Có LK.",
+   "n": "Khoản đầu tư bị ghi thấp hơn phần tài sản thuần, và lợi nhuận năm mua thiếu 30."
+  },
+  "Phần lãi năm nay": {
+   "t": "Năm 2025 Lam Viên lãi 200. Sổ riêng của Đại An không ghi gì, vì vẫn theo giá gốc.",
+   "v": "Theo phương pháp vốn chủ, phần của tập đoàn trong lãi của công ty liên kết làm tăng giá trị đầu tư và vào kết quả kinh doanh.",
+   "c": "30% × 200 = 60. Ghi Nợ 222, Có LK.",
+   "n": "Thiếu lãi liên kết, giá trị khoản đầu tư bị giữ ở giá gốc."
+  },
+  "Loại cổ tức nhận được": {
+   "t": "Lam Viên chia cổ tức 50; Đại An nhận 15 và ghi vào doanh thu tài chính (515).",
+   "v": "Phần lãi đã ghi qua bút toán phần lãi năm nay. Cổ tức chỉ là nhận lại một phần giá trị đầu tư bằng tiền.",
+   "c": "Ghi Nợ 515, Có 222 số 15. Kiểm tra: 270 + 30 + 60 − 15 = 345 = 30% × 1.150.",
+   "n": "Lãi liên kết bị tính hai lần."
+  },
+  "Mang sang lũy kế": {
+   "t": "Sang năm 2026, sổ riêng vẫn ghi giá gốc 270, và các bút toán năm 2025 không tự mang sang.",
+   "v": "Phần đã ghi năm trước thuộc lợi nhuận các năm trước, nên đi qua 421 chứ không vào kết quả năm nay.",
+   "c": "30 + 60 − 15 = 75. Ghi Nợ 222, Có 421.",
+   "n": "Giá trị đầu tư đầu năm 2026 không khớp số 345 đã chốt."
+  }
+ }
 }
