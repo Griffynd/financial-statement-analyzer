@@ -303,6 +303,7 @@ button.wp { border: 0; cursor: pointer; font-family: inherit; }
 .wp-bang .so { text-align: right; white-space: nowrap; }
 .wp-bang tr.sang td { background: #fff3c4; font-weight: 700; } .wp-bang tr.sang td:first-child { box-shadow: inset 3px 0 #d99a00; } /* v58 */
 .dan-dat { margin: 8px 0 10px; padding: 10px 14px; border-left: 3px solid var(--thong); background: var(--thong-nhat); border-radius: var(--bo); font-size: .9375rem; } .dan-dat p { margin: 4px 0; } /* v59 (Ngo Ba Hung) */
+.lk-dau ul { margin: 4px 0 8px; padding-left: 20px; } .lk-dau li { margin: 4px 0; } .lk-bai { border: 1px solid var(--thong); background: var(--thong-nhat); color: var(--thong); border-radius: var(--bo); padding: 2px 10px; cursor: pointer; font: inherit; font-weight: 600; } .lk-bai[aria-disabled=true] { opacity: .55; cursor: not-allowed; } /* v63 (Ngo Ba Hung) */
 
 </style>
 <script>try{if(!JSON.parse(localStorage.getItem('hoc-hop-nhat-phien')))throw 0}catch(e){document.documentElement.classList.add('khoa')}</script>
@@ -1039,7 +1040,11 @@ function lyThuyet() {
 const YEARS = D.nam;
 let year = 2024, lesson = 0, chot = false;
 const off = new Set();
-const fmt = n => { const v = Math.round(n * 100) / 100; if (!v) return '–'; const s = Math.abs(v).toLocaleString('vi-VN'); return v < 0 ? `(${s})` : s; };
+// v62 (Ngo Ba Hung 2026-12-03): hien du phan thap phan (toi da 6 chu so, chi bo nhieu do may tinh), truoc day lam tron 2 chu so
+const so6 = n => Number(Number(n).toFixed(6));
+const soVN = n => so6(n).toLocaleString('vi-VN', { maximumFractionDigits: 6 });
+const fmt = n => { const v = so6(n); if (!v) return '–'; const s = soVN(Math.abs(v)); return v < 0 ? `(${s})` : s; };
+const pcVN = v => soVN(v * 100) + '%';
 const accName = Object.fromEntries(D.tai_khoan.map(a => [a.ma, a.ten]));
 const CONSOL = D.hop_nhat_dv;
 const ASSOC = D.lien_ket_dv;
@@ -1050,14 +1055,9 @@ const entries = () => D.but_toan_hop_nhat[year];
 const pick = ids => entries().filter(e => idIn(e.id, ids));
 
 // Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v55): nhan WP bam de tai file WP mau trong thu muc wp/
-const WP_FILE = {
-  '00000': '00000 Danh muc WPs V2', 'RPT-001': 'RPT-001 Bang hop nhat tong V1',
-  '23100': '23100 Tiền và tương đương tiền V1', '23300': '23300 Bù trừ công nợ nội bộ V1', '23400': '23400 Hàng tồn kho V1',
-  '23700': '23700 Đầu tư, LTTM và NCI V1', '24400': '24400 Vay và ngân hàng thành viên V2', '25100': '25100 Vốn chủ sở hữu V1',
-  '26010': '26010 Doanh thu, giá vốn, chi phí V1', '26300': '26300 Doanh thu và chi phí tài chính V1'
-};
+const WP_FILE = { '00000': '00000 Danh muc WPs V3', 'RPT-001': 'RPT-001 Bang hop nhat tong V2', '23100': '23100 Tiền và tương đương tiền V2', '23300': '23300 Bù trừ công nợ nội bộ V2', '23400': '23400 Hàng tồn kho V2', '23700': '23700 Đầu tư, LTTM và NCI V2', '24400': '24400 Vay và ngân hàng thành viên V3', '25100': '25100 Vốn chủ sở hữu V2', '26010': '26010 Doanh thu, giá vốn, chi phí V2', '26300': '26300 Doanh thu và chi phí tài chính V2' }; // v62: ban WP hien du thap phan
 // v55b: bo WP ky 2024 nam o wp/2024/, ten file deu la V1
-const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]].replace(/ V\d+$/, ' V1') + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
+const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]].replace(/ V\d+$/, ' V2') + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
 // v56 (Ngo Ba Hung 2026-12-03): chi ro sheet trong file ung voi chi muc WP
 const WP_SHEET = { '23700.T02': 'sheet "T02 Phan loai": phân loại khoản đầu tư (công ty con, liên kết, khác)', '23700.T03': 'sheet "T03 Cong ty con": loại khoản đầu tư, tính LTTM và NCI ngày mua', '23700.T04': 'sheet "T04 Lien ket": phương pháp vốn chủ cho công ty liên kết', '23700.T09': 'sheet "T09 NCI": lợi ích cổ đông không kiểm soát trong kỳ', '23300.T01': 'sheet "T01 Ma tran": ma trận đối chiếu công nợ nội bộ', '23400.T01': 'sheet "T01 Lai chua TH": lãi chưa thực hiện trong hàng tồn kho', '24400.T01': 'sheet "T01 Vay noi bo": đối chiếu vay, cho vay nội bộ', '24400.T03': 'sheet "T03 Ngan hang TV": tiền gửi, cho vay với ngân hàng thành viên', '25100': 'sheet "Control component" và "AJE": vốn chủ sở hữu', '26010': 'sheet "AJE": doanh thu, giá vốn nội bộ', '26300': 'sheet "AJE": doanh thu, chi phí tài chính nội bộ', '23100': 'sheet "Summary": tiền và tương đương tiền' };
 const wpCho = ma => WP_SHEET[ma] || 'sheet "Summary" và "AJE"';
@@ -1075,7 +1075,7 @@ async function xemWp(ma, bt) {
   veWp(dl, (t && Object.keys(tep).find(k => k.startsWith(t + ' '))) || (bt ? 'AJE' : 'Summary'));
 }
 function veWp(dl, ten) {
-  const { ma, goc, bt, tep } = dl.ctx, fmt = v => v == null ? '' : typeof v === 'number' ? v.toLocaleString('vi-VN', { maximumFractionDigits: 2 }) : String(v);
+  const { ma, goc, bt, tep } = dl.ctx, fmt = v => v == null ? '' : typeof v === 'number' ? soVN(v) : String(v); // v62
   // v58 (Ngo Ba Hung 2026-12-03): to dam dung cho trong moi sheet: AJE theo so but toan; sheet T theo don vi nhac trong dien giai; Summary/Note theo tai khoan
   const laBt = r => bt && (String(r[0]) === bt || String(r[0]).split('.')[0] === bt);
   const aje = (tep.AJE || []).filter(laBt), dg = aje.map(r => r[2]).join(' '), tk = new Set(aje.map(r => String(r[3])));
@@ -1104,14 +1104,79 @@ function wpDauBai(main) {
   main.querySelector('.bai-dau').after(d);
 }
 //--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v55) ---*
+// v63 (Ngo Ba Hung 2026-12-03): lien ket hai chieu giua bai sau va bai truoc ma no dung lai.
+// Khoa: bai sau > [bai truoc, noi dung dung lai]. Nut ca hai chieu chi mo khi bai truoc da hoc xong (da danh dau ✓ o nam bat ky).
+const LK_BAI = {
+  'Đầu tư và LTTM': [['Tập đoàn mẫu', 'phân loại con, liên kết và tỷ lệ sở hữu']],
+  'Hàng tồn kho nội bộ': [['Cộng ngang', 'số cộng ngang trước khi loại trừ']],
+  'Công nợ và vay nội bộ': [['Cộng ngang', 'số cộng ngang trước khi bù trừ']],
+  'Ma trận công nợ': [['Công nợ và vay nội bộ', 'bù trừ công nợ E09, xử lý chênh lệch E09a']],
+  'Cổ tức nội bộ': [['Đầu tư và LTTM', 'tỷ lệ sở hữu và NCI của từng công ty con']],
+  'Cổ đông không kiểm soát': [['Đầu tư và LTTM', 'NCI tại ngày mua (E02, E03)'], ['Hàng tồn kho nội bộ', 'lãi chưa thực hiện bên bán (E07) làm giảm NCI'], ['Cổ tức nội bộ', 'cổ tức trả NCI (E13, E14)']],
+  'Công ty liên kết': [['Tập đoàn mẫu', 'phân loại liên kết theo biểu quyết gộp']],
+  'Thực hành bảng hợp nhất': [['Đầu tư và LTTM', 'bút toán E00 đến E04'], ['Hàng tồn kho nội bộ', 'bút toán E05 đến E08'], ['Công nợ và vay nội bộ', 'bút toán E09 đến E11, E18 đến E21'], ['Cổ tức nội bộ', 'bút toán E12 đến E14'], ['Cổ đông không kiểm soát', 'bút toán E15'], ['Công ty liên kết', 'bút toán E16, E17']],
+  'Báo cáo hợp nhất': [['Thực hành bảng hợp nhất', 'số cột hợp nhất']],
+  'Phạm vi và tỷ lệ': [['Tập đoàn mẫu', 'cơ cấu sở hữu của tập đoàn']],
+  'Tính tỷ lệ và phân loại lại': [['Phạm vi và tỷ lệ', 'tỷ lệ biểu quyết và tỷ lệ lợi ích']],
+  'Bảng tách chênh lệch đầu tư': [['Đầu tư và LTTM', 'bút toán loại trừ đầu tư tại ngày mua']],
+  'Make up và Revert': [['Tính tỷ lệ và phân loại lại', 'phân loại trên tập đoàn'], ['Công ty liên kết', 'phương pháp vốn chủ']],
+  'Mua rẻ và mua nhiều lần': [['Đầu tư và LTTM', 'cách tính LTTM'], ['Công ty liên kết', 'giá trị theo vốn chủ của phần đã nắm']],
+  'Vốn công ty con biến động': [['Cổ đông không kiểm soát', 'phần tài sản thuần của NCI']],
+  'Đổi trạng thái': [['Đầu tư và LTTM', 'loại trừ đầu tư khi còn là con'], ['Công ty liên kết', 'phương pháp vốn chủ cho phần còn giữ']],
+  'Chuyển giao trong tập đoàn': [['Cổ đông không kiểm soát', 'chia lại phần của mẹ và NCI']],
+  'Sáp nhập công ty con': [['Đầu tư và LTTM', 'giá phí và tài sản thuần']],
+  'Thu chi khác chỉ tiêu': [['Hàng tồn kho nội bộ', 'loại doanh thu, giá vốn nội bộ (E05)']],
+  'Dự phòng nội bộ': [['Công nợ và vay nội bộ', 'công nợ nội bộ đã bù trừ']],
+  'Hàng thành TSCĐ, góp vốn, dự phòng hàng': [['Hàng tồn kho nội bộ', 'lãi chưa thực hiện và thuế hoãn lại (E07, E08)']],
+  'Ngân hàng thành viên': [['Công nợ và vay nội bộ', 'tiền gửi, cho vay ngân hàng thành viên (E18 đến E21)']],
+  'Công trình và tài sản nội bộ': [['Hàng thành TSCĐ, góp vốn, dự phòng hàng', 'lãi nội bộ trong tài sản']],
+  'BCC có báo cáo riêng': [['Công nợ và vay nội bộ', 'bù trừ công nợ'], ['Hàng tồn kho nội bộ', 'lãi chưa thực hiện']],
+  'Bao tiêu và khí trả trước': [['Hàng tồn kho nội bộ', 'loại doanh thu, giá vốn nội bộ']],
+  'Qua nhà điều hành': [['Hàng tồn kho nội bộ', 'loại doanh thu và lãi chưa thực hiện']],
+  'Khép sổ': [['Thực hành bảng hợp nhất', 'bảng hợp nhất đã lập']],
+  'Lưu chuyển tiền tệ hợp nhất': [['Báo cáo hợp nhất', 'bảng cân đối và kết quả hợp nhất']],
+  'Thuyết minh và bên liên quan': [['Báo cáo hợp nhất', 'số trình bày trên báo cáo']],
+  'Từ cộng ngang đến hợp nhất': [['Cộng ngang', 'bảng cộng ngang'], ['Thực hành bảng hợp nhất', 'các bút toán hợp nhất']],
+  'Bắt lỗi bảng hợp nhất': [['Thực hành bảng hợp nhất', 'các bút toán hợp nhất']],
+  'Giá trị hợp lý khác ghi sổ': [['Đầu tư và LTTM', 'loại trừ đầu tư, LTTM'], ['Cổ đông không kiểm soát', 'NCI trong lợi nhuận']],
+  'Cổ tức trước ngày mua': [['Cổ tức nội bộ', 'loại cổ tức từ lợi nhuận sau ngày mua'], ['Giá trị hợp lý khác ghi sổ', 'cùng ví dụ A mua B']],
+  'Bán TSCĐ cũ trong nội bộ': [['Hàng thành TSCĐ, góp vốn, dự phòng hàng', 'lãi nội bộ thực hiện dần qua khấu hao']],
+  'Giao dịch với liên kết': [['Công ty liên kết', 'phương pháp vốn chủ'], ['Hàng tồn kho nội bộ', 'lãi chưa thực hiện']],
+  'Cổ phiếu quỹ ở con và liên kết': [['Vốn công ty con biến động', 'con mua cổ phiếu quỹ'], ['Mua rẻ và mua nhiều lần', 'đánh giá lại phần đã nắm khi đạt kiểm soát']],
+  'Cổ phiếu ưu đãi và NCI': [['Cổ đông không kiểm soát', 'tính NCI'], ['Cổ tức nội bộ', 'loại cổ tức nội bộ']],
+  'Công ty con cấp 2': [['Đầu tư và LTTM', 'loại trừ đầu tư, LTTM'], ['Cổ đông không kiểm soát', 'NCI trực tiếp và gián tiếp']],
+  'Lưu chuyển tiền khi mua, bán con': [['Lưu chuyển tiền tệ hợp nhất', 'lập lưu chuyển tiền hợp nhất']],
+  'Lãi mua rẻ công ty liên kết': [['Mua rẻ và mua nhiều lần', 'lãi mua rẻ khi mua công ty con'], ['Công ty liên kết', 'phương pháp vốn chủ']],
+};
+const idxBai = t => LESSONS.findIndex(l => l.t === t);
+const xongBai = i => YEARS.some(y => seen.has(seenKey(i, y)));
+function lkDauBai(main) {
+  const t = LESSONS[lesson].t, nut = (i, ve, moTa) => {
+    const mo = xongBai(ve);
+    return `<li><button type="button" class="lk-bai" data-lk="${i}" ${mo ? '' : `aria-disabled="true" title="Học xong bài ${ve + 1} ${LESSONS[ve].t} để mở liên kết"`}>${mo ? '' : '🔒 '}Bài ${i + 1}. ${LESSONS[i].t}</button> <span class="small">${moTa}</span></li>`;
+  };
+  const truoc = (LK_BAI[t] || []).map(([b, m]) => [idxBai(b), m]).filter(([i]) => i >= 0 && i < lesson);
+  const sau = Object.entries(LK_BAI).flatMap(([s2, ds]) => ds.filter(([b]) => b === t).map(([, m]) => [idxBai(s2), m])).filter(([i]) => i > lesson);
+  if (!truoc.length && !sau.length) return;
+  const d = document.createElement('div'); d.className = 'card lk-dau';
+  d.innerHTML = `<h3>🔗 Liên kết với bài khác</h3>${truoc.length ? `<p><b>Bài này dùng lại:</b></p><ul>${truoc.map(([i, m]) => nut(i, i, m)).join('')}</ul>` : ''}${sau.length ? `<p><b>Được dùng lại ở:</b></p><ul>${sau.map(([i, m]) => nut(i, lesson, m)).join('')}</ul>` : ''}<p class="small lk-tb" role="status"></p>`;
+  (main.querySelector('.wp-dau') || main.querySelector('.bai-dau')).after(d);
+}
 // v59 (Ngo Ba Hung 2026-12-03): loi dan dat vi sao co but toan (src/dan-dat.json, bien DD), hien ngay trong bai
 const ddHtml = (t, v, c, n) => `<div class="dan-dat"><p><b>Tình huống trên sổ riêng:</b> ${t}</p><p><b>Vì sao tập đoàn phải điều chỉnh:</b> ${v}</p><p><b>Từng bước ra bút toán:</b> ${c}</p><p><b>Nếu bỏ sót:</b> ${n}</p></div>`;
 const danDat = id => { const d = DD[id.split('.')[0]]; return d ? ddHtml(d.tinh_huong, d.vi_sao, d.cach_nghi, d.neu_khong) : ''; };
 // v59b: but toan trong bai tinh huong rieng, tra theo ten bai dang mo va tieu de but toan (src/dan-dat-bai.json, bien DDB)
 const danDatBai = title => { const d = (DDB[LESSONS[lesson].t] || {})[title]; return d ? ddHtml(d.t, d.v, d.c, d.n) : ''; };
+// v62 (Ngo Ba Hung 2026-12-03): cau giai thich trong du-lieu.json (so final, khong sua file) co so da lam tron; luc hien thi thay bang so du thap phan tinh tu chinh du lieu
+const gtDayDu = e => {
+  const id = e.id.split('.'), g = e.giai_thich;
+  if (id[0] === 'E15') { const n = D.nci_chi_tiet[year]; return g.replace(/(Cát Tường[^=]*= )-?[\d.]+/, '$1' + soVN(n.B)).replace(/(Đông Hải[^=]*= )-?[\d.]+/, '$1' + soVN(n.C)); }
+  if (id[0] === 'E16') { const lk = D.lien_ket[id[1] || 'D']; return lk ? g.replace(/LTTM ngầm [\d.,]+/, 'LTTM ngầm ' + soVN(lk.lttm / 10) + ' (' + soVN(lk.lttm) + ' / 10 năm)') : g; }
+  return g;
+};
 function entryHtml(e) {
   const rows = e.dong.map(l => `<tr><td class="l">${l.no ? 'Nợ' : 'Có'} ${l.tk} – ${accName[l.tk]}</td><td>${fmt(l.no)}</td><td>${fmt(l.co)}</td></tr>`).join('');
-  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp, e.id) : ''}</h3>${danDat(e.id)}<p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
+  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp, e.id) : ''}</h3>${danDat(e.id)}<p class="why">${gtDayDu(e)}</p>${UNIT('triệu VND')}
     <div class="scroll"><table><thead><tr><th class="l">Tài khoản</th><th>Nợ</th><th>Có</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 function entriesCard(ids) {
@@ -1120,7 +1185,7 @@ function entriesCard(ids) {
 }
 function quiz(id, question, answer, explain) {
   return `<div class="card quiz"><label for="${id}">${question}</label>
-    <input id="${id}" inputmode="numeric" autocomplete="off"> <button class="btn" data-quiz="${id}" data-ans="${answer}">Kiểm tra</button>
+    <input id="${id}" inputmode="decimal" autocomplete="off"> <button class="btn" data-quiz="${id}" data-ans="${answer}">Kiểm tra</button>
     <span class="fb" id="${id}-fb" role="status" data-explain="${explain}"></span></div>`;
 }
 const UNIT = t => `<p class="unit">Đơn vị: ${t}</p>`;
@@ -1174,7 +1239,7 @@ function overview() {
   return `<div class="card" data-ghi="tomtat"><h3>Tóm tắt bộ dữ liệu năm ${year}</h3>
     <p>Đây là số liệu giả lập, đơn vị triệu VND, ${chot ? 'gồm hai năm ' + YEARS.join(' và ') : 'bắt đầu với năm 2024; năm 2025 mở sau khi chốt số'}. Hợp nhất nhỏ hơn cộng ngang vì đã loại các quan hệ nội bộ.</p>
     ${table(['Đơn vị', 'Doanh thu', 'Lợi nhuận sau thuế', 'Tổng tài sản'], [...CONSOL.map(e => [short(e), ...num(e)]), ['Cộng ngang', ...sum], ['Hợp nhất', ...keyNums(D.hop_nhat[year])]], true)}
-    <h3 style="margin-top:14px">Công ty liên kết, không nằm trong cộng ngang</h3>${table(['Đơn vị', 'Doanh thu', 'Lợi nhuận sau thuế', 'Tổng tài sản', 'Tỷ lệ'], ASSOC.map(e => [short(e), ...num(e), Math.round(D.lien_ket[e].ty_le * 100) + '%']))}<p style="margin-top:10px">Tập đoàn chỉ ghi phần lãi theo tỷ lệ sở hữu của từng công ty liên kết.</p></div>
+    <h3 style="margin-top:14px">Công ty liên kết, không nằm trong cộng ngang</h3>${table(['Đơn vị', 'Doanh thu', 'Lợi nhuận sau thuế', 'Tổng tài sản', 'Tỷ lệ'], ASSOC.map(e => [short(e), ...num(e), pcVN(D.lien_ket[e].ty_le)]))}<p style="margin-top:10px">Tập đoàn chỉ ghi phần lãi theo tỷ lệ sở hữu của từng công ty liên kết.</p></div>
     <div class="card" data-ghi="quanhe"><h3>Quan hệ nội bộ cần xử lý</h3>
     ${table(['Nội dung', ...YS.map(String)], [
       per('Doanh thu bán hàng nội bộ', y => entrySum(y, ['E05'])),
@@ -1207,7 +1272,7 @@ const pllBut = (x, rows) => {
   return [name[x.sau], name[x.ghi]];
 };
 function groupTree() {
-  const SH = D.so_huu, pc = v => (Math.round(v * 1000) / 10).toLocaleString('vi-VN') + '%';
+  const SH = D.so_huu, pc = pcVN; // v62
   const isAs = e => ASSOC.includes(e), first = e => SH[e].ben_giu[0].dv;
   const nm = e => short(e);
   const row = (e, holder, last) => {
@@ -1251,7 +1316,7 @@ const PL_OPT = ['Công ty con', 'Liên kết', 'Đầu tư khác'];
 const plKeys = () => Object.keys(D.so_huu);
 const plRight = e => CONSOL.includes(e) ? 'Công ty con' : 'Liên kết';
 const pl1Done = () => plKeys().every(e => pl1[e] === plRight(e));
-const pc1 = v => (Math.round(v * 1000) / 10).toLocaleString('vi-VN') + '%';
+const pc1 = pcVN; // v62
 // Sua boi Ngo Ba Hung - Ngay: 2026-11-11 (V37): tinh ty le so huu truoc, roi xet bieu quyet
 const plBy = v => v > .5 ? 'Công ty con' : v >= .2 ? 'Liên kết' : 'Đầu tư khác';
 function plWhy(e) {
@@ -1332,7 +1397,7 @@ const LESSONS = [
       return `${year === 2025 ? bridgeCard() : ''}<div class="card"><h2>Cộng ngang năm ${year}</h2><p>Bước đầu tiên: cộng số dư từng tài khoản của công ty mẹ và các công ty con. Nợ là số dương, Có nằm trong ngoặc. Các công ty liên kết không có mặt ở đây.</p>
         <p>Số cộng ngang chưa phải số hợp nhất: nó còn chứa khoản đầu tư, vốn công ty con và các giao dịch nội bộ.</p>${table(['Tài khoản', ...CONSOL.map(short), 'Cộng ngang'], rows)}</div>`; } },
   { t: 'Đầu tư và LTTM', r: () => {
-      const rows = Object.keys(G).map(e => [short(e), G[e].gia_goc, G[e].tai_san_thuan, Math.round(G[e].ty_le * 100) + '%', G[e].lttm]);
+      const rows = Object.keys(G).map(e => [short(e), G[e].gia_goc, G[e].tai_san_thuan, pcVN(G[e].ty_le), G[e].lttm]);
       return `<div class="card"><h2>Loại trừ đầu tư và lợi thế thương mại</h2><p>Khoản đầu tư của công ty mẹ và vốn của công ty con tại ngày mua là hai mặt của cùng một số, nên phải xóa cùng nhau.</p>
         <p><strong>LTTM = Giá gốc − Tỷ lệ sở hữu × Tài sản thuần tại ngày mua.</strong> Trong bộ data này LTTM được phân bổ đều trong 10 năm, mức tối đa TT202 cho phép. Nếu có bằng chứng tổn thất vượt mức phân bổ hằng năm thì ghi nhận ngay trong kỳ.</p>
         ${table(['Công ty', 'Giá gốc', 'Tài sản thuần', 'Tỷ lệ', 'LTTM'], rows)}</div>
@@ -1394,7 +1459,7 @@ const LESSONS = [
         ${entriesCard(['E15a', 'E15'])}
         ${year === 2025 ? quiz('q-nci', 'Cuối 2025, vốn chủ Cát Tường 5.758, lãi chưa thực hiện sau thuế 300; vốn chủ Đông Hải 1.837. Phần NCI của riêng hai đơn vị này (30% Cát Tường, 40% Đông Hải) là bao nhiêu (làm tròn đến triệu)?', 2372, '30% × (5.758 − 300) + 40% × 1.837 = 1.637 + 735. NCI trên bảng cân đối còn gồm các công ty con khác.') : ''}`; } },
   { t: 'Công ty liên kết', r: () => `<div class="card"><h2>Công ty liên kết: phương pháp vốn chủ</h2><p>Công ty liên kết không được cộng ngang. Khoản đầu tư ghi theo giá gốc, tăng theo phần lãi của Đại An, giảm theo cổ tức nhận. LTTM của liên kết nằm trong giá trị đầu tư và không phân bổ, khác với công ty con.</p>
-      ${(() => { const sh = (e, y) => D.lien_ket[e].lntt[y] * D.lien_ket[e].ty_le - D.lien_ket[e].lttm / 10, dv = (e, y) => D.lien_ket[e].co_tuc[y] * D.lien_ket[e].ty_le; const rows = ASSOC.map(e => [short(e) + ' (' + Math.round(D.lien_ket[e].ty_le * 100) + '%)', D.lien_ket[e].gia_goc, sh(e, 2024), -dv(e, 2024), sh(e, 2025), -dv(e, 2025), D.lien_ket[e].gia_goc + sh(e, 2024) - dv(e, 2024) + sh(e, 2025) - dv(e, 2025)]); return table(['Giá trị đầu tư', 'Giá gốc', 'Phần lãi 2024', 'Cổ tức 2024', 'Phần lãi 2025', 'Cổ tức 2025', 'Cuối 2025'], [...rows, ['Cộng', ...[1, 2, 3, 4, 5, 6].map(i => rows.reduce((t, r) => t + r[i], 0))]], true); })()}</div>${entriesCard(['E16a', 'E16', 'E17'])}
+      ${(() => { const sh = (e, y) => D.lien_ket[e].lntt[y] * D.lien_ket[e].ty_le - D.lien_ket[e].lttm / 10, dv = (e, y) => D.lien_ket[e].co_tuc[y] * D.lien_ket[e].ty_le; const rows = ASSOC.map(e => [short(e) + ' (' + pcVN(D.lien_ket[e].ty_le) + ')', D.lien_ket[e].gia_goc, sh(e, 2024), -dv(e, 2024), sh(e, 2025), -dv(e, 2025), D.lien_ket[e].gia_goc + sh(e, 2024) - dv(e, 2024) + sh(e, 2025) - dv(e, 2025)]); return table(['Giá trị đầu tư', 'Giá gốc', 'Phần lãi 2024', 'Cổ tức 2024', 'Phần lãi 2025', 'Cổ tức 2025', 'Cuối 2025'], [...rows, ['Cộng', ...[1, 2, 3, 4, 5, 6].map(i => rows.reduce((t, r) => t + r[i], 0))]], true); })()}</div>${entriesCard(['E16a', 'E16', 'E17'])}
       ${box('Theo VAS 07', table(['Việc', 'Quy định'], [['Ảnh hưởng đáng kể', 'Từ 20% quyền biểu quyết, trừ khi có quy định hoặc thỏa thuận khác; xét cả đại diện HĐQT, tham gia chính sách, giao dịch quan trọng'], ['BCTC riêng', 'Giá gốc'], ['Hợp nhất', 'Vốn chủ, trừ khi dự kiến thanh lý dưới 12 tháng hoặc bị hạn chế khắt khe dài hạn'], ['Lỗ vượt giá trị đầu tư', 'Ghi đến 0 rồi dừng, trừ khi có nghĩa vụ trả thay; lãi sau đó chỉ ghi khi đã bù hết phần lỗ chưa ghi'], ['Báo cáo khác ngày', 'Điều chỉnh các giao dịch và sự kiện trọng yếu trong khoảng lệch'], ['Trình bày', 'Khoản mục dài hạn riêng; phần lãi, lỗ là khoản mục riêng; danh sách liên kết và tỷ lệ']]) + '<p style="margin-top:10px">VAS 07 đoạn 12 nói phân bổ dần chênh lệch giữa giá gốc và phần sở hữu; TT202 Điều 62 nói LTTM của liên kết không phân bổ. Bài theo TT202, người học nên biết hai nguồn nói khác nhau.</p>')}
       ${quiz('a-as', 'Liên kết lỗ 5.000, nhà đầu tư giữ 30%, giá trị đầu tư đang 1.200, không có nghĩa vụ trả thay. Ghi nhận phần lỗ bao nhiêu?', 1200, '30% × 5.000 = 1.500 nhưng chỉ ghi đến khi giá trị đầu tư bằng 0.')}` },
   { t: 'Thực hành bảng hợp nhất', r: () => `<div class="card"><h2>Bảng hợp nhất năm ${year}</h2>
@@ -1482,7 +1547,7 @@ const ADV = [
       ${quiz('a-vote', 'Theo bảng cổ phiếu quỹ trên, tỷ lệ biểu quyết của Đại An là bao nhiêu phần trăm?', 50, '450 / 900 = 50%, trong khi tỷ lệ vốn chỉ là 450 / 1.000 = 45%.')}` },
   { t: 'Tính tỷ lệ và phân loại lại', r: () => {
       const rows = PLL.map(x => { const g = PLL.filter(y => y.dt === x.dt); return { ...x, bq: g.reduce((a, y) => a + y.tl, 0), lich: g.reduce((a, y) => a + PLL_LOI_ICH[y.dv] * y.tl, 0), sau: pllSau(x, g) }; });
-      const pc = v => (Math.round(v * 1000) / 10).toLocaleString('vi-VN') + '%';
+      const pc = pcVN; // v62
       const moi = rows.filter(x => x.ghi !== x.sau);
       return `<div class="card"><h2>Tính tỷ lệ và phân loại lại danh mục đầu tư</h2>${CASE}
       <p>Mỗi đơn vị chỉ thấy phần mình nắm, nên cuối kỳ phải gom toàn bộ danh mục về một bảng: mỗi dòng là một đơn vị đầu tư vào một công ty. Từ đó tính hai tỷ lệ, kết luận phân loại trên tập đoàn, rồi ghi bút toán cho dòng nào khác với sổ của đơn vị.</p>
@@ -1813,7 +1878,7 @@ function bankCard() {
       [short(g.ben_gui) + ' gửi tiền không kỳ hạn', g.so_du, g.so_du, 0], [short(v.ben_vay) + ' vay ' + b, v.so_du, v.so_du, 0],
       ['Lãi tiền gửi trong năm', g.lai, g.lai, 0], ['Lãi cho vay trong năm', v.lai, v.lai, 0]])}
     ${box('Cách làm theo hồ sơ làm việc', '<ol><li>Đối chiếu từng đơn vị: số ngân hàng ghi (tiền gửi khách hàng, cho vay khách hàng) với số đơn vị ghi (tiền gửi, khoản vay). Lệch thì tìm nguyên nhân trước.</li><li>Bù trừ tiền gửi nội bộ với tiền gửi của khách hàng (E18), khoản cho vay với khoản vay (E19).</li><li>Loại thu nhập và chi phí lãi (E20, E21); nếu có lãi dự thu, dự trả cuối kỳ thì bù trừ tương tự.</li><li>Khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ.</li><li>Tiền gửi không kỳ hạn hoặc kỳ hạn từ 3 tháng trở xuống là tiền và tương đương tiền (' + wpTag('23100') + '); dài hơn là đầu tư nắm giữ đến ngày đáo hạn.</li></ol><p>Hồ sơ mẫu: ' + wpTag('24400.T03') + '</p>')}
-    ${quiz('q-bank', 'Năm ' + year + ': tiền gửi của khách hàng trên sổ ' + b + ' là ' + fmt(-D.tb[year][nh.dv]['311TG']) + '. Trên hợp nhất còn bao nhiêu?', Math.round(-D.tb[year][nh.dv]['311TG'] - g.so_du), 'Trừ phần tiền gửi của ' + short(g.ben_gui) + ': ' + fmt(-D.tb[year][nh.dv]['311TG']) + ' − ' + fmt(g.so_du) + '.')}
+    ${quiz('q-bank', 'Năm ' + year + ': tiền gửi của khách hàng trên sổ ' + b + ' là ' + fmt(-D.tb[year][nh.dv]['311TG']) + '. Trên hợp nhất còn bao nhiêu?', so6(-D.tb[year][nh.dv]['311TG'] - g.so_du), 'Trừ phần tiền gửi của ' + short(g.ben_gui) + ': ' + fmt(-D.tb[year][nh.dv]['311TG']) + ' − ' + fmt(g.so_du) + '.')}
     ${entriesCard(['E18', 'E19', 'E20', 'E21'])}</div>`;
 }
 function renderSheet() {
@@ -2058,8 +2123,8 @@ document.addEventListener('input', ev => {
 //--- Ket thuc sua Ngo Ba Hung 2026-11-11 (V36) ---*
 function checkQuiz(t) {
   const id = t.dataset.quiz, fb = document.getElementById(id + '-fb');
-  const raw = document.getElementById(id).value.replace(/[.,\s]/g, '');
-  const ok = raw !== '' && Number(raw) === Number(t.dataset.ans);
+  const raw = document.getElementById(id).value.replace(/[.\s]/g, '').replace(',', '.'); // v62: nhan phan thap phan sau dau phay
+  const ok = raw !== '' && Math.abs(Number(raw) - Number(t.dataset.ans)) < 1e-6;
   fb.className = 'fb ' + (ok ? 'ok' : 'no');
   fb.textContent = ok ? 'Đúng. ' + fb.dataset.explain : 'Chưa đúng. Cách tính: ' + fb.dataset.explain;
 }
@@ -2151,6 +2216,7 @@ function render(focus) {
   const h2Dau = main.querySelector('.card > h2');
   if (h2Dau && h2Dau.textContent.trim() === LESSONS[lesson].t) h2Dau.hidden = true;
   wpDauBai(main); // v56 (Ngo Ba Hung)
+  lkDauBai(main); // v63 (Ngo Ba Hung)
   ganGhiPhan(main); main.classList.toggle('an-ghi', anGhi); // v47 (Ngo Ba Hung)
   ganGhim(); // v50 (Ngo Ba Hung)
   renderSheet();
@@ -2175,6 +2241,7 @@ document.addEventListener('click', ev => {
   else if (t.dataset.chot) { chot = true; year = 2025; lesson = LESSONS.findIndex(l => l.t === 'Cộng ngang'); render(true); }
   else if (t.dataset.y) { if (t.getAttribute('aria-disabled') === 'true') return khoaNam(); year = +t.dataset.y; render(); } // v48 (Ngo Ba Hung)
   else if (t.dataset.pl) { pl1[t.dataset.pl] = t.dataset.plo; render(); saveProgress(); }
+  else if (t.dataset.lk !== undefined) { if (t.getAttribute('aria-disabled') === 'true') { t.closest('.lk-dau').querySelector('.lk-tb').textContent = t.title + '.'; return; } if (+t.dataset.lk > 0 && !pl1Done()) return khoaBai(+t.dataset.lk); lesson = +t.dataset.lk; render(true); } // v63 (Ngo Ba Hung)
   else if (t.dataset.l !== undefined) { if (+t.dataset.l > 0 && !pl1Done()) return khoaBai(+t.dataset.l); lesson = +t.dataset.l; render(true); }
   else if (t.dataset.all) { entries().forEach(e => t.dataset.all === 'off' ? off.add(year + e.id) : off.delete(year + e.id)); render(); }
   else if (t.dataset.quiz) {
