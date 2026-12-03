@@ -919,7 +919,7 @@ async function cloudPush(data, keepalive) {
 }
 // An tab hoac dong tab: day ngay thay doi dang cho, khong doi het 1,5 giay
 function cloudFlush() {
-  if (!SB_ON || !sess || !cloudTimer) return;
+  if (!SB_ON || !sess || !cloudTimer || !saveOn) return; // v60 (Ngo Ba Hung): da xoa tien do thi khong day trang thai cu len lai
   clearTimeout(cloudTimer); cloudTimer = null;
   cloudPush(stateNow(), true).catch(() => {});
 }
@@ -1180,7 +1180,7 @@ document.addEventListener('click', ev => {
     if (!confirm(sess ? 'Xóa toàn bộ tiến độ và ghi chú của tài khoản này?' : 'Xóa toàn bộ tiến độ đã lưu trên trình duyệt này?')) return;
     saveOn = false;
     try { localStorage.removeItem(SAVE_KEY); } catch (e) {}
-    if (sess) { clearTimeout(cloudTimer); cloudPush({}).finally(() => location.reload()); return; }
+    if (sess) { clearTimeout(cloudTimer); cloudTimer = null; /* v60 (Ngo Ba Hung 2026-12-03): truoc day cloudTimer van con nen luc tai lai trang, pagehide day trang thai cu len de lai tien do vua xoa */ cloudPush({}).finally(() => location.reload()); return; }
     location.reload();
     return;
   }
