@@ -38,12 +38,19 @@ async function xemWp(ma, bt) {
 }
 function veWp(dl, ten) {
   const { ma, goc, bt, tep } = dl.ctx, fmt = v => v == null ? '' : typeof v === 'number' ? v.toLocaleString('vi-VN', { maximumFractionDigits: 2 }) : String(v);
-  const sang = r => bt && /^AJE/.test(ten) && (String(r[0]) === bt || String(r[0]).split('.')[0] === bt);
+  // v58 (Ngo Ba Hung 2026-12-03): to dam dung cho trong moi sheet: AJE theo so but toan; sheet T theo don vi nhac trong dien giai; Summary/Note theo tai khoan
+  const laBt = r => bt && (String(r[0]) === bt || String(r[0]).split('.')[0] === bt);
+  const aje = (tep.AJE || []).filter(laBt), dg = aje.map(r => r[2]).join(' '), tk = new Set(aje.map(r => String(r[3])));
+  const sang = r => !bt ? false : /^AJE/.test(ten) ? laBt(r) : /^T\d/.test(ten) ? r.some(v => typeof v === 'string' && new RegExp('(^|[^\w.])' + bt + '(?![\w])').test(v)) || (typeof r[0] === 'string' && r[0].length > 1 && dg.includes(r[0])) : /^(Summary|Note for FS)$/.test(ten) && tk.has(String(r[0]));
   const rows = tep[ten] || [];
   dl.innerHTML = `<div class="wp-xem-dau"><strong>WP ${goc} · số kỳ ${year}</strong><span><a class="btn ghost" href="${wpUrl(ma)}" download>⬇ Tải file</a> <button type="button" class="btn" data-dong>Đóng</button></span></div>
   <div class="wp-tabs">${Object.keys(tep).map(k => `<button type="button" data-tab="${k}" aria-pressed="${k === ten}">${k}</button>`).join('')}</div>
-  ${bt && /^AJE/.test(ten) ? `<p class="small">Dòng tô màu là bút toán ${bt} của bài.</p>` : ''}
+  ${bt ? `<p class="small">Dòng tô đậm: ${/^AJE/.test(ten) ? 'các dòng của bút toán ' + bt : /^T\d/.test(ten) ? 'đơn vị liên quan tới bút toán ' + bt : 'tài khoản mà bút toán ' + bt + ' ghi vào'}.</p>` : ''}
   <div class="wp-bang"><table>${rows.map((r, i) => `<tr${sang(r) ? ' class="sang"' : ''}>${r.map(v => { const c = i < 3 && !r.some(x => typeof x === 'number') ? 'th' : 'td'; return `<${c}${typeof v === 'number' ? ' class="so"' : ''}>${fmt(v)}</${c}>`; }).join('')}</tr>`).join('')}</table></div>`;
+  if (bt && /^T\d/.test(ten) && !dl.querySelector('tr.sang')) { // v58: but toan tinh tren ca bang (vd phan bo LTTM, NCI) thi to moi dong so lieu
+    dl.querySelectorAll('tr').forEach(tr => tr.querySelector('td.so') && tr.classList.add('sang'));
+    const g = dl.querySelector('p.small'); if (g) g.textContent = `Dòng tô đậm: bút toán ${bt} tính trên cả các dòng số liệu của bảng này.`;
+  }
   dl.querySelector('tr.sang')?.scrollIntoView({ block: 'center' });
 }
 // v56: khung tai file o dau bai, gom moi WP bai co, ghi sheet va but toan tuong ung
@@ -59,9 +66,14 @@ function wpDauBai(main) {
   main.querySelector('.bai-dau').after(d);
 }
 //--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v55) ---*
+// v59 (Ngo Ba Hung 2026-12-03): loi dan dat vi sao co but toan (src/dan-dat.json, bien DD), hien ngay trong bai
+const ddHtml = (t, v, c, n) => `<div class="dan-dat"><p><b>Tình huống trên sổ riêng:</b> ${t}</p><p><b>Vì sao tập đoàn phải điều chỉnh:</b> ${v}</p><p><b>Từng bước ra bút toán:</b> ${c}</p><p><b>Nếu bỏ sót:</b> ${n}</p></div>`;
+const danDat = id => { const d = DD[id.split('.')[0]]; return d ? ddHtml(d.tinh_huong, d.vi_sao, d.cach_nghi, d.neu_khong) : ''; };
+// v59b: but toan trong bai tinh huong rieng, tra theo ten bai dang mo va tieu de but toan (src/dan-dat-bai.json, bien DDB)
+const danDatBai = title => { const d = (DDB[LESSONS[lesson].t] || {})[title]; return d ? ddHtml(d.t, d.v, d.c, d.n) : ''; };
 function entryHtml(e) {
   const rows = e.dong.map(l => `<tr><td class="l">${l.no ? 'Nợ' : 'Có'} ${l.tk} – ${accName[l.tk]}</td><td>${fmt(l.no)}</td><td>${fmt(l.co)}</td></tr>`).join('');
-  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp, e.id) : ''}</h3><p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
+  return `<div class="entry"><h3>${e.id}. ${e.tieu_de}${e.wp ? ' ' + wpTag(e.wp, e.id) : ''}</h3>${danDat(e.id)}<p class="why">${e.giai_thich}</p>${UNIT('triệu VND')}
     <div class="scroll"><table><thead><tr><th class="l">Tài khoản</th><th>Nợ</th><th>Có</th></tr></thead><tbody>${rows}</tbody></table></div></div>`;
 }
 function entriesCard(ids) {
@@ -404,7 +416,7 @@ const BT = [];
 const pickAns = {};
 function bt(title, why, lines) {
   BT.push({ title, lines });
-  return `<div class="entry"><h3>${title}</h3><p class="why">${why}</p>${table(['Tài khoản', 'Nợ', 'Có'], lines)}</div>`;
+  return `<div class="entry"><h3>${title}</h3>${danDatBai(title)}<p class="why">${why}</p>${table(['Tài khoản', 'Nợ', 'Có'], lines)}</div>`; // v59b
 }
 const box = (h, inner) => `<div class="card"><h3>${h}</h3>${inner}</div>`;
 const CASE = '<p>Bài này dùng tình huống riêng, số không đi vào bảng hợp nhất của phần cơ bản.</p>';
@@ -413,7 +425,7 @@ const P3 = '<p>Bài này theo ví dụ trong Phụ lục 3 Thông tư 202/2014/T
 // v52b 2026-12-03 (Ngo Ba Hung): bang anh huong BS, PL trong tung bai Phu luc 3, chi dung so cua vi du, khong vao so final
 // v53b: so lieu chuyen sang src/anh-huong.json (bien AH, build.py chen vao) de slide dung chung
 const ahBox = t => { const a = AH[t]; return box(a.title || 'Ảnh hưởng tới BCĐKT và KQKD hợp nhất', a.bang.map((g, i) => `<p${i ? ' style="margin-top:14px"' : ''}><strong>${g.ten}</strong></p>` + table(g.cot, g.dong, i === 0)).join('') + `<p style="margin-top:10px">${a.ghi}</p>`); };
-const btTy =(title, why, lines) => `<div class="entry"><h3>${title}</h3>${why ? `<p class="why">${why}</p>` : ''}${table(['Tài khoản, tỷ đồng', 'Nợ', 'Có'], lines)}</div>`;
+const btTy =(title, why, lines) => `<div class="entry"><h3>${title}</h3>${danDatBai(title)}${why ? `<p class="why">${why}</p>` : ''}${table(['Tài khoản, tỷ đồng', 'Nợ', 'Có'], lines)}</div>`;
 const ADV = [
   { g: 'Nâng cao: đầu tư và vốn', t: 'Phạm vi và tỷ lệ', r: () => `<div class="card"><h2>Phạm vi hợp nhất và hai loại tỷ lệ</h2>${CASE}
       <p><strong>Tỷ lệ biểu quyết</strong> dùng để xét kiểm soát. <strong>Tỷ lệ lợi ích</strong> dùng để chia lợi nhuận và tính NCI. Hai tỷ lệ thường khác nhau.</p>
