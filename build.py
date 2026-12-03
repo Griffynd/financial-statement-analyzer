@@ -75,7 +75,8 @@ def so_vn(o):
     # v53b (Ngo Ba Hung): so kieu web - 54.200; 174,8; so am trong ngoac; o trong giu trong
     if not isinstance(o, (int, float)):
         return o
-    t = '{:,.6f}'.format(abs(o)).rstrip('0').rstrip('.')  # v64 (Ngo Ba Hung 2026-12-03): du thap phan, truoc day 1 chu so.replace(',', ' ').replace('.', ',').replace(' ', '.')
+    # v74 (Ngo Ba Hung 2026-12-03): lam tron toi da 2 chu so thap phan; sua dau phan cach kieu VN (v64 de nham phan replace vao chu thich)
+    t = '{:,.2f}'.format(abs(o)).rstrip('0').rstrip('.').replace(',', ' ').replace('.', ',').replace(' ', '.')
     return '(%s)' % t if o < 0 else ('–' if o == 0 else t)
 
 
