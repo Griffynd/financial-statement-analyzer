@@ -175,9 +175,9 @@ function table(head, rows, totalLast) {
 const IC_MUC = 10;
 const IC = [
   { id: 'a', thu: 'B', tra: 'M', pt: 200, ptr: 180, loai: 'Bút toán', vd: 'Đại An chuyển tiền 20 ngày cuối năm, Cát Tường chưa nhận.', bt: [['Nợ 113 – Tiền đang chuyển', 20, 0], ['Có 136 – Phải thu nội bộ', 0, 20]], ptS: 180, ptrS: 180 },
-  { id: 'b', thu: 'A', tra: 'C', pt: 150, ptr: 120, loai: 'Bút toán', vd: 'Bảo Tín đã xuất hàng 30, Đông Hải chưa nhận hàng nên chưa ghi phải trả.', bt: [['Nợ 151 – Hàng đang đi đường', 30, 0], ['Có 336 – Phải trả nội bộ', 0, 30]], ptS: 150, ptrS: 150 },
+  { id: 'b', thu: 'A', tra: 'C', pt: 150, ptr: 120, loai: 'Bút toán', vd: 'Bảo Tín đã xuất hàng 30, Đông Hải chưa nhận hàng nên chưa ghi phải trả. Doanh thu, giá vốn và lãi chưa thực hiện của lô hàng này loại trừ như bài Hàng tồn kho nội bộ.', bt: [['Nợ 151 – Hàng đang đi đường', 30, 0], ['Có 336 – Phải trả nội bộ', 0, 30]], ptS: 150, ptrS: 150 },
   { id: 'c', thu: 'M', tra: 'A', pt: 90, ptr: 90, loai: 'Khớp', vd: 'Hai bên ghi bằng nhau.', bt: [], ptS: 90, ptrS: 90 },
-  { id: 'd', thu: 'M', tra: 'C', pt: 60, ptr: 100, loai: 'Bút toán', vd: 'Đông Hải đã ghi chi phí dịch vụ 40, Đại An chưa ghi doanh thu và phải thu. Doanh thu này sau đó được loại cùng chi phí của Đông Hải.', bt: [['Nợ 136 – Phải thu nội bộ', 40, 0], ['Có 511 – Doanh thu', 0, 40]], ptS: 100, ptrS: 100 },
+  { id: 'd', thu: 'M', tra: 'C', pt: 60, ptr: 100, loai: 'Bút toán', vd: 'Đông Hải đã ghi chi phí dịch vụ 40, Đại An chưa ghi doanh thu và phải thu. Sau khi ghi bổ sung, doanh thu này được loại cùng chi phí của Đông Hải.', bt: [['Nợ 136 – Phải thu nội bộ', 40, 0], ['Có 511 – Doanh thu', 0, 40], ['Nợ 511 – Doanh thu (loại nội bộ)', 40, 0], ['Có 642 – Chi phí quản lý (Đông Hải)', 0, 40]], ptS: 100, ptrS: 100 },
   { id: 'e', thu: 'B', tra: 'A', pt: 80, ptr: 75, loai: 'Giải thích', vd: 'Chênh lệch 5 dưới ngưỡng xử lý 10. Không ghi bút toán, đưa vào danh sách chênh lệch còn lại.', bt: [], ptS: 80, ptrS: 75 },
   { id: 'f', thu: 'C', tra: 'B', pt: 50, ptr: 0, loai: 'Bút toán', vd: 'Cát Tường nợ Đông Hải 50 nhưng ghi nhầm đối tượng thành Bảo Tín. Chỉ sửa đối tượng trong 336, tổng phải trả không đổi.', bt: [['Nợ 336 – Phải trả Bảo Tín', 50, 0], ['Có 336 – Phải trả Đông Hải', 0, 50]], ptS: 50, ptrS: 50 },
   { id: 'g', thu: 'A', tra: 'B', pt: 0, ptr: 50, loai: 'Bút toán', vd: 'Cát Tường ghi phải trả Bảo Tín 50 trong khi Bảo Tín không có khoản phải thu nào. Đây là mặt còn lại của cặp Đông Hải và Cát Tường, bút toán đã ghi ở cặp đó.', bt: [], ptS: 0, ptrS: 0 },
@@ -188,10 +188,17 @@ let icPick = 'a';
 const icAns = {};
 function icDetail() {
   const p = IC.find(x => x.id === icPick);
-  const bt = p.bt.length ? table(['Tài khoản', 'Nợ', 'Có'], p.bt) : '<p>Không có bút toán ở dòng này.</p>';
+  const bt = p.bt.length ? table(['Tài khoản', 'Nợ', 'Có'], p.bt) : '<p>Không có bút toán sửa chênh lệch ở dòng này.</p>';
   return `<h3>${short(p.thu)} phải thu, ${short(p.tra)} phải trả</h3>
     ${table(['Đối chiếu', 'Số tiền'], [[short(p.thu) + ' ghi phải thu', p.pt], [short(p.tra) + ' ghi phải trả', p.ptr], ['Chênh lệch', p.pt - p.ptr]], true)}
-    <p style="margin-top:10px"><strong>${p.loai}.</strong> ${p.vd}</p>${bt}`;
+    <p style="margin-top:10px"><strong>${p.loai}.</strong> ${p.vd}</p>${bt}${icLoai(p)}`;
+}
+// v69 (Ngo Ba Hung 2026-12-03): sau buoc sua chenh lech, moi cap van phai loai tru cong no noi bo phan khop
+function icLoai(p) {
+  const k = Math.min(p.ptS, p.ptrS), du = p.ptS - p.ptrS;
+  if (!k) return `<p style="margin-top:10px"><strong>Loại trừ công nợ:</strong> sau khi sửa, cặp này không còn số dư nội bộ nên không có gì để loại trừ.</p>`;
+  return `<p style="margin-top:10px"><strong>Bước sau: loại trừ công nợ nội bộ.</strong> Sau khi xử lý chênh lệch, ${short(p.thu)} còn phải thu ${fmt(p.ptS)}, ${short(p.tra)} còn phải trả ${fmt(p.ptrS)}. Phần khớp ${fmt(k)} vẫn phải loại trừ như mọi cặp công nợ nội bộ (bút toán E09 ở bài Công nợ và vay nội bộ).${du ? ` Phần chênh ${fmt(Math.abs(du))} được để lại và đưa vào danh sách chênh lệch giải thích.` : ''}</p>`
+    + table(['Tài khoản', 'Nợ', 'Có'], [[`Nợ 336 – Phải trả nội bộ (${short(p.tra)})`, k, 0], [`Có 136 – Phải thu nội bộ (${short(p.thu)})`, 0, k]]);
 }
 const G = D.loi_the_thuong_mai;
 // V25: bang tom tat bo du lieu mau
@@ -590,7 +597,8 @@ const ADV = [
         bt('Sửa bút toán tự động', 'Tự động đã Có 632 số 80 nhưng bên mua ghi 642.', [['Nợ 632 – Giá vốn', 80, 0], ['Có 642 – Chi phí quản lý', 0, 80]]) +
         bt('Bút toán chung ghi vào 642 nhưng bên mua ghi 641', 'Phí nhãn hiệu thường đi vào 642. Đơn vị nào ghi 641 thì phải chuyển lại.', [['Nợ 642 – Chi phí quản lý', 50, 0], ['Có 641 – Chi phí bán hàng', 0, 50]]) +
         bt('Thu nhập khác với chi phí bán hàng', 'Cát Tường ghi thu nhập khác 30, Đông Hải ghi chi phí bán hàng 30.', [['Nợ 711 – Thu nhập khác', 30, 0], ['Có 641 – Chi phí bán hàng', 0, 30]]) +
-        bt('Phí chỉ ghi ở một phía', 'Đông Hải ghi chi phí 15, Đại An chưa ghi doanh thu. Ghi thêm phía thiếu rồi mới loại trừ cả cặp.', [['Nợ 136 – Phải thu nội bộ', 15, 0], ['Có 511 – Doanh thu', 0, 15]]))}
+        bt('Phí chỉ ghi ở một phía', 'Đông Hải ghi chi phí quản lý 15 và phải trả Đại An 15, Đại An chưa ghi doanh thu. Ghi thêm phía thiếu rồi mới loại trừ cả cặp.', [['Nợ 136 – Phải thu nội bộ', 15, 0], ['Có 511 – Doanh thu', 0, 15]]) +
+        bt('Rồi loại trừ cả cặp', 'Sau khi hai bên đã khớp, loại doanh thu với chi phí và loại công nợ giữa hai bên.', [['Nợ 511 – Doanh thu', 15, 0], ['Có 642 – Chi phí quản lý', 0, 15], ['Nợ 336 – Phải trả nội bộ', 15, 0], ['Có 136 – Phải thu nội bộ', 0, 15]]))}
       ${box('Khi đối ứng nằm trên tài sản', '<p>Nếu bên trả đã đưa khoản này vào 241 hoặc 352, đối ứng đúng là tài khoản đó chứ không phải chi phí. Nếu số nhỏ và tạm để ở chi phí thì phải ghi nhận lý do bỏ qua.</p>')}
       ${quiz('a-off', 'Bút toán tự động loại 500 vào 632, nhưng bên mua ghi 641 số 200. Phải sửa bao nhiêu từ 632 sang 641?', 200, 'Nợ 632 200, Có 641 200.')}` },
   { t: 'Dự phòng nội bộ', r: () => `<div class="card"><h2>Dự phòng nội bộ và thuế hoãn lại</h2>${CASE}
@@ -633,7 +641,7 @@ const ADV = [
       ${box('Công trình', bt('Chi phí dở dang của nhà thầu', 'Chỉ chuyển công trình có chủ đầu tư trong tập đoàn, công trình cho bên ngoài giữ lại 154. Nếu chủ đầu tư đã trích trước hoặc đã ứng tiền thì một phần đối ứng là 335, 338 thay vì 241.', [['Nợ 241 – XDCB dở dang', 200, 0], ['Có 154 – Chi phí dở dang', 0, 200]]) +
         bt('Doanh thu nội bộ và lãi trong XDCB', 'Trường Sơn xuất 1.000, biên lãi 10%. Lãi 100 phải loại khỏi giá trị công trình.', [['Nợ 511 – Doanh thu', 1000, 0], ['Có 632 – Giá vốn', 0, 900], ['Có 241 – XDCB dở dang', 0, 100]]) +
         bt('Thuế hoãn lại', '100 × 20%.', [['Nợ 243 – Tài sản thuế hoãn lại', 20, 0], ['Có 821 – Chi phí thuế', 0, 20]]) + '<p>Khi nhà thầu lỗ, phải xét phần lỗ của từng công trình có thu hồi được không. Không dùng lỗ của cả đơn vị làm lý do bỏ qua lãi chưa thực hiện.</p>')}
-      ${box('Bất động sản đầu tư thành tài sản cố định', bt('Đại An cho Bảo Tín thuê tòa nhà', 'Tập đoàn tự sử dụng nên không còn là bất động sản đầu tư. Doanh thu và chi phí thuê cũng phải loại.', [['Nợ 211 – Nguyên giá TSCĐ', 800, 0], ['Nợ 2147 – Hao mòn BĐS đầu tư', 300, 0], ['Có 217 – Bất động sản đầu tư', 0, 800], ['Có 2141 – Hao mòn TSCĐ', 0, 300]]))}
+      ${box('Bất động sản đầu tư thành tài sản cố định', bt('Đại An cho Bảo Tín thuê tòa nhà', 'Tập đoàn tự sử dụng nên không còn là bất động sản đầu tư. Doanh thu và chi phí thuê cũng phải loại.', [['Nợ 211 – Nguyên giá TSCĐ', 800, 0], ['Nợ 2147 – Hao mòn BĐS đầu tư', 300, 0], ['Có 217 – Bất động sản đầu tư', 0, 800], ['Có 2141 – Hao mòn TSCĐ', 0, 300]]) + bt('Loại doanh thu và chi phí thuê', 'Giả sử tiền thuê năm nay 60: Đại An ghi doanh thu cho thuê, Bảo Tín ghi chi phí quản lý. Trên tập đoàn không có giao dịch thuê nên loại cả hai phía.', [['Nợ 511 – Doanh thu', 60, 0], ['Có 642 – Chi phí quản lý', 0, 60]]))}
       ${labHtml('ct')}
       ${quiz('a-urp', 'Nhà thầu xuất 2.000 cho công trình nội bộ, biên lãi 15%. Phải giảm XDCB bao nhiêu?', 300, '2.000 × 15% = 300.')}` },
   { t: 'BCC có báo cáo riêng', r: () => `<div class="card"><h2>BCC giữa hai đơn vị thành viên</h2>${CASE}
