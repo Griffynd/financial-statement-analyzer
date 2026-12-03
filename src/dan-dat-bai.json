@@ -182,6 +182,12 @@
    "v": "Không thể loại trừ một cặp chỉ có một vế. Phải ghi bổ sung vế còn thiếu trước, rồi mới loại cả cặp.",
    "c": "Bước 1: ghi bổ sung cho Đại An: Nợ 136, Có 511 số 15. Bước 2: loại doanh thu với chi phí và phải thu với phải trả như bình thường.",
    "n": "Chi phí 15 và khoản phải trả còn lại trên hợp nhất như giao dịch với bên ngoài."
+  },
+  "Rồi loại trừ cả cặp": {
+   "t": "Sau bước 1, Đại An có doanh thu 15 và phải thu 15, Đông Hải có chi phí quản lý 15 và phải trả 15: hai vế đã khớp.",
+   "v": "Với tập đoàn, đây là tiền chuyển từ túi này sang túi kia, không có doanh thu, chi phí hay công nợ với bên ngoài.",
+   "c": "Loại doanh thu với chi phí đúng chỉ tiêu bên mua đã ghi (642), rồi loại phải thu với phải trả nội bộ.",
+   "n": "Doanh thu, chi phí quản lý và công nợ nội bộ cùng bị thổi phồng 15 trên BCTC hợp nhất."
   }
  },
  "Dự phòng nội bộ": {
@@ -328,6 +334,12 @@
    "v": "Trên tập đoàn, tòa nhà do chính tập đoàn sử dụng nên là TSCĐ, không phải bất động sản đầu tư.",
    "c": "Chuyển nguyên giá: Nợ 211, Có 217 số 800. Chuyển hao mòn: Nợ 2147, Có 2141 số 300. Doanh thu và chi phí thuê cũng phải loại.",
    "n": "Tài sản bị trình bày sai loại, sai chỉ tiêu trên bảng cân đối."
+  },
+  "Loại doanh thu và chi phí thuê": {
+   "t": "Đại An cho Bảo Tín thuê tòa nhà, tiền thuê năm nay 60: Đại An ghi doanh thu cho thuê, Bảo Tín ghi chi phí quản lý.",
+   "v": "Tập đoàn tự dùng tòa nhà của mình, không có ai bên ngoài trả tiền thuê, nên doanh thu và chi phí thuê đều không tồn tại trên hợp nhất.",
+   "c": "Song song với việc chuyển 217 sang 211, loại cả hai phía của tiền thuê: Nợ 511, Có 642.",
+   "n": "Doanh thu và chi phí cùng bị thổi phồng 60; lợi nhuận không đổi nhưng cơ cấu KQKD sai."
   }
  },
  "BCC có báo cáo riêng": {
