@@ -20,7 +20,22 @@ const WP_FILE = {
 };
 // v55b: bo WP ky 2024 nam o wp/2024/, ten file deu la V1
 const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]].replace(/ V\d+$/, ' V1') + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
-const wpTag = ma => `<a class="wp" href="${wpUrl(ma)}" download title="Tải hồ sơ làm việc mẫu (WP) ${ma}, số kỳ ${year}">WP ${ma}</a>`;
+// v56 (Ngo Ba Hung 2026-12-03): chi ro sheet trong file ung voi chi muc WP
+const WP_SHEET = { '23700.T02': 'sheet "T02 Phan loai": phân loại khoản đầu tư (công ty con, liên kết, khác)', '23700.T03': 'sheet "T03 Cong ty con": loại khoản đầu tư, tính LTTM và NCI ngày mua', '23700.T04': 'sheet "T04 Lien ket": phương pháp vốn chủ cho công ty liên kết', '23700.T09': 'sheet "T09 NCI": lợi ích cổ đông không kiểm soát trong kỳ', '23300.T01': 'sheet "T01 Ma tran": ma trận đối chiếu công nợ nội bộ', '23400.T01': 'sheet "T01 Lai chua TH": lãi chưa thực hiện trong hàng tồn kho', '24400.T01': 'sheet "T01 Vay noi bo": đối chiếu vay, cho vay nội bộ', '24400.T03': 'sheet "T03 Ngan hang TV": tiền gửi, cho vay với ngân hàng thành viên', '25100': 'sheet "Control component" và "AJE": vốn chủ sở hữu', '26010': 'sheet "AJE": doanh thu, giá vốn nội bộ', '26300': 'sheet "AJE": doanh thu, chi phí tài chính nội bộ', '23100': 'sheet "Summary": tiền và tương đương tiền' };
+const wpCho = ma => WP_SHEET[ma] || 'sheet "Summary" và "AJE"';
+const wpTag = ma => `<a class="wp" data-wp="${ma}" href="${wpUrl(ma)}" download title="Tải WP ${ma} (số kỳ ${year}); mở ${wpCho(ma)}">WP ${ma}</a>`;
+// v56: khung tai file o dau bai, gom moi WP bai co, ghi sheet va but toan tuong ung
+function wpDauBai(main) {
+  const g = new Map();
+  main.querySelectorAll('a.wp[data-wp]').forEach(a => {
+    const ma = a.dataset.wp; if (!g.has(ma)) g.set(ma, new Set());
+    const h = a.closest('.entry h3'); const id = h && h.textContent.match(/^(E\d+)/); if (id) g.get(ma).add(id[1]);
+  });
+  if (!g.size) return;
+  const d = document.createElement('div'); d.className = 'card wp-dau';
+  d.innerHTML = `<h3>📥 Hồ sơ làm việc mẫu của bài (số kỳ ${year})</h3><ul>${[...g].map(([ma, ids]) => `<li><a class="wp" href="${wpUrl(ma)}" download>Tải WP ${ma.split('.')[0]}</a> → mở ${wpCho(ma)}${ids.size ? `; ứng với bút toán ${[...ids].join(', ')} bên dưới (tìm mã này ở sheet "AJE")` : ''}.</li>`).join('')}</ul>`;
+  main.querySelector('.bai-dau').after(d);
+}
 //--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v55) ---*
 function entryHtml(e) {
   const rows = e.dong.map(l => `<tr><td class="l">${l.no ? 'Nợ' : 'Có'} ${l.tk} – ${accName[l.tk]}</td><td>${fmt(l.no)}</td><td>${fmt(l.co)}</td></tr>`).join('');
@@ -1051,6 +1066,7 @@ function render(focus) {
   // v46 (Ngo Ba Hung): the dau bai co tieu de trung ten bai thi an, tranh hai tieu de giong nhau
   const h2Dau = main.querySelector('.card > h2');
   if (h2Dau && h2Dau.textContent.trim() === LESSONS[lesson].t) h2Dau.hidden = true;
+  wpDauBai(main); // v56 (Ngo Ba Hung)
   ganGhiPhan(main); main.classList.toggle('an-ghi', anGhi); // v47 (Ngo Ba Hung)
   ganGhim(); // v50 (Ngo Ba Hung)
   renderSheet();
