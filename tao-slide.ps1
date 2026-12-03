@@ -92,20 +92,23 @@ try {
       }
       if ($s.bang) {
         $d = $s.bang.dong.Count + 1; $c = $s.bang.cot.Count
-        $t = $sl.Shapes.AddTable($d, $c, 60, $y, 840, 30 * $d).Table
+        $t = $sl.Shapes.AddTable($d, $c, 60, $y, 840, $(if ($d -gt 8) { 22 } else { 30 }) * $d).Table
         $t.Columns(1).Width = 840 * 0.45                                  # cot dau la ten, rong hon
+        $soCot = @(for ($k = 0; $k -lt $c; $k++) { $k -gt 0 -and -not ($s.bang.dong | Where-Object { [string]$_[$k] -notmatch '^[\d.,()–\s]*$' }) })   # v53b (Ngo Ba Hung)
         for ($k = 2; $k -le $c; $k++) { $t.Columns($k).Width = 840 * 0.55 / ($c - 1) }
         for ($r = 1; $r -le $d; $r++) {
           for ($k = 1; $k -le $c; $k++) {
             $cl = $t.Cell($r, $k); $o = $cl.Shape
             $o.TextFrame.TextRange.Text = if ($r -eq 1) { $s.bang.cot[$k - 1] } else { [string]$s.bang.dong[$r - 2][$k - 1] }
-            $o.TextFrame.TextRange.Font.Name = $FONT; $o.TextFrame.TextRange.Font.Size = 15
+            $o.TextFrame.TextRange.Font.Name = $FONT; $o.TextFrame.TextRange.Font.Size = $(if ($d -gt 8) { 12 } else { 15 })   # v53b: bang dai chu nho
+            if ($d -gt 8) { $o.TextFrame.MarginTop = 2; $o.TextFrame.MarginBottom = 2 }
             $o.TextFrame.TextRange.Font.Bold = [int]($r -eq 1)
             $o.TextFrame.TextRange.Font.Color.RGB = if ($r -eq 1) { $MUC_NHAT } else { $MUC }
             $o.Fill.Visible = 0; $o.TextFrame.MarginLeft = 0
             foreach ($bien in 1, 2, 4) { $cl.Borders($bien).Transparency = 1 }   # chi giu ke duoi
             $cl.Borders(3).ForeColor.RGB = if ($r -eq 1) { $THONG } else { $KE }
             $cl.Borders(3).Weight = [single]$(if ($r -eq 1) { 2 } else { 0.75 })
+            if ($soCot[$k - 1]) { $o.TextFrame.TextRange.ParagraphFormat.Alignment = 3; $o.TextFrame.MarginRight = 0 }   # v53b: cot so can phai
           }
         }
       }
@@ -122,7 +125,9 @@ try {
     $ma[$bs.id] = MaBo $bs
   }
 } finally {
-  ($ma.Keys | Sort-Object | ForEach-Object { "$_ $($ma[$_])" }) | Set-Content $fMa -Encoding ascii
+  # v53b (Ngo Ba Hung): file hay bi tien trinh khac giu tam (quet virus/dong bo) ngay sau khi sinh pptx -> thu lai toi 10 lan
+  $dong = [string[]]($ma.Keys | Sort-Object | ForEach-Object { "$_ $($ma[$_])" })
+  for ($lan = 1; $lan -le 10; $lan++) { try { [IO.File]::WriteAllLines($fMa, $dong); break } catch { if ($lan -eq 10) { throw }; Start-Sleep -Milliseconds 500 } }
   $app.Quit()
   [System.Runtime.InteropServices.Marshal]::ReleaseComObject($app) | Out-Null
 }

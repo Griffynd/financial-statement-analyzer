@@ -484,6 +484,30 @@ const LY_THUYET = {
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 24; Phụ lục 3 Ví dụ 7.',
   },
+  'Công ty con cấp 2': {
+    y: 'Ở công ty con cấp 2, NCI gồm phần trực tiếp và phần gián tiếp qua cấp 1; LTTM trên hợp nhất chỉ là phần của tập đoàn.',
+    n: [
+      'Tỷ lệ của tập đoàn tại cấp 2 = tỷ lệ của mẹ tại cấp 1 × tỷ lệ của cấp 1 tại cấp 2.',
+      'LTTM do cấp 1 mua cấp 2 phải bỏ phần thuộc NCI ở cấp 1.',
+      'Cổ tức cấp 2 trả lên cấp 1 bị loại thì phần lãi của NCI ở cấp 1 cũng phải tính lại.',
+      'Lãi chưa thực hiện do cấp 2 bán thì NCI chịu theo tỷ lệ NCI tại cấp 2.',
+    ],
+    b: [
+      'Bỏ phần LTTM của NCI cấp 1: Nợ 429 / Có 269',
+      'Tính lại NCI cấp 1 sau khi loại cổ tức cấp 2: Nợ 429 / Có NCI – Lãi của NCI',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 44, 45; Phụ lục 3 Ví dụ 16.',
+  },
+  'Lưu chuyển tiền khi mua, bán con': {
+    y: 'Mua, bán công ty con trên lưu chuyển tiền tệ hợp nhất chỉ ghi phần trả hoặc thu bằng tiền, sau khi trừ tiền của chính công ty con đó.',
+    n: [
+      'Phần thanh toán bằng cổ phiếu, trái phiếu, tài sản phi tiền tệ không phải dòng tiền.',
+      'Tiền thu thanh lý thuần = tiền thu − tiền của công ty con bị bán; tiền chi mua thuần = tiền trả − tiền của công ty con được mua.',
+      'Khi lập theo biến động, loại tài sản và nợ của công ty con mua, bán trong kỳ khỏi số đầu kỳ trước khi tính.',
+      'Bán công ty con không tạo ra tiền thu thanh lý TSCĐ.',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 72, 73; Phụ lục 3 Ví dụ 23.',
+  },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval
 // Sua boi Ngo Ba Hung - Ngay: 2026-11-16 (v46): khung ly thuyet gap duoc, giu trang thai khi chuyen bai
