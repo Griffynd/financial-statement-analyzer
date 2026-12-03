@@ -23,7 +23,7 @@ Chay "Sinh lai slide PowerPoint neu noi dung doi" { powershell -NoProfile -Execu
 Chay "Kiem tra truoc khi phat hanh" { python -I kiem-tra.py }
 
 $nhanh = (git branch --show-current).Trim()
-Chay "Them file vao commit" { git add -- src build.py kiem-tra.py phat-hanh.ps1 CHANGELOG.md CLAUDE.md .gitignore hoc-hop-nhat.html index.html slide.html slide tao-slide.ps1 }  # v51: them slide
+Chay "Them file vao commit" { git add -- src build.py kiem-tra.py phat-hanh.ps1 CHANGELOG.md CLAUDE.md .gitignore hoc-hop-nhat.html index.html slide.html slide tao-slide.ps1 wp }  # v51: them slide; v56 (Ngo Ba Hung 2026-12-03): them thu muc wp (file WP mau)
 git diff --cached --quiet
 if ($LASTEXITCODE -eq 0) { Write-Host "Khong co thay doi nao de commit." -ForegroundColor Yellow }
 else { Chay "Commit tren nhanh $nhanh" { git commit -m $NoiDung } }

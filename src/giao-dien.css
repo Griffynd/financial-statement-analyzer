@@ -279,3 +279,4 @@ summary > .nut-ghim { float: none; margin: 0 0 0 12px; font-size: .8125rem; }
 @media (min-width: 761px) { .scroll table:has(th:nth-child(6)) td.l, .scroll table:has(th:nth-child(6)) th.l { min-width: 230px; } }
 .skip-link { position: absolute; left: 12px; top: -100px; z-index: 40; padding: 10px 14px; border-radius: var(--bo); background: var(--mat); color: var(--thong); font-weight: 600; }
 .skip-link:focus { top: 8px; }
+.wp-dau ul { margin: 6px 0 0; padding-left: 20px; } .wp-dau li { margin: 4px 0; } .wp-dau .wp { margin-left: 0; } /* v56 (Ngo Ba Hung) */
