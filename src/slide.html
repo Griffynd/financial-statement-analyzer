@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<!-- Trang slide. Tao boi: Ngo Ba Hung - Ngay: 2026-12-03 (v51). build.py ghep thanh slide.html -->
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Slide học hợp nhất BCTC</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap">
+{{CONG_DAU}}
+<style>
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--nen); color: var(--muc); font-family: 'Be Vietnam Pro', var(--chu); line-height: 1.5; }
+:focus-visible { outline: 3px solid var(--thong); outline-offset: 2px; }
+.masthead { position: sticky; top: 0; z-index: 5; height: var(--cao-dau); display: flex; align-items: center; gap: 16px; padding: 0 24px; background: var(--thong); color: var(--tren-thong); }
+.masthead h1 { margin: 0; font-size: 1.125rem; white-space: nowrap; }
+.masthead a { color: inherit; }
+.masthead :focus-visible { outline-color: var(--tren-thong); }
+.thanh { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; max-width: 1100px; margin: 16px auto 0; padding: 0 16px; }
+.thanh select { min-height: 40px; padding: 0 8px; border: 1px solid var(--ke); border-radius: var(--bo); background: var(--mat); font: inherit; max-width: 100%; }
+.btn { display: inline-flex; align-items: center; min-height: 40px; padding: 0 14px; border: 1px solid var(--thong); border-radius: var(--bo); background: var(--thong); color: var(--tren-thong); font: inherit; font-size: .9375rem; font-weight: 600; text-decoration: none; cursor: pointer; }
+.btn.ghost { background: var(--mat); color: var(--thong); }
+.btn:hover { background: var(--thong-dam); color: var(--tren-thong); }
+.btn:disabled { opacity: .4; cursor: default; }
+.dem { min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; color: var(--muc-nhat); }
+.cach { flex: 1; }
+.khung { max-width: 1100px; margin: 12px auto 32px; padding: 0 16px; }
+/* v51b 2026-12-03 (Ngo Ba Hung): thiet ke slide theo skill frontend-design.
+   Chu Be Vietnam Pro (ve cho tieng Viet). Diem nhan duy nhat: but toan dang so nhat ky, No xanh, Co do thut vao. */
+.khung { container-type: inline-size; }
+.slide { display: none; position: relative; aspect-ratio: 16 / 9; overflow: hidden; background: var(--mat); border: 1px solid var(--ke); border-radius: 6px; padding: 5.5% 7% 0; font-size: 1.95cqw; letter-spacing: -.005em; } /* co chu theo be rong khung */
+.slide.hien { display: flex; flex-direction: column; }
+.slide h2 { margin: 0 0 .9em; font-size: 1.9em; font-weight: 700; line-height: 1.15; letter-spacing: -.02em; color: var(--thong); }
+.than { flex: 1; min-height: 0; }
+.slide ul { margin: 0; padding: 0; list-style: none; max-width: 46em; }
+.slide li { position: relative; margin: 0 0 .75em; padding-left: 1.3em; line-height: 1.45; }
+.slide li::before { content: ''; position: absolute; left: 0; top: .55em; width: .42em; height: .42em; background: var(--thong); }
+.slide li b { color: var(--thong); font-weight: 700; }
+.slide table { border-collapse: collapse; width: 100%; font-size: .85em; }
+.slide th, .slide td { border-bottom: 1px solid var(--ke); padding: .45em .6em .45em 0; text-align: left; vertical-align: top; }
+.slide th { font-weight: 600; color: var(--muc-nhat); border-bottom: 2px solid var(--thong); }
+.chan { display: flex; justify-content: space-between; gap: 1em; margin: 0; padding: .9em 0 1.1em; border-top: 1px solid var(--ke); font-size: .62em; color: var(--muc-nhat); font-variant-numeric: tabular-nums; }
+/* Bia: so bai la chuoi that nen duoc dung lam hinh chinh */
+.slide.bia { background: var(--thong); border-color: var(--thong); color: var(--tren-thong); justify-content: flex-end; }
+.bia-so { position: absolute; top: -.12em; right: 4%; margin: 0; font-size: 13em; font-weight: 800; line-height: 1; letter-spacing: -.06em; color: #1E5246; }
+.slide.bia h2 { position: relative; max-width: 14em; margin: 0 0 .35em; font-size: 2.9em; font-weight: 700; color: var(--tren-thong); }
+.bia-phu { position: relative; margin: 0 0 2.2em; font-size: 1.05em; color: var(--tren-thong-nhat); }
+.slide.bia .chan { border-top-color: #2C5F52; color: var(--tren-thong-nhat); }
+/* Y chinh: mot cau, chu lon */
+.y-chinh { max-width: 24em; margin: .2em 0 0; padding-left: .9em; border-left: .18em solid var(--thong); font-size: 1.6em; font-weight: 500; line-height: 1.4; letter-spacing: -.015em; }
+/* But toan: so nhat ky */
+.bts { display: grid; gap: 1.1em; max-width: 44em; }
+.bt p { display: grid; grid-template-columns: 2.4em 1fr; margin: 0; line-height: 1.4; padding: .18em 0; }
+.bt p span { font-weight: 700; }
+.bt .bt-ten { display: block; margin-bottom: .25em; font-size: .8em; font-weight: 600; color: var(--muc-nhat); }
+.bt-no span { color: var(--no); }
+.bt-co { padding-left: 2.4em !important; }
+.bt-co span { color: var(--co); }
+.bt-no + .bt-co { border-top: 0; }
+.buoc { display: grid; grid-template-columns: repeat(4, 1fr); gap: 0 1.2em; margin: 0 0 1.4em; padding: 0; list-style: none; counter-reset: b; }
+.buoc li { margin: 0; padding: .9em .9em 0 0; border-top: .2em solid var(--thong); font-weight: 600; line-height: 1.3; counter-increment: b; }
+.buoc li::before { position: static; display: block; width: auto; height: auto; background: none; content: counter(b); margin-bottom: .2em; font-size: 1.6em; font-weight: 800; color: var(--thong); }
+.goi-y { margin: 8px 0 0; font-size: .875rem; color: var(--muc-nhat); }
+.khung:fullscreen { max-width: none; margin: 0; padding: 0; display: flex; align-items: center; justify-content: center; background: #000; }
+.khung:fullscreen .slide.hien { width: min(100vw, 177.78vh); font-size: min(2.2vw, 3.9vh); border-radius: 0; }
+.khung:fullscreen .goi-y { display: none; }
+@media (max-width: 600px) { .masthead { padding: 0 16px; } .cach { display: none; } .thanh .btn { padding: 0 10px; } }
+/* Man hep: chu khong nho duoi ~11px duoc nen bo khung 16:9, slide cao theo noi dung */
+@media screen and (max-width: 700px) { .slide { aspect-ratio: auto; min-height: 56vw; font-size: 14px; padding: 20px 18px 0; } .slide table { display: block; overflow-x: auto; } .bia-so { font-size: 8em; } .slide.bia h2 { margin-top: 2.6em; font-size: 2em; } .y-chinh { font-size: 1.25em; } .buoc { grid-template-columns: 1fr 1fr; row-gap: 1em; } }
+@page { size: 297mm 167mm; margin: 0; }
+@media print {
+  body { background: #fff; }
+  .masthead, .thanh, .goi-y, #cong { display: none !important; }
+  .khung { max-width: none; margin: 0; padding: 0; }
+  .slide { display: flex !important; flex-direction: column; width: 297mm; height: 167mm; aspect-ratio: auto; border-radius: 0; border-width: 0; border-top-width: 6px; font-size: 13pt; break-after: page; print-color-adjust: exact; -webkit-print-color-adjust: exact; }
+}
+</style>
+</head>
+<body>
+{{CONG_THAN}}
+<header class="masthead"><h1><a href="hoc-hop-nhat.html">Học hợp nhất BCTC</a> · Slide</h1></header>
+<div class="thanh">
+  <select id="chon-bo" aria-label="Chọn bộ slide"></select>
+  <button type="button" class="btn ghost" id="truoc" aria-label="Slide trước">◀</button>
+  <span class="dem" id="dem" aria-live="polite"></span>
+  <button type="button" class="btn ghost" id="sau" aria-label="Slide sau">▶</button>
+  <span class="cach"></span>
+  <button type="button" class="btn ghost" id="toan">Toàn màn hình</button>
+  <a class="btn" id="tai-ppt" download>Tải PowerPoint</a>
+  <button type="button" class="btn" id="tai-pdf">Tải PDF</button>
+</div>
+<div class="khung" id="khung"></div>
+<p class="khung goi-y">Dùng phím ← → hoặc vuốt để lật slide. Tải PDF: chọn "Lưu dưới dạng PDF" (Save as PDF) trong hộp thoại in.</p>
+<script>
+{{JS}}
+</script>
+</body>
+</html>

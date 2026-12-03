@@ -2,7 +2,7 @@
 # Tao boi: Ngo Ba Hung - Ngay: 2026-11-11
 # Chay: python build.py           -> ghi file ra thu muc repo
 #       python build.py --check   -> chi so sanh, khong ghi; sai thi thoat ma 1
-import json, os, sys
+import ast, json, os, re, sys  # v51: ast, re de doc ly thuyet cho slide
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
 SRC = os.path.join(ROOT, 'src')
@@ -25,7 +25,51 @@ def build():
     than = '<script>\n' + doc('dang-nhap.js') + '</script>'
     cong = lambda t: t.replace('{{CONG_DAU}}', dau, 1).replace('{{CONG_THAN}}', than, 1)
     #--- Ket thuc sua Ngo Ba Hung 2026-11-12 (v40) ---*
-    return {'hoc-hop-nhat.html': cong(trang), 'index.html': cong(doc('index.html'))}
+    # Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v51): them trang slide.html tu src/slide.json + slide tung bai
+    bo = {'bo': json.loads(doc('slide.json'))['bo'] + slide_bai()}
+    bo_json = json.dumps(bo, ensure_ascii=False)
+    slide = cong(doc('slide.html').replace('{{JS}}', 'const S = ' + bo_json + ';\n' + doc('slide.js'), 1))
+    return {'hoc-hop-nhat.html': cong(trang), 'index.html': cong(doc('index.html')), 'slide.html': slide,
+            'slide/bo-slide.json': bo_json + '\n'}   # tao-slide.ps1 doc file nay de sinh .pptx
+
+
+def slide_bai():
+    # Moi bai mot bo slide, lay tu LY_THUYET (ly-thuyet.js) va MCQ (bai-hoc.js) de slide luon khop web.
+    lt = doc('ly-thuyet.js')
+    lt = lt[lt.index('const LY_THUYET = ') + 18:lt.index('\n};\n') + 2]
+    LT = ast.literal_eval(re.sub(r'^(\s+)(y|n|b|c):', r"\1'\2':", lt, flags=re.M))
+    bh = doc('bai-hoc.js')
+    MCQ = json.loads(re.search(r'^const MCQ = (\{.*\});$', bh, re.M).group(1))
+    ten_tk = {a['ma']: a['ten'] for a in json.loads(doc('du-lieu.json'))['tai_khoan']}
+    ds, nhom = [], 'Phần cơ bản'
+    for g, t in re.findall(r"^  \{ (?:g: '([^']*)', )?t: '([^']+)'", bh[bh.index('const LESSONS = ['):], re.M):
+        nhom = g or nhom
+        x, n = LT.get(t), len(ds) + 1
+        if not x:
+            raise SystemExit('Bai "%s" chua co ly thuyet trong ly-thuyet.js' % t)
+        s = [{'t': 'Ý chính', 'y': [x['y']]}]
+        nt = x['n']; k = (len(nt) + 1) // 2 if len(nt) > 3 else len(nt)
+        for i in range(0, len(nt), k):
+            s.append({'t': 'Nguyên tắc' + (' (tiếp)' if i else ''), 'y': nt[i:i + k]})
+        if x.get('b'):
+            s.append({'t': 'Bút toán khung', 'bt': [but_toan(b, ten_tk) for b in x['b']]})
+        q = MCQ.get(t, [])
+        if q:
+            s.append({'t': 'Tự kiểm tra', 'y': ['Câu %d. %s' % (i + 1, c['q']) for i, c in enumerate(q)]})
+            s.append({'t': 'Đáp án', 'y': ['Câu %d: %s. %s' % (i + 1, c['o'][c['c']][0], re.sub(r'^Đúng\.\s*', '', c['o'][c['c']][1])) for i, c in enumerate(q)]})
+        s.append({'t': 'Căn cứ và học tiếp', 'y': ['Căn cứ: ' + x['c'], 'Học bài %d trên web để làm bài tập với số liệu của tập đoàn mẫu.' % n]})
+        ds.append({'id': 'bai-%02d' % n, 'ten': 'Bài %d: %s' % (n, t), 'so': n, 'phu': nhom, 'slide': s})
+    return ds
+
+
+def but_toan(b, ten_tk):
+    # "Ten: Nợ A, Nợ B / Có C" -> {'ten', 'no': [...], 'co': [...]}; ma tai khoan tran thi them ten tai khoan
+    ten, _, bt = b.rpartition(': ')
+    no, _, co = bt.partition(' / ')
+    tach = lambda p, chu: [v.strip() for v in re.split(r',\s*%s ' % chu, re.sub(r'^%s ' % chu, '', p))]
+    them = lambda v: v + ' – ' + ten_tk[v] if v in ten_tk else v
+    return {'ten': ten, 'no': [them(v) for v in tach(no, 'Nợ')], 'co': [them(v) for v in tach(co, 'Có')]}
+    #--- Ket thuc sua Ngo Ba Hung 2026-12-03 (v51) ---*
 
 
 def main():

@@ -403,7 +403,89 @@ const LY_THUYET = {
     ],
     c: 'Thông tư 202/2014/TT-BTC.',
   },
+  'Giá trị hợp lý khác ghi sổ': {
+    y: 'LTTM và phần của cổ đông không kiểm soát tính trên giá trị hợp lý tài sản thuần của con tại ngày mua, không phải số trên sổ của con.',
+    n: [
+      'Chênh lệch giữa giá trị hợp lý và giá trị ghi sổ ghi thẳng vào tài sản trong bút toán loại trừ đầu tư.',
+      'Cổ đông không kiểm soát được phần chênh lệch theo tỷ lệ của mình.',
+      'Các năm sau khấu hao thêm phần chênh lệch, và phần lãi của cổ đông không kiểm soát tính trên lợi nhuận đã trừ khấu hao thêm.',
+    ],
+    b: [
+      'Loại trừ đầu tư: Nợ 4111, Nợ 421, Nợ 211 – Phần chênh lệch giá trị hợp lý, Nợ 269 / Có 221, Có 429',
+      'Khấu hao thêm: Nợ 642 / Có 214',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 14, 16; Phụ lục 3 Ví dụ 4.',
+  },
+  'Cổ tức trước ngày mua': {
+    y: 'Cổ tức con chia từ lợi nhuận có trước ngày mua không phải thu nhập của mẹ, mà ghi giảm giá gốc khoản đầu tư.',
+    n: [
+      'Mẹ đã trả tiền cho phần lợi nhuận đó khi mua, nên nhận lại là thu hồi vốn đầu tư.',
+      'Giá phí và phần tài sản thuần của mẹ tại ngày mua cùng giảm, nên LTTM không đổi.',
+      'Cổ tức từ lợi nhuận sau ngày mua mới là thu nhập của mẹ và được loại như cổ tức nội bộ.',
+    ],
+    b: [
+      'Mẹ đã ghi nhầm vào thu nhập: Nợ 515 / Có 221',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC; Phụ lục 3 Ví dụ 4.2.',
+  },
+  'Bán TSCĐ cũ trong nội bộ': {
+    y: 'Khi bán TSCĐ trong nội bộ, tập đoàn giữ nguyên nguyên giá và hao mòn cũ; lãi bán chỉ được thực hiện dần qua khấu hao.',
+    n: [
+      'Loại thu nhập khác và chi phí khác của bên bán, đưa nguyên giá và hao mòn về số trước khi bán.',
+      'Mỗi năm giảm khấu hao của bên mua đúng bằng lãi bị loại chia cho thời gian khấu hao còn lại.',
+      'Ghi thuế hoãn lại cho lãi bị loại, rồi giảm dần theo phần khấu hao được điều chỉnh.',
+      'Các năm sau ghi lại phần của năm trước qua lợi nhuận chưa phân phối.',
+    ],
+    b: [
+      'Loại lãi bán: Nợ 211, Nợ 711 / Có 811, Có 214',
+      'Giảm khấu hao: Nợ 214 / Có 642',
+      'Thuế hoãn lại: Nợ 243 / Có 8212',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 27; Phụ lục 3 Ví dụ 9.',
+  },
+  'Giao dịch với liên kết': {
+    y: 'Với công ty liên kết, chỉ loại phần lãi chưa thực hiện tương ứng với tỷ lệ của nhà đầu tư, không loại toàn bộ như công ty con.',
+    n: [
+      'Lãi chưa thực hiện = lãi của giao dịch × phần hàng chưa bán ra ngoài × tỷ lệ của nhà đầu tư.',
+      'Bán xuôi: giảm doanh thu và giá vốn của nhà đầu tư, phần lãi ghi vào doanh thu chưa thực hiện, kèm thuế hoãn lại.',
+      'Bán ngược: giảm phần lãi liên kết và giá trị khoản đầu tư.',
+      'Công nợ với công ty liên kết không bù trừ.',
+    ],
+    b: [
+      'Bán xuôi: Nợ 511 / Có 632, Có 3387 – Doanh thu chưa thực hiện',
+      'Bán ngược: Nợ LK – Phần lãi liên kết / Có 222',
+    ],
+    c: 'VAS 07; Thông tư 202/2014/TT-BTC; Phụ lục 3 Ví dụ 22.',
+  },
+  'Cổ phiếu quỹ ở con và liên kết': {
+    y: 'Khi con hoặc liên kết mua cổ phiếu quỹ, tỷ lệ của mẹ tăng dù mẹ không mua thêm, và liên kết có thể thành công ty con.',
+    n: [
+      'Cổ phiếu quỹ không có quyền biểu quyết, nên tỷ lệ tính trên số cổ phiếu đang lưu hành.',
+      'Con mua cổ phiếu quỹ từ cổ đông không kiểm soát: giảm NCI theo số tiền trả, phần chênh lệch với phần tài sản thuần ghi vào lợi nhuận chưa phân phối.',
+      'Liên kết thành con: đánh giá lại khoản đầu tư cũ theo giá trị hợp lý, chênh lệch so với giá trị theo vốn chủ vào doanh thu tài chính, rồi tính LTTM.',
+    ],
+    b: [
+      'Con mua cổ phiếu quỹ: Nợ 429 / Có 419',
+      'Phần của mẹ giảm: Nợ 421 / Có 429',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 17; Phụ lục 3 Ví dụ 3.',
+  },
+  'Cổ phiếu ưu đãi và NCI': {
+    y: 'Khi con có cổ phiếu ưu đãi phân loại là vốn chủ, phần của cổ đông không kiểm soát phải tính riêng cho từng loại cổ phiếu.',
+    n: [
+      'Phần ưu đãi của NCI gồm mệnh giá cổ phiếu ưu đãi họ giữ và cổ tức ưu đãi tương ứng.',
+      'Thặng dư và lợi nhuận giữ lại chia theo tỷ lệ cổ phiếu phổ thông.',
+      'Cổ tức ưu đãi trừ trước, phần lợi nhuận còn lại mới chia cho cổ phiếu phổ thông.',
+      'Cổ phiếu ưu đãi phân loại là nợ phải trả thì cổ tức là chi phí tài chính, không tách vào NCI.',
+    ],
+    b: [
+      'Tách NCI đầu kỳ: Nợ 4111, Nợ 4112, Nợ 421 / Có 429',
+      'Cổ tức trả cho NCI: Nợ 429 / Có 421',
+    ],
+    c: 'Thông tư 202/2014/TT-BTC Điều 24; Phụ lục 3 Ví dụ 7.',
+  },
 };
+// v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval
 // Sua boi Ngo Ba Hung - Ngay: 2026-11-16 (v46): khung ly thuyet gap duoc, giu trang thai khi chuyen bai
 let ltMo = true;
 // Sua boi Ngo Ba Hung - Ngay: 2026-11-17 (v49): nhan chu trong ly thuyet theo mau cau
