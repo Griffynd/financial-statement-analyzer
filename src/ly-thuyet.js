@@ -65,7 +65,7 @@ const LY_THUYET = {
       'Ngân hàng con: tiền gửi của đơn vị trong tập đoàn bù trừ với tiền gửi của khách hàng, khoản ngân hàng cho đơn vị vay bù trừ với khoản vay của đơn vị; thu lãi của ngân hàng là doanh thu, chi lãi là giá vốn (WP 24400.T03).',
     ],
     b: [
-      'Bù trừ công nợ: Nợ 336 / Có 136',
+      'Bù trừ công nợ theo từng cặp tài khoản: Nợ 336 / Có 136, Nợ 331 / Có 131, Nợ 338 / Có 138',
       'Bù trừ khoản vay: Nợ 341NB / Có 1283NB',
       'Loại lãi vay nội bộ: Nợ 515 / Có 635',
     ],
@@ -301,15 +301,6 @@ const LY_THUYET = {
     ],
     c: 'Thông tư 202/2014/TT-BTC.',
   },
-  'Bao tiêu và khí trả trước': {
-    y: 'Với hợp đồng bao tiêu, bên mua trả tiền cả phần chưa nhận hàng. Khi bên bán là thành viên tập đoàn, phải loại đúng phần nội bộ trong cả chi phí đã ghi và chi phí trả trước.',
-    n: [
-      'Phần đã trả nhưng chưa nhận hàng được treo trên chi phí trả trước, nhận hàng năm sau mới ghi chi phí.',
-      'Loại trừ tự động theo doanh thu nội bộ có thể loại thừa giá vốn và loại thiếu chi phí trả trước, phải điều chỉnh lại.',
-      'Chỉ loại phần tương ứng với tỷ lệ của thành viên tập đoàn trong doanh thu của mỏ.',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC.',
-  },
   'Chuyển đổi ngoại tệ': {
     y: 'Công ty con lập báo cáo bằng ngoại tệ phải chuyển đổi sang đồng tiền báo cáo của tập đoàn trước khi cộng ngang.',
     n: [
@@ -319,15 +310,6 @@ const LY_THUYET = {
       'Phần lệch do dùng các tỷ giá khác nhau là chênh lệch quy đổi, nằm trong vốn chủ. Phần của cổ đông không kiểm soát được chia theo tỷ lệ của họ.',
     ],
     c: 'VAS 10, Thông tư 202/2014/TT-BTC.',
-  },
-  'Qua nhà điều hành': {
-    y: 'Khi đơn vị thành viên bán dịch vụ cho nhà điều hành ngoài tập đoàn mà tập đoàn có góp vốn, một phần doanh thu đó thực chất là chi phí của chính tập đoàn.',
-    n: [
-      'Phần nội bộ = doanh thu × tỷ lệ tập đoàn thực gánh trong dự án.',
-      'Tỷ lệ thực gánh có thể khác tỷ lệ góp vốn khi có thỏa thuận gánh vốn.',
-      'Chi phí đã ghi vào giá vốn thì chỉ loại doanh thu và chi phí. Chi phí còn nằm trên tài sản thì phải loại thêm lãi chưa thực hiện.',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC.',
   },
   'Chuẩn hóa số liệu': {
     y: 'Trước khi cộng ngang, số liệu của mọi đơn vị phải cùng mẫu và cùng chính sách kế toán với công ty mẹ.',

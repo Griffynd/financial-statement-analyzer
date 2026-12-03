@@ -180,13 +180,13 @@
   "Phí chỉ ghi ở một phía": {
    "t": "Đông Hải đã ghi chi phí 15 phải trả Đại An, nhưng Đại An chưa ghi doanh thu và phải thu.",
    "v": "Không thể loại trừ một cặp chỉ có một vế. Phải ghi bổ sung vế còn thiếu trước, rồi mới loại cả cặp.",
-   "c": "Bước 1: ghi bổ sung cho Đại An: Nợ 136, Có 511 số 15. Bước 2: loại doanh thu với chi phí và phải thu với phải trả như bình thường.",
+   "c": "Bước 1: ghi bổ sung cho Đại An: Nợ 131, Có 511 số 15. Bước 2: loại doanh thu với chi phí và phải thu với phải trả như bình thường.",
    "n": "Chi phí 15 và khoản phải trả còn lại trên hợp nhất như giao dịch với bên ngoài."
   },
   "Rồi loại trừ cả cặp": {
    "t": "Sau bước 1, Đại An có doanh thu 15 và phải thu 15, Đông Hải có chi phí quản lý 15 và phải trả 15: hai vế đã khớp.",
    "v": "Với tập đoàn, đây là tiền chuyển từ túi này sang túi kia, không có doanh thu, chi phí hay công nợ với bên ngoài.",
-   "c": "Loại doanh thu với chi phí đúng chỉ tiêu bên mua đã ghi (642), rồi loại phải thu với phải trả nội bộ.",
+   "c": "Loại doanh thu với chi phí đúng chỉ tiêu bên mua đã ghi (642), rồi loại phải thu khách hàng 131 với phải trả người bán 331 của hai bên.",
    "n": "Doanh thu, chi phí quản lý và công nợ nội bộ cùng bị thổi phồng 15 trên BCTC hợp nhất."
   }
  },
@@ -380,46 +380,12 @@
    "n": "Lợi nhuận hợp nhất cao hơn thực tế."
   }
  },
- "Bao tiêu và khí trả trước": {
-  "Chuyển phần giảm thừa từ 632 sang 242": {
-   "t": "Bảo Tín bao tiêu khí của mỏ, trong đó Đại An có phần doanh thu. Phần đã trả nhưng chưa nhận khí được Bảo Tín treo ở chi phí trả trước 242. Loại trừ tự động theo doanh thu nội bộ lại giảm hết vào giá vốn.",
-   "v": "Phần nội bộ còn treo ở 242 phải loại khỏi 242, không phải khỏi giá vốn. Chỉ loại theo tỷ lệ của Đại An trong doanh thu mỏ.",
-   "c": "Phần của Đại An trong số dư 242 là 10. Ghi Nợ 632 (trả lại phần giảm thừa), Có 242.",
-   "n": "Giá vốn bị giảm thừa, chi phí trả trước còn phần nội bộ."
-  },
-  "Khi số dư tăng": {
-   "t": "Sang năm sau, lũy kế phần nội bộ trong 242 cần loại là 62, đầu năm đã có 50.",
-   "v": "Bảng hợp nhất lập lại từ đầu: phần năm trước đi qua 421, phần tăng năm nay vào giá vốn.",
-   "c": "Nợ 421 số 50, Nợ 632 số 12; Có 242 số 62.",
-   "n": "Chi phí trả trước và lợi nhuận đầu kỳ sai."
-  },
-  "Khi số dư giảm": {
-   "t": "Lũy kế cần loại chỉ còn 40, tức một phần khí đã nhận năm nay.",
-   "v": "Phần năm trước vẫn đi qua 421; phần giảm 10 nghĩa là chi phí nội bộ năm nay giảm.",
-   "c": "Nợ 421 số 50; Có 632 số 10; Có 242 số 40. Đây là phép tính suy ra từ nguyên tắc.",
-   "n": "Giá vốn năm nay sai."
-  }
- },
  "Chuyển đổi ngoại tệ": {
   "Chuyển 20% chênh lệch sang NCI": {
    "t": "Hoàng Mai USD là con 80% của Đại An. Khi quy đổi báo cáo sang VND, dùng nhiều tỷ giá khác nhau nên phát sinh chênh lệch quy đổi 2.600, ghi ở 413.",
    "v": "Chênh lệch này thuộc vốn chủ của Hoàng Mai, nên chia cho cả mẹ và NCI theo tỷ lệ.",
    "c": "2.600 × 20% = 520. Ghi Nợ 413, Có 429. Phần còn lại ở 413 thuộc mẹ.",
    "n": "Phần của mẹ trong chênh lệch quy đổi bị cao, NCI thấp."
-  }
- },
- "Qua nhà điều hành": {
-  "Loại doanh thu nội bộ qua nhà điều hành": {
-   "t": "Trường Sơn bán dịch vụ cho Lam Sơn JOC, nhà điều hành ngoài tập đoàn. Tập đoàn có góp vốn vào dự án nên thực gánh một phần chi phí đó: phần nội bộ là 1.100 doanh thu.",
-   "v": "Phần tập đoàn thực gánh là chi phí của chính mình. Một phần đã vào giá vốn, một phần còn nằm trên tài sản thăm dò, phát triển mỏ (246, 247) và có lãi chưa thực hiện.",
-   "c": "Phần nội bộ = doanh thu × tỷ lệ thực gánh. Ghi Nợ 511 số 1.100; Có 632 số 1.040; Có 246, 247 số 60 (lãi nằm trên tài sản).",
-   "n": "Doanh thu và tài sản mỏ hợp nhất cùng cao."
-  },
-  "Đảo phần đã off thừa": {
-   "t": "Loại trừ tự động đã loại hết doanh thu, kể cả phần bán cho bên ngoài (40).",
-   "v": "Phần với bên ngoài là doanh thu thật của tập đoàn.",
-   "c": "Ghi Nợ 632, Có 511 số 40.",
-   "n": "Doanh thu hợp nhất bị thiếu."
   }
  },
  "Chuẩn hóa số liệu": {
