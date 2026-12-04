@@ -272,13 +272,13 @@ const LY_THUYET = {
     c: 'Thông tư 202/2014/TT-BTC (Điều 28).',
   },
   'Ngân hàng thành viên': {
-    y: 'Khi một ngân hàng là thành viên tập đoàn, tiền gửi và khoản vay giữa ngân hàng với các đơn vị khác là nội bộ, nhưng phải xét từng khế ước.',
+    y: 'Khi một ngân hàng là thành viên tập đoàn, tiền gửi, khoản vay và lãi giữa ngân hàng với các đơn vị khác là nội bộ, nhưng phải xét từng khế ước.',
     n: [
-      'Tiền gửi của đơn vị tại ngân hàng thành viên và khoản vay của đơn vị từ ngân hàng đó phải bù trừ.',
-      'Không phải khoản nào cũng bù trừ: khoản cho vay đồng tài trợ chỉ bù phần ngân hàng thành viên giải ngân; khoản đã bán nợ cho bên ngoài hoặc vốn ủy thác của bên ngoài thì không bù trừ.',
-      'Số của ngân hàng theo mẫu riêng phải ánh xạ sang mẫu chung trước khi cộng ngang.',
+      'Tiền gửi của đơn vị tại ngân hàng thành viên, khoản ngân hàng cho đơn vị vay, lãi trong kỳ và lãi dự thu, dự trả đều phải loại trừ (TT202 Điều 31, Điều 32).',
+      'Cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ (WP 24400.T03).',
+      'Thu lãi cho vay là doanh thu của ngân hàng, chi trả lãi tiền gửi là giá vốn, nên bút toán loại lãi đối ứng 511 và 632 (WP 24400.T03, bút toán E20, E21).',
     ],
-    c: 'Thông tư 202/2014/TT-BTC.',
+    c: 'Thông tư 202/2014/TT-BTC Điều 31, Điều 32; WP 24400.T03.',
   },
   'Công trình và tài sản nội bộ': {
     y: 'Nhà thầu nội bộ xây công trình cho đơn vị khác trong tập đoàn thì với tập đoàn đây là tự xây dựng tài sản, không phải bán hàng.',
@@ -290,15 +290,6 @@ const LY_THUYET = {
     b: [
       'Chuyển dở dang: Nợ 241 / Có 154',
       'Loại doanh thu và lãi: Nợ 511 / Có 632, Có 241',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC.',
-  },
-  'BCC có báo cáo riêng': {
-    y: 'Hợp đồng hợp tác kinh doanh (BCC) giữa các đơn vị thành viên mà có báo cáo tài chính riêng thì không nằm trong cột của đơn vị nào, cộng ngang sẽ thiếu.',
-    n: [
-      'Cộng bảng cân đối và kết quả của BCC vào tập đoàn.',
-      'Bù trừ công nợ giữa BCC và từng bên tham gia.',
-      'Loại phần lợi nhuận được chia mà các bên đã ghi, để không tính hai lần.',
     ],
     c: 'Thông tư 202/2014/TT-BTC.',
   },
@@ -491,19 +482,6 @@ const LY_THUYET = {
       'Bán công ty con không tạo ra tiền thu thanh lý TSCĐ.',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 70 đến 73; Phụ lục 3 Ví dụ 23.',
-  },
-  'Lãi mua rẻ công ty liên kết': {
-    y: 'Khi giá mua khoản đầu tư vào công ty liên kết nhỏ hơn phần của nhà đầu tư trong giá trị hợp lý tài sản thuần, phần chênh là lãi mua rẻ.',
-    n: [
-      'Lãi mua rẻ = phần sở hữu × giá trị hợp lý tài sản thuần − giá phí, sau khi đã soát lại cách xác định cả hai.',
-      'TT202 yêu cầu ghi ngay lãi mua rẻ vào kết quả kinh doanh hợp nhất của kỳ mua và tăng giá trị khoản đầu tư, không quy định dòng cụ thể. Bài trình bày trong dòng phần lãi trong công ty liên kết, vì liên kết chỉ hiện một dòng theo vốn chủ.',
-      'Các năm sau, phần đã ghi nằm trong lũy kế đưa vào giá trị khoản đầu tư qua lợi nhuận chưa phân phối.',
-    ],
-    b: [
-      'Năm mua: Nợ 222 / Có Phần lãi trong công ty liên kết',
-      'Năm sau: Nợ 222 / Có 421',
-    ],
-    c: 'VAS 07; VAS 11 (đoạn 55); Thông tư 202/2014/TT-BTC (Điều 65).',
   },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval
