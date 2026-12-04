@@ -231,7 +231,7 @@ const LY_THUYET = {
       'Là hoạt động kinh doanh nhưng không dưới kiểm soát chung: áp dụng phương pháp mua theo VAS 11.',
       'Không phải hoạt động kinh doanh: ghi như mua một nhóm tài sản.',
     ],
-    c: 'VAS 11, Thông tư 99/2025/TT-BTC (Điều 23).',
+    c: 'Thông tư 99/2025/TT-BTC Điều 23 khoản 1 (điểm a2, a4, a5, a6); VAS 11.',
   },
   'Thu chi khác chỉ tiêu': {
     y: 'Giao dịch nội bộ không phải lúc nào bên bán ghi doanh thu và bên mua ghi giá vốn. Loại trừ phải theo đúng chỉ tiêu mỗi bên đã ghi.',

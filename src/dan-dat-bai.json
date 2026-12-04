@@ -141,13 +141,13 @@
   },
   "Kết chuyển hằng năm": {
    "t": "Sau khi nhận sáp nhập Quế Lâm, Đại An có số dư Có 4118 là 300 = tài sản thuần nhận về 1.300 (tài sản 1.800 − nợ 500) − giá phí khoản đầu tư 1.000.",
-   "v": "TT99 Điều 23: sáp nhập dưới kiểm soát chung thì chênh lệch giữa tài sản thuần nhận về theo giá trị ghi sổ và giá phí ghi vào 4118, định kỳ kết chuyển sang 421 trong thời gian không quá 10 năm. Đây không phải lãi kinh doanh nên không qua kết quả kinh doanh.",
+   "v": "TT99 Điều 23 khoản 1 điểm a4(i): sáp nhập dưới kiểm soát chung thì chênh lệch giữa tài sản thuần nhận về theo giá trị ghi sổ và giá phí ghi vào 4118, định kỳ kết chuyển sang 421 trong thời gian không quá 10 năm. Đây không phải lãi kinh doanh nên không qua kết quả kinh doanh.",
    "c": "Bước 1: chênh lệch = 1.300 − 1.000 = 300, dư Có 4118. Bước 2: ví dụ dùng tối đa 10 năm, chia đều: 300 / 10 = 30 mỗi năm. Bước 3: Nợ 4118 30, Có 421 30. Nếu giá phí lớn hơn tài sản thuần thì 4118 dư Nợ và bút toán đảo chiều: Nợ 421, Có 4118.",
-   "n": "Số dư 4118 giữ nguyên 300, trái TT99 Điều 23; sau 10 năm 421 vẫn thiếu 300."
+   "n": "Số dư 4118 giữ nguyên 300, trái TT99 Điều 23 khoản 1 điểm a4(i); sau 10 năm 421 vẫn thiếu 300."
   },
   "Loại công nợ giữa hai bên": {
    "t": "Trước ngày sáp nhập, Quế Lâm còn nợ Đại An 200 tiền hàng: Quế Lâm ghi phải trả người bán (331) 200, Đại An ghi phải thu khách hàng (131) 200. Khi nhận sáp nhập, Đại An nhận về toàn bộ nợ của Quế Lâm, trong đó có khoản 200 phải trả cho chính Đại An.",
-   "v": "Sau sáp nhập chỉ còn một pháp nhân là Đại An. Đại An không thể vừa có quyền đòi 200 vừa có nghĩa vụ trả 200 cho chính mình, nên cả hai mất đi. Công ty mẹ phải loại giao dịch nội bộ trước khi lập BCTC riêng của kỳ sáp nhập (TT99 Điều 23).",
+   "v": "Sau sáp nhập chỉ còn một pháp nhân là Đại An. Đại An không thể vừa có quyền đòi 200 vừa có nghĩa vụ trả 200 cho chính mình, nên cả hai mất đi. Công ty mẹ phải loại giao dịch nội bộ trước khi lập BCTC riêng của kỳ sáp nhập (TT99 Điều 23 khoản 1 điểm a5).",
    "c": "Bước 1: đối chiếu tại ngày sáp nhập: phải thu trên sổ Đại An 200 = phải trả trên sổ Quế Lâm 200. Nếu lệch, tìm nguyên nhân (hàng đi đường, hóa đơn chưa ghi) trước khi xóa. Bước 2: xóa nghĩa vụ nhận về: Nợ 331 200. Bước 3: xóa quyền đòi nợ: Có 131 200.",
    "n": "Tổng tài sản và tổng nợ phải trả của Đại An cùng cao hơn thực tế 200."
   }
@@ -235,7 +235,7 @@
   },
   "Thuế đi kèm": {
    "t": "Năm nay Đại An hoàn 30 trong 100 dự phòng, chênh lệch còn 70. Thuế hoãn lại năm trước là 20; cuối năm nay phải còn 70 × 20% = 14.",
-   "v": "Số dư thuế hoãn lại phải trả bằng chênh lệch tạm thời còn lại nhân thuế suất (VAS 17). Phần giảm trong năm vào chi phí thuế năm nay.",
+   "v": "Số dư thuế hoãn lại phải trả bằng chênh lệch tạm thời còn lại nhân thuế suất (TT202 Điều 35 khoản 3 điểm c: khi hoàn nhập, ghi giảm thuế hoãn lại phải trả bằng số hoàn nhập × thuế suất, đối ứng chi phí thuế hoãn lại). Phần giảm trong năm vào chi phí thuế năm nay.",
    "c": "Bước 1: ghi lại số đầu kỳ: Nợ 421 20. Bước 2: số dư cuối kỳ = 70 × 20% = 14: Có 347 14. Bước 3: phần giảm 20 − 14 = 6: Có 821 6.",
    "n": "Thuế hoãn lại cuối kỳ sai lệch với chênh lệch 70; chi phí thuế năm nay sai 6."
   }
@@ -356,12 +356,6 @@
    "v": "Trên hợp nhất, mọi đơn vị phải dùng cùng chính sách kế toán với mẹ.",
    "c": "Phần thuộc năm nay vào giá vốn (Nợ 632 số 40), phần các năm trước vào lũy kế (Nợ 421 số 60); Có 242 số 100.",
    "n": "Số hợp nhất cộng các con số lập theo những chính sách khác nhau."
-  },
-  "Thuế hoãn lại": {
-   "t": "Đưa chi phí lô về chính sách mẹ làm chi phí trên hợp nhất tăng 100 lũy kế: lô P (thuế suất 20%) 70, lô Q (thuế suất 50%) 30. Năm trước: P 50, Q 10. Đơn vị đang có số dư 347 liên quan.",
-   "v": "Chi phí trên hợp nhất tăng so với sổ đơn vị thì thuế hoãn lại phải trả liên quan giảm (VAS 17). Thuế suất tính theo từng lô. Phần năm trước đi qua 421, phần năm nay vào 821.",
-   "c": "Bước 1: lũy kế: 70 × 20% + 30 × 50% = 14 + 15 = 29, Nợ 347 29. Bước 2: năm trước: 50 × 20% + 10 × 50% = 10 + 5 = 15, Có 421 15. Bước 3: năm nay: 29 − 15 = 14, Có 821 14.",
-   "n": "Thuế hoãn lại phải trả cao hơn 29; chi phí thuế năm nay cao hơn 14."
   }
  },
  "Thay đổi theo TT99": {
@@ -439,7 +433,7 @@
   },
   "Thuế hoãn lại của phần khấu hao giảm": {
    "t": "Mỗi năm 100 lãi được thực hiện qua khấu hao, chênh lệch tạm thời giảm từ 500 xuống 400.",
-   "v": "Tài sản thuế hoãn lại phải bằng chênh lệch còn lại × thuế suất (VAS 17).",
+   "v": "Tài sản thuế hoãn lại phải bằng chênh lệch còn lại × thuế suất (TT202 Điều 27 khoản 2 điểm e: khấu hao giảm thì tài sản thuế hoãn lại giảm theo, phần lũy kế đầu kỳ qua 421, phần trong kỳ vào chi phí thuế hoãn lại).",
    "c": "Bước 1: phần thực hiện = 100. Bước 2: 100 × 25% = 25. Bước 3: Nợ 8212 25, Có 243 25. Cuối năm còn 125 − 25 = 100 = 400 × 25%.",
    "n": "Tài sản thuế hoãn lại cao hơn 25; chi phí thuế thấp hơn 25."
   },
@@ -457,7 +451,7 @@
   },
   "Thuế hoãn lại": {
    "t": "Tài sản thuế hoãn lại ban đầu 125 (500 × 25%). Năm 20X6 giảm 25 còn 100; năm 20X7 giảm thêm 25.",
-   "v": "Ghi lại số đầu kỳ, phần giảm năm trước qua 421, phần giảm năm nay vào chi phí thuế (VAS 17).",
+   "v": "Ghi lại số đầu kỳ, phần giảm năm trước qua 421, phần giảm năm nay vào chi phí thuế (TT202 Điều 27 khoản 2 điểm đ: các kỳ sau ghi lại tài sản thuế hoãn lại đối ứng 421; điểm e: phần giảm do khấu hao, lũy kế đầu kỳ qua 421, trong kỳ vào chi phí thuế hoãn lại).",
    "c": "Bước 1: ghi lại số ban đầu: Nợ 243 125, và phần đã vào kết quả năm trước: Có 421 125 − 25 = 100. Bước 2: năm nay: Nợ 8212 25. Bước 3: tổng giảm hai năm 25 × 2 = 50: Có 243 50. Số dư = 125 − 50 = 75 = 300 × 25%.",
    "n": "Tài sản thuế hoãn lại cuối kỳ thiếu 75."
   }
