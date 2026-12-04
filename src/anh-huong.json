@@ -795,7 +795,7 @@
     ]
    }
   ],
-  "ghi": "Phụ lục chỉ trình bày NCI. Phần loại trừ đầu tư bài tự tính theo số ngày mua: Nợ 4111 85.000 (60% phổ thông + 25% ưu đãi), Nợ 4112 42.000, Nợ 421 6.000, Nợ 269 11.000 / Có 221 144.000. LTTM = 117.000 − 60% × 180.000 + 27.000 − 25% × 100.000 = 11.000, chưa tính phân bổ. Lợi nhuận chưa phân phối giảm 70.000 = 6.000 + 8.800 + 71.000 − 15.800. Tổng tài sản bằng tổng nguồn vốn, 737.000."
+  "ghi": "Phụ lục chỉ trình bày NCI. Phần loại trừ đầu tư bài tự tính theo số ngày mua: Nợ 4111 85.000 (60% phổ thông + 25% ưu đãi), Nợ 4112 42.000, Nợ 421 6.000, Nợ 269 11.000 / Có 221 144.000. Ngày mua, vốn chủ phần phổ thông của B là 180.000 = vốn 100.000 + thặng dư 70.000 + lợi nhuận giữ lại 10.000 (6.000 / 60%); vốn ưu đãi 100.000. Bài giả định giá phí 144.000 gồm 117.000 trả cho cổ phiếu phổ thông và 27.000 cho cổ phiếu ưu đãi. LTTM = (117.000 − 60% × 180.000) + (27.000 − 25% × 100.000) = 9.000 + 2.000 = 11.000, chưa tính phân bổ. Lợi nhuận chưa phân phối giảm 70.000 = 6.000 + 8.800 + 71.000 − 15.800. Tổng tài sản bằng tổng nguồn vốn, 737.000."
  },
  "Công ty con cấp 2": {
   "bang": [
