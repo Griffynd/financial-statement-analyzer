@@ -112,7 +112,7 @@ const LY_THUYET = {
       'Ban đầu ghi theo giá gốc. Sau đó tăng, giảm theo phần lãi, lỗ của nhà đầu tư trong kết quả của liên kết.',
       'Cổ tức nhận từ liên kết làm giảm giá trị khoản đầu tư, không ghi vào thu nhập.',
       'Lãi chưa thực hiện từ giao dịch với liên kết chỉ loại theo tỷ lệ phần sở hữu của nhà đầu tư, không loại toàn bộ.',
-      'Khi phần lỗ làm khoản đầu tư về 0 thì dừng ghi lỗ, trừ khi nhà đầu tư có nghĩa vụ trả thay.',
+      'Khi phần lỗ làm khoản đầu tư về 0 thì dừng ghi lỗ; phần lỗ chưa ghi theo dõi ngoài sổ và phải bù hết trước khi ghi lãi trở lại. Nếu nhà đầu tư có nghĩa vụ trả thay, phần lỗ vượt giá trị đầu tư ghi là chi phí phải trả.',
       'Phần lãi, lỗ trong liên kết trình bày thành một dòng riêng trên báo cáo kết quả kinh doanh hợp nhất.',
     ],
     b: [
@@ -120,7 +120,7 @@ const LY_THUYET = {
       'Ghi phần lãi các năm trước: Nợ 222 / Có 421',
       'Cổ tức từ liên kết: Nợ 515 / Có 222',
     ],
-    c: 'VAS 07, Thông tư 202/2014/TT-BTC.',
+    c: 'VAS 07, Thông tư 202/2014/TT-BTC (Điều 62, 65).',
   },
   'Thực hành bảng hợp nhất': {
     y: 'Bảng hợp nhất = số cộng ngang + các bút toán điều chỉnh. Mỗi bút toán phải cân Nợ, Có, và số cuối cùng phải hợp lý.',
@@ -192,6 +192,7 @@ const LY_THUYET = {
       'Giá phí nhỏ hơn phần sở hữu trong giá trị hợp lý tài sản thuần thì không có lợi thế thương mại mà có lãi mua rẻ.',
       'Trước khi ghi lãi mua rẻ phải xem lại việc xác định giá trị hợp lý và giá phí. Phần chênh còn lại mới ghi ngay vào kết quả kinh doanh của kỳ mua.',
       'Khi đạt kiểm soát qua nhiều lần mua, phần đã nắm trước đó phải đánh giá lại theo giá trị hợp lý tại ngày đạt kiểm soát rồi mới tính lợi thế thương mại.',
+      'Phần cũ là đầu tư khác ghi giá gốc: chênh lệch giữa giá trị hợp lý và giá gốc vào kết quả kinh doanh hợp nhất. Phần cũ là liên kết: chênh lệch giữa giá trị hợp lý và giá trị theo vốn chủ vào kết quả kinh doanh; chênh lệch giữa giá trị theo vốn chủ và giá gốc ghi thẳng vào các chỉ tiêu vốn chủ sở hữu.',
     ],
     c: 'VAS 11 (đoạn 55), Thông tư 202/2014/TT-BTC (Điều 10, 15, 16).',
   },
@@ -203,7 +204,7 @@ const LY_THUYET = {
       'Các trường hợp: công ty con huy động thêm vốn, mua lại cổ phiếu quỹ, mẹ mua thêm hoặc bán bớt mà vẫn giữ quyền kiểm soát.',
     ],
     b: ['Phần của mẹ tăng hơn số góp: Nợ 429 / Có 421 (ngược lại khi giảm)'],
-    c: 'Thông tư 202/2014/TT-BTC (Điều 17, 54).',
+    c: 'Thông tư 202/2014/TT-BTC (Điều 17, 51, 54).',
   },
   'Đổi trạng thái': {
     y: 'Khi tỷ lệ thay đổi làm một đơn vị chuyển loại (công ty con thành liên kết, liên kết thành đầu tư khác…), cách ghi trên hợp nhất đổi từ ngày chuyển.',
@@ -212,7 +213,7 @@ const LY_THUYET = {
       'Lãi, lỗ bán khoản đầu tư trên hợp nhất tính theo phần tài sản thuần đã bán, khác với lãi trên báo cáo riêng tính theo giá gốc.',
       'Phần còn giữ lại được ghi theo phương pháp mới (vốn chủ nếu thành liên kết, giá gốc nếu thành đầu tư khác) từ ngày chuyển.',
     ],
-    c: 'VAS 25, VAS 07, Thông tư 202/2014/TT-BTC.',
+    c: 'VAS 25, VAS 07, Thông tư 202/2014/TT-BTC (Điều 48 đến 53).',
   },
   'Chuyển giao trong tập đoàn': {
     y: 'Chuyển một công ty con từ đơn vị này sang đơn vị khác trong cùng tập đoàn là giao dịch dưới sự kiểm soát chung, không phải thoái vốn.',
@@ -396,7 +397,7 @@ const LY_THUYET = {
       'Loại trừ đầu tư: Nợ 4111, Nợ 421, Nợ 211 – Phần chênh lệch giá trị hợp lý, Nợ 269 / Có 221, Có 429',
       'Khấu hao thêm: Nợ 642 / Có 214',
     ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 14, 16; Phụ lục 3 Ví dụ 4.',
+    c: 'Thông tư 202/2014/TT-BTC Điều 14, 16, 19; Phụ lục 3 Ví dụ 4.',
   },
   'Cổ tức trước ngày mua': {
     y: 'Cổ tức con chia từ lợi nhuận có trước ngày mua không phải thu nhập của mẹ, mà ghi giảm giá gốc khoản đầu tư.',
@@ -445,6 +446,7 @@ const LY_THUYET = {
       'Cổ phiếu quỹ không có quyền biểu quyết, nên tỷ lệ tính trên số cổ phiếu đang lưu hành.',
       'Con mua cổ phiếu quỹ từ cổ đông không kiểm soát: giảm NCI theo số tiền trả, phần chênh lệch với phần tài sản thuần ghi vào lợi nhuận chưa phân phối.',
       'Liên kết thành con: đánh giá lại khoản đầu tư cũ theo giá trị hợp lý, chênh lệch so với giá trị theo vốn chủ vào doanh thu tài chính, rồi tính LTTM.',
+      'Phần chênh lệch giữa giá trị theo vốn chủ và giá gốc của khoản đầu tư cũ ghi thẳng vào các chỉ tiêu vốn chủ sở hữu (TT202 Điều 15.1b).',
     ],
     b: [
       'Con mua cổ phiếu quỹ: Nợ 429 / Có 419',
@@ -488,20 +490,20 @@ const LY_THUYET = {
       'Khi lập theo biến động, loại tài sản và nợ của công ty con mua, bán trong kỳ khỏi số đầu kỳ trước khi tính.',
       'Bán công ty con không tạo ra tiền thu thanh lý TSCĐ.',
     ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 72, 73; Phụ lục 3 Ví dụ 23.',
+    c: 'Thông tư 202/2014/TT-BTC Điều 70 đến 73; Phụ lục 3 Ví dụ 23.',
   },
   'Lãi mua rẻ công ty liên kết': {
     y: 'Khi giá mua khoản đầu tư vào công ty liên kết nhỏ hơn phần của nhà đầu tư trong giá trị hợp lý tài sản thuần, phần chênh là lãi mua rẻ.',
     n: [
       'Lãi mua rẻ = phần sở hữu × giá trị hợp lý tài sản thuần − giá phí, sau khi đã soát lại cách xác định cả hai.',
-      'Lãi mua rẻ được tính vào phần lãi trong công ty liên kết của kỳ mua và làm tăng giá trị khoản đầu tư, không ghi vào thu nhập khác.',
+      'TT202 yêu cầu ghi ngay lãi mua rẻ vào kết quả kinh doanh hợp nhất của kỳ mua và tăng giá trị khoản đầu tư, không quy định dòng cụ thể. Bài trình bày trong dòng phần lãi trong công ty liên kết, vì liên kết chỉ hiện một dòng theo vốn chủ.',
       'Các năm sau, phần đã ghi nằm trong lũy kế đưa vào giá trị khoản đầu tư qua lợi nhuận chưa phân phối.',
     ],
     b: [
       'Năm mua: Nợ 222 / Có Phần lãi trong công ty liên kết',
       'Năm sau: Nợ 222 / Có 421',
     ],
-    c: 'VAS 07; VAS 11 (đoạn 55); Thông tư 202/2014/TT-BTC (phương pháp vốn chủ).',
+    c: 'VAS 07; VAS 11 (đoạn 55); Thông tư 202/2014/TT-BTC (Điều 65).',
   },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval

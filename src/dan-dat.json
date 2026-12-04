@@ -123,13 +123,13 @@
   "E16a": {
     "tinh_huong": "Trên sổ riêng, khoản đầu tư vào công ty liên kết vẫn ghi theo giá gốc. Từ khi đầu tư, công ty liên kết đã có lãi các năm trước.",
     "vi_sao": "Trên hợp nhất, công ty liên kết phải trình bày theo phương pháp vốn chủ (VAS 07): giá trị khoản đầu tư tăng, giảm theo phần lãi, lỗ của tập đoàn. Bảng hợp nhất lập lại từ đầu, nên phần lũy kế các năm trước phải ghi lại.",
-    "cach_nghi": "Phần lũy kế = tỷ lệ × (lãi các năm trước − cổ tức các năm trước) − phân bổ LTTM ngầm các năm trước. Ghi Nợ 222, Có 421 đầu kỳ.",
+    "cach_nghi": "Phần lũy kế = tỷ lệ × (lãi các năm trước − cổ tức các năm trước). Ghi Nợ 222, Có 421 đầu kỳ.",
     "neu_khong": "Giá trị khoản đầu tư liên kết đầu kỳ thấp hơn thực tế; số đầu năm không khớp số đã chốt năm trước."
   },
   "E16": {
     "tinh_huong": "Năm nay công ty liên kết có lãi. Nhà đầu tư chỉ nắm 20% đến 50%, có ảnh hưởng đáng kể nhưng không kiểm soát, nên không cộng từng dòng tài sản của công ty này.",
-    "vi_sao": "Phương pháp vốn chủ thể hiện phần lãi của tập đoàn trong công ty liên kết bằng một dòng duy nhất: \"Phần lãi, lỗ trong công ty liên kết\". Nếu giá mua cao hơn phần tài sản thuần thì có LTTM ngầm nằm trong giá trị đầu tư, và phần này cũng phải phân bổ dần.",
-    "cach_nghi": "Phần lãi năm nay = tỷ lệ × lợi nhuận sau thuế năm nay của công ty liên kết − phân bổ LTTM ngầm năm nay (WP 23700.T04). Ghi Nợ 222, Có dòng lãi từ công ty liên kết.",
+    "vi_sao": "Phương pháp vốn chủ thể hiện phần lãi của tập đoàn trong công ty liên kết bằng một dòng duy nhất: \"Phần lãi, lỗ trong công ty liên kết\". Nếu giá mua cao hơn phần tài sản thuần thì LTTM nằm trong giá trị đầu tư và không phân bổ (TT202 Điều 65).",
+    "cach_nghi": "Phần lãi năm nay = tỷ lệ × lợi nhuận sau thuế năm nay của công ty liên kết (WP 23700.T04). Ghi Nợ 222, Có dòng lãi từ công ty liên kết.",
     "neu_khong": "Lợi nhuận hợp nhất thiếu phần lãi từ công ty liên kết, giá trị khoản đầu tư bị giữ ở giá gốc."
   },
   "E17": {
