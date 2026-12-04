@@ -2,67 +2,67 @@
   "_ghi": "v59 (Ngo Ba Hung 2026-12-03): loi dan dat cho tung nhom but toan, khoa = ma but toan bo phan sau dau cham (E03.F -> E03). Noi dung bo sung, khong dung so final.",
   "E00": {
     "tinh_huong": "Trên sổ riêng, đơn vị đầu tư chỉ nhìn thấy phần nó tự nắm, nên khoản này đang nằm ở đầu tư khác (228). Đơn vị không biết các đơn vị khác trong tập đoàn cũng đang nắm cùng công ty đó.",
-    "vi_sao": "Tập đoàn xét quyền biểu quyết gộp của cả nhóm chứ không xét từng đơn vị. Cộng phần nắm của mọi đơn vị trong tập đoàn lại: trên 50% là công ty con, từ 20% đến 50% là công ty liên kết. Khi đó khoản đầu tư không còn là đầu tư khác nữa.",
+    "vi_sao": "Tập đoàn xét quyền biểu quyết gộp của cả nhóm chứ không xét từng đơn vị. Cộng phần nắm của mọi đơn vị trong tập đoàn lại: trên 50% là công ty con, từ 20% đến 50% là công ty liên kết. Khi đó khoản đầu tư không còn là đầu tư khác nữa (TT202 Điều 9).",
     "cach_nghi": "Bước 1: lập bảng sở hữu (WP 23700.T02), cộng biểu quyết theo từng công ty bị đầu tư. Bước 2: so với ngưỡng 50% và 20% để xếp loại. Bước 3: chuyển số từ 228 sang 221 (con) hoặc 222 (liên kết) bằng đúng giá trị ghi sổ. Nợ tài khoản mới, Có 228. Bút toán này chưa làm thay đổi tổng tài sản.",
     "neu_khong": "Bút toán loại trừ đầu tư (E03) hoặc phương pháp vốn chủ (E16) sẽ không tìm thấy số để xử lý, vì khoản đầu tư vẫn nằm sai tài khoản."
   },
   "E01": {
     "tinh_huong": "Đại An ghi khoản đầu tư vào Bảo Tín theo giá gốc (221). Bảo Tín ghi vốn góp của chủ sở hữu (411) cùng số tiền. Cộng ngang hai báo cáo thì tiền của Đại An bị tính hai lần: một lần là khoản đầu tư, một lần là tài sản thật của Bảo Tín.",
-    "vi_sao": "Với tập đoàn, Bảo Tín không phải khoản đầu tư mà là một bộ phận của chính mình. Tài sản của Bảo Tín đã được cộng từng dòng vào bảng, nên khoản đầu tư ở công ty mẹ phải xóa đi. Vốn của Bảo Tín là vốn nội bộ nên cũng phải xóa.",
+    "vi_sao": "Với tập đoàn, Bảo Tín không phải khoản đầu tư mà là một bộ phận của chính mình. Tài sản của Bảo Tín đã được cộng từng dòng vào bảng, nên khoản đầu tư ở công ty mẹ phải xóa đi. Vốn của Bảo Tín là vốn nội bộ nên cũng phải xóa (TT202 Điều 14, 16).",
     "cach_nghi": "Đại An nắm 100% và giá phí đúng bằng tài sản thuần ngày mua, nên không có lợi thế thương mại (LTTM) và không có cổ đông không kiểm soát (NCI). Ghi Nợ vốn (và các khoản vốn chủ khác) của Bảo Tín tại ngày mua, Có 221 đúng bằng giá gốc.",
     "neu_khong": "Tổng tài sản và vốn chủ sở hữu hợp nhất đều bị thổi phồng đúng bằng giá gốc khoản đầu tư."
   },
   "E02": {
     "tinh_huong": "Đại An mua 70% Cát Tường và trả giá phí cao hơn 70% tài sản thuần của Cát Tường tại ngày mua. 30% còn lại thuộc cổ đông bên ngoài.",
-    "vi_sao": "Tập đoàn kiểm soát Cát Tường nên cộng 100% tài sản, nợ của Cát Tường. Nhưng chỉ 70% vốn chủ là của tập đoàn. Phần vốn chủ còn lại phải trình bày riêng là NCI. Phần giá phí trả cao hơn tài sản thuần là khoản trả cho kỳ vọng sinh lời, ghi thành LTTM.",
+    "vi_sao": "Tập đoàn kiểm soát Cát Tường nên cộng 100% tài sản, nợ của Cát Tường. Nhưng chỉ 70% vốn chủ là của tập đoàn. Phần vốn chủ còn lại phải trình bày riêng là NCI. Phần giá phí trả cao hơn tài sản thuần là khoản trả cho kỳ vọng sinh lời, ghi thành LTTM (TT202 Điều 14, 16, 22).",
     "cach_nghi": "Bước 1: lấy tài sản thuần ngày mua của Cát Tường. Bước 2: phần của tập đoàn = 70% × tài sản thuần; LTTM = giá phí − phần đó. Bước 3: NCI = 30% × tài sản thuần. Bút toán: Nợ vốn chủ ngày mua của Cát Tường (100%), Nợ 269 LTTM; Có 221 (giá phí), Có 429 NCI. Kiểm tra: tổng Nợ phải bằng tổng Có.",
     "neu_khong": "Khoản đầu tư bị tính trùng; LTTM không xuất hiện; vốn chủ của tập đoàn bị lẫn cả phần của cổ đông bên ngoài."
   },
   "E03": {
     "tinh_huong": "Mỗi công ty con khác đều có cùng tình huống như Cát Tường: công ty mẹ (hoặc công ty con trung gian) ghi khoản đầu tư theo giá gốc, công ty con ghi vốn chủ. Tỷ lệ sở hữu của từng công ty khác nhau.",
-    "vi_sao": "Mỗi công ty con phải được loại trừ riêng tại ngày mua, theo đúng tỷ lệ của tập đoàn. Với công ty con cấp 2 (vd Đông Hải do Bảo Tín nắm) hoặc công ty do nhiều đơn vị cùng nắm (Minh Tâm), tỷ lệ là lợi ích của tập đoàn sau khi nhân theo chuỗi sở hữu.",
+    "vi_sao": "Mỗi công ty con phải được loại trừ riêng tại ngày mua, theo đúng tỷ lệ của tập đoàn. Với công ty con cấp 2 (vd Đông Hải do Bảo Tín nắm) hoặc công ty do nhiều đơn vị cùng nắm (Minh Tâm), tỷ lệ là lợi ích của tập đoàn sau khi nhân theo chuỗi sở hữu (TT202 Điều 16, 42).",
     "cach_nghi": "Làm giống E02 cho từng công ty con, số liệu lấy ở bảng WP 23700.T03: LTTM = giá phí − tỷ lệ × tài sản thuần ngày mua; NCI = (1 − tỷ lệ) × tài sản thuần ngày mua. Cột Kiểm tra phải báo Khớp trước khi ghi bút toán.",
     "neu_khong": "Công ty con nào chưa được loại trừ thì khoản đầu tư và vốn của nó bị tính trùng trên báo cáo hợp nhất."
   },
   "E04a": {
     "tinh_huong": "Năm trước đã phân bổ một phần LTTM vào chi phí. Bút toán đó chỉ nằm trên bảng hợp nhất năm trước, không nằm trên sổ của đơn vị nào.",
-    "vi_sao": "Bảng hợp nhất năm nay được lập lại từ báo cáo riêng, nên các bút toán năm trước không tự mang sang. Phần LTTM đã phân bổ các năm trước đã làm giảm lợi nhuận lũy kế, nay phải ghi lại vào lợi nhuận sau thuế chưa phân phối đầu kỳ.",
+    "vi_sao": "Bảng hợp nhất năm nay được lập lại từ báo cáo riêng, nên các bút toán năm trước không tự mang sang. Phần LTTM đã phân bổ các năm trước đã làm giảm lợi nhuận lũy kế, nay phải ghi lại vào lợi nhuận sau thuế chưa phân phối đầu kỳ (TT202 Điều 20).",
     "cach_nghi": "Lấy số LTTM đã phân bổ lũy kế đến cuối năm trước. Ghi Nợ 421 (chứ không ghi Nợ 642, vì chi phí đó thuộc năm trước), Có 269 (giảm LTTM).",
     "neu_khong": "Giá trị LTTM còn lại bị phóng to; lợi nhuận chưa phân phối đầu năm 2025 không khớp với số cuối năm 2024 đã chốt."
   },
   "E04": {
     "tinh_huong": "LTTM là tài sản trên bảng hợp nhất. Theo VAS 11 và TT202, LTTM được phân bổ dần vào chi phí trong tối đa 10 năm.",
-    "vi_sao": "LTTM chỉ có trên hợp nhất, không đơn vị nào tự ghi chi phí phân bổ, nên kế toán hợp nhất phải tự ghi.",
+    "vi_sao": "LTTM chỉ có trên hợp nhất, không đơn vị nào tự ghi chi phí phân bổ, nên kế toán hợp nhất phải tự ghi (TT202 Điều 20).",
     "cach_nghi": "Chi phí năm nay = tổng LTTM của các công ty con ÷ 10 năm. Ghi Nợ 642 (chi phí quản lý), Có 269 (giảm LTTM). Khoản này không được trừ khi tính thuế nên không có thuế hoãn lại đi kèm.",
     "neu_khong": "Chi phí của tập đoàn thiếu, lợi nhuận bị cao hơn thực tế; LTTM không giảm theo thời gian."
   },
   "E05": {
     "tinh_huong": "Cát Tường bán hàng cho Đại An: Cát Tường ghi doanh thu và giá vốn; Đại An ghi hàng nhập kho, rồi bán ra ngoài thì ghi giá vốn. Cộng ngang lại, cùng một lô hàng bị tính doanh thu hai lần.",
-    "vi_sao": "Tập đoàn chỉ có doanh thu khi bán cho bên ngoài tập đoàn. Việc chuyển hàng giữa hai đơn vị giống như chuyển hàng từ kho này sang kho khác.",
+    "vi_sao": "Tập đoàn chỉ có doanh thu khi bán cho bên ngoài tập đoàn. Việc chuyển hàng giữa hai đơn vị giống như chuyển hàng từ kho này sang kho khác (TT202 Điều 26).",
     "cach_nghi": "Lấy doanh thu Cát Tường bán cho Đại An trong năm (đối chiếu với giá trị Đại An ghi mua). Ghi Nợ 511 doanh thu, Có 632 giá vốn cùng số tiền. Lãi nội bộ của hàng còn tồn kho xử lý riêng ở E07.",
     "neu_khong": "Doanh thu và giá vốn hợp nhất bị phóng to. Lợi nhuận không đổi nhưng các chỉ số như biên lãi gộp, vòng quay hàng tồn kho đều sai."
   },
   "E06a": {
     "tinh_huong": "Cuối năm trước, hàng Đại An mua nội bộ còn tồn kho nên lãi nội bộ đã bị loại khỏi hàng tồn kho trên hợp nhất. Năm nay lô hàng đó đã bán ra ngoài.",
-    "vi_sao": "Khi hàng bán cho bên ngoài thì phần lãi nội bộ năm trước trở thành lãi thật của tập đoàn trong năm nay. Bảng hợp nhất lập lại từ đầu, nên phải vừa ghi lại phần đã loại năm trước vào lợi nhuận đầu kỳ, vừa ghi nhận phần lãi đó vào năm nay.",
+    "vi_sao": "Khi hàng bán cho bên ngoài thì phần lãi nội bộ năm trước trở thành lãi thật của tập đoàn trong năm nay. Bảng hợp nhất lập lại từ đầu, nên phải vừa ghi lại phần đã loại năm trước vào lợi nhuận đầu kỳ, vừa ghi nhận phần lãi đó vào năm nay (TT202 Điều 26).",
     "cach_nghi": "Lấy số lãi chưa thực hiện cuối năm trước (E07 năm 2024). Ghi Nợ 421 đầu kỳ, Có 632 (giảm giá vốn năm nay).",
     "neu_khong": "Lợi nhuận năm nay thiếu phần lãi đã thực hiện, còn lợi nhuận chưa phân phối đầu kỳ không khớp số đã chốt năm trước."
   },
   "E06b": {
     "tinh_huong": "Năm trước, đi kèm với việc loại lãi nội bộ là một tài sản thuế hoãn lại. Năm nay lãi đã thực hiện nên tài sản thuế đó cũng hết.",
-    "vi_sao": "Thuế hoãn lại phải đi theo khoản chênh lệch tạm thời tạo ra nó. Chênh lệch đã hết thì thuế hoãn lại phải hoàn nhập.",
+    "vi_sao": "Thuế hoãn lại phải đi theo khoản chênh lệch tạm thời tạo ra nó. Chênh lệch đã hết thì thuế hoãn lại phải hoàn nhập (VAS 17, TT202 Điều 26).",
     "cach_nghi": "Số thuế = lãi hoàn nhập ở E06a × thuế suất 20%. Ghi Nợ 821 chi phí thuế hoãn lại năm nay, Có 421 đầu kỳ.",
     "neu_khong": "Chi phí thuế năm nay bị thấp hơn thực tế, lợi nhuận sau thuế bị cao hơn."
   },
   "E07": {
     "tinh_huong": "Cát Tường bán cho Đại An có lãi 20%. Cuối năm Đại An chưa bán hết, lô hàng còn tồn kho đang ghi theo giá mua từ Cát Tường, tức là đã gồm phần lãi của Cát Tường.",
-    "vi_sao": "Với tập đoàn, lô hàng mới chỉ chuyển sang kho khác, chưa bán ra ngoài. Phần lãi đó chưa thực hiện, nên hàng tồn kho phải đưa về giá vốn ban đầu của tập đoàn.",
+    "vi_sao": "Với tập đoàn, lô hàng mới chỉ chuyển sang kho khác, chưa bán ra ngoài. Phần lãi đó chưa thực hiện, nên hàng tồn kho phải đưa về giá vốn ban đầu của tập đoàn (TT202 Điều 26).",
     "cach_nghi": "Lãi chưa thực hiện = giá trị hàng mua nội bộ còn tồn × biên lãi gộp của bên bán (WP 23400.T01). Ghi Nợ 632 (giảm lợi nhuận), Có 156 (giảm hàng tồn kho). Bên bán là công ty con có NCI, nên phần lãi bị loại này cũng làm giảm NCI ở E15.",
     "neu_khong": "Hàng tồn kho và lợi nhuận hợp nhất cao hơn thực tế: tập đoàn tự ghi lãi khi bán hàng cho chính mình."
   },
   "E08": {
     "tinh_huong": "E07 làm giá trị hàng tồn kho trên hợp nhất thấp hơn giá trị tính thuế, vì thuế vẫn tính theo sổ riêng: Cát Tường đã nộp thuế trên khoản lãi đó.",
-    "vi_sao": "Chênh lệch tạm thời được khấu trừ phát sinh, sẽ quay lại khi hàng bán ra ngoài. Vì vậy phải ghi tài sản thuế thu nhập hoãn lại (VAS 17).",
+    "vi_sao": "Chênh lệch tạm thời được khấu trừ phát sinh, sẽ quay lại khi hàng bán ra ngoài. Vì vậy phải ghi tài sản thuế thu nhập hoãn lại (VAS 17, TT202 Điều 26).",
     "cach_nghi": "Tài sản thuế hoãn lại = lãi chưa thực hiện ở E07 × 20%. Ghi Nợ 243, Có 821. Lợi nhuận sau thuế chỉ giảm phần lãi sau thuế.",
     "neu_khong": "Chi phí thuế hợp nhất không khớp với lợi nhuận kế toán hợp nhất, và thiếu tài sản thuế hoãn lại."
   },
@@ -74,55 +74,55 @@
   },
   "E09": {
     "tinh_huong": "Cát Tường ghi phải thu Đại An, Đại An ghi phải trả Cát Tường cùng một khoản. Cộng ngang lại thì tập đoàn vừa có khoản phải thu vừa có khoản phải trả với chính mình.",
-    "vi_sao": "Một tập đoàn không thể nợ chính nó. Hai khoản này phải triệt tiêu lẫn nhau để chỉ còn công nợ với bên ngoài.",
+    "vi_sao": "Một tập đoàn không thể nợ chính nó. Hai khoản này phải triệt tiêu lẫn nhau để chỉ còn công nợ với bên ngoài (TT202 Điều 32).",
     "cach_nghi": "Sau khi xử lý chênh lệch (E09a), số hai bên bằng nhau. Loại trừ theo từng cặp tài khoản: Nợ 331 / Có 131 cho tiền mua bán hàng, Nợ 338 / Có 138 cho khoản chi hộ, mỗi cặp cùng số tiền.",
     "neu_khong": "Tổng tài sản và nợ phải trả cùng bị phóng to, làm sai các chỉ số thanh khoản."
   },
   "E10": {
     "tinh_huong": "Đại An cho Cát Tường vay 7.500: Đại An ghi khoản cho vay (1283), Cát Tường ghi khoản đi vay (341).",
-    "vi_sao": "Tiền chỉ di chuyển từ túi này sang túi khác trong cùng tập đoàn, tập đoàn không có khoản cho vay hay khoản nợ vay nào với bên ngoài. Phần vay đến hạn trả trong 12 tháng (bên vay ghi ngắn hạn) cũng bị loại.",
+    "vi_sao": "Tiền chỉ di chuyển từ túi này sang túi khác trong cùng tập đoàn, tập đoàn không có khoản cho vay hay khoản nợ vay nào với bên ngoài. Phần vay đến hạn trả trong 12 tháng (bên vay ghi ngắn hạn) cũng bị loại (TT202 Điều 31).",
     "cach_nghi": "Đối chiếu số dư hai bên (WP 24400.T01). Ghi Nợ 341 vay, Có 1283 cho vay, đúng số dư cuối kỳ.",
     "neu_khong": "Nợ vay hợp nhất bị cao lên, tỷ lệ nợ trên vốn của tập đoàn bị sai."
   },
   "E11": {
     "tinh_huong": "Khoản vay ở E10 phát sinh lãi: Đại An ghi thu nhập lãi (515), Cát Tường ghi chi phí lãi vay (635).",
-    "vi_sao": "Thu và chi cùng số, đều nằm trong tập đoàn, nên lợi nhuận tập đoàn không đổi. Nhưng doanh thu và chi phí tài chính đang bị phóng to, phải loại cả hai.",
+    "vi_sao": "Thu và chi cùng số, đều nằm trong tập đoàn, nên lợi nhuận tập đoàn không đổi. Nhưng doanh thu và chi phí tài chính đang bị phóng to, phải loại cả hai (TT202 Điều 31).",
     "cach_nghi": "Lấy lãi vay nội bộ trong năm (đối chiếu hai bên). Ghi Nợ 515, Có 635. Nếu cuối kỳ có lãi dự thu hoặc dự trả thì bù trừ tương tự trên bảng cân đối.",
     "neu_khong": "Doanh thu và chi phí tài chính hợp nhất đều cao hơn thực tế."
   },
   "E12": {
     "tinh_huong": "Bảo Tín chia cổ tức cho Đại An: Bảo Tín ghi giảm lợi nhuận chưa phân phối (421), Đại An ghi thu nhập cổ tức (515).",
-    "vi_sao": "Với tập đoàn đây chỉ là chuyển lợi nhuận từ đơn vị này sang đơn vị khác, không phải thu nhập mới. Lợi nhuận đó đã được tính khi Bảo Tín làm ra nó.",
+    "vi_sao": "Với tập đoàn đây chỉ là chuyển lợi nhuận từ đơn vị này sang đơn vị khác, không phải thu nhập mới. Lợi nhuận đó đã được tính khi Bảo Tín làm ra nó (TT202 Điều 30).",
     "cach_nghi": "Đại An sở hữu 100% nên loại toàn bộ: Nợ 515 thu nhập cổ tức của Đại An, Có 421 khoản cổ tức Bảo Tín đã chia.",
     "neu_khong": "Lợi nhuận hợp nhất bị tính hai lần cho cùng một khoản lợi nhuận."
   },
   "E13": {
     "tinh_huong": "Cát Tường chia cổ tức: 70% về Đại An (Đại An ghi thu nhập 515), 30% về cổ đông bên ngoài. Bên Cát Tường ghi giảm toàn bộ 421.",
-    "vi_sao": "Phần 70% chảy vào tập đoàn là nội bộ nên phải loại. Phần 30% là tiền thật trả cho người ngoài, nên làm giảm phần vốn của họ trong tập đoàn (NCI).",
+    "vi_sao": "Phần 70% chảy vào tập đoàn là nội bộ nên phải loại. Phần 30% là tiền thật trả cho người ngoài, nên làm giảm phần vốn của họ trong tập đoàn (NCI) (TT202 Điều 30).",
     "cach_nghi": "Tách cổ tức theo tỷ lệ sở hữu. Ghi Nợ 515 (phần 70%) và Nợ 429 NCI (phần 30%); Có 421 (100% số Cát Tường đã chia).",
     "neu_khong": "Thu nhập tài chính hợp nhất bị cao; NCI không giảm dù cổ đông bên ngoài đã nhận cổ tức."
   },
   "E14": {
     "tinh_huong": "Các công ty con khác có cổ đông bên ngoài cũng chia cổ tức, tình huống giống Cát Tường ở E13 với tỷ lệ riêng của từng công ty.",
-    "vi_sao": "Phần cổ tức về các đơn vị trong tập đoàn là nội bộ nên phải loại; phần chia cho cổ đông bên ngoài làm giảm NCI.",
+    "vi_sao": "Phần cổ tức về các đơn vị trong tập đoàn là nội bộ nên phải loại; phần chia cho cổ đông bên ngoài làm giảm NCI (TT202 Điều 30).",
     "cach_nghi": "Với từng công ty: phần của tập đoàn = cổ tức × tỷ lệ lợi ích, ghi Nợ thu nhập ở đơn vị nhận; phần NCI = cổ tức × (1 − tỷ lệ), ghi Nợ 429 NCI; Có 421 toàn bộ cổ tức.",
     "neu_khong": "Thu nhập tài chính hợp nhất bị tính trùng lợi nhuận đã có ở công ty con; NCI bị cao."
   },
   "E15a": {
     "tinh_huong": "Từ ngày mua đến cuối năm trước, các công ty con đã có lãi. Trên bảng cộng ngang, toàn bộ lãi đó nằm trong lợi nhuận chưa phân phối (421), kể cả phần thuộc cổ đông bên ngoài.",
-    "vi_sao": "Bảng hợp nhất lập lại từ đầu, nên phần NCI đã chia lãi các năm trước phải tính lại. Phần lãi lũy kế sau ngày mua thuộc NCI phải chuyển khỏi 421 sang NCI.",
+    "vi_sao": "Bảng hợp nhất lập lại từ đầu, nên phần NCI đã chia lãi các năm trước phải tính lại. Phần lãi lũy kế sau ngày mua thuộc NCI phải chuyển khỏi 421 sang NCI (TT202 Điều 22).",
     "cach_nghi": "Với từng công ty con: (lợi nhuận chưa phân phối đầu kỳ − số tại ngày mua, đã điều chỉnh lãi nội bộ) × tỷ lệ NCI. Ghi Nợ 421, Có 429 NCI.",
     "neu_khong": "NCI đầu năm thấp hơn thực tế, lợi nhuận chưa phân phối của tập đoàn cao hơn, và không khớp số đã chốt năm trước."
   },
   "E15": {
     "tinh_huong": "Báo cáo kết quả hợp nhất đang cộng 100% lợi nhuận của mọi công ty con, kể cả công ty tập đoàn chỉ nắm 51%.",
-    "vi_sao": "Lợi nhuận phải tách thành hai phần: phần của cổ đông công ty mẹ và phần của cổ đông không kiểm soát. Phần của NCI được tính trên lợi nhuận đã điều chỉnh: nếu công ty con là bên bán hàng có lãi chưa thực hiện, thì loại lãi đó trước rồi mới nhân tỷ lệ.",
+    "vi_sao": "Lợi nhuận phải tách thành hai phần: phần của cổ đông công ty mẹ và phần của cổ đông không kiểm soát. Phần của NCI được tính trên lợi nhuận đã điều chỉnh: nếu công ty con là bên bán hàng có lãi chưa thực hiện, thì loại lãi đó trước rồi mới nhân tỷ lệ (TT202 Điều 21, 22).",
     "cach_nghi": "Với từng công ty con: lợi nhuận sau thuế đã điều chỉnh × tỷ lệ NCI (WP 23700.T09), rồi cộng lại. Ghi Nợ dòng \"Lợi nhuận của cổ đông không kiểm soát\" trên báo cáo kết quả (NCI), Có 429 NCI trên bảng cân đối.",
     "neu_khong": "Lợi nhuận của cổ đông công ty mẹ và EPS bị phóng to; NCI cuối kỳ thiếu phần lãi năm nay."
   },
   "E16a": {
     "tinh_huong": "Trên sổ riêng, khoản đầu tư vào công ty liên kết vẫn ghi theo giá gốc. Từ khi đầu tư, công ty liên kết đã có lãi các năm trước.",
-    "vi_sao": "Trên hợp nhất, công ty liên kết phải trình bày theo phương pháp vốn chủ (VAS 07): giá trị khoản đầu tư tăng, giảm theo phần lãi, lỗ của tập đoàn. Bảng hợp nhất lập lại từ đầu, nên phần lũy kế các năm trước phải ghi lại.",
+    "vi_sao": "Trên hợp nhất, công ty liên kết phải trình bày theo phương pháp vốn chủ (VAS 07): giá trị khoản đầu tư tăng, giảm theo phần lãi, lỗ của tập đoàn. Bảng hợp nhất lập lại từ đầu, nên phần lũy kế các năm trước phải ghi lại (TT202 Điều 65).",
     "cach_nghi": "Phần lũy kế = tỷ lệ × (lãi các năm trước − cổ tức các năm trước). Ghi Nợ 222, Có 421 đầu kỳ.",
     "neu_khong": "Giá trị khoản đầu tư liên kết đầu kỳ thấp hơn thực tế; số đầu năm không khớp số đã chốt năm trước."
   },
@@ -134,31 +134,31 @@
   },
   "E17": {
     "tinh_huong": "Công ty liên kết chia cổ tức, đơn vị nắm cổ phần ghi thu nhập cổ tức (515) trên sổ riêng.",
-    "vi_sao": "Theo phương pháp vốn chủ, tập đoàn đã ghi phần lãi khi công ty liên kết làm ra lãi (E16). Cổ tức chỉ là nhận lại một phần giá trị đầu tư bằng tiền, không phải thu nhập mới.",
+    "vi_sao": "Theo phương pháp vốn chủ, tập đoàn đã ghi phần lãi khi công ty liên kết làm ra lãi (E16). Cổ tức chỉ là nhận lại một phần giá trị đầu tư bằng tiền, không phải thu nhập mới (TT202 Điều 66).",
     "cach_nghi": "Ghi Nợ 515 (loại thu nhập cổ tức), Có 222 (giảm giá trị khoản đầu tư), đúng số cổ tức đã nhận.",
     "neu_khong": "Lãi từ công ty liên kết bị tính hai lần (một lần qua E16, một lần qua cổ tức), giá trị khoản đầu tư bị cao."
   },
   "E18": {
     "tinh_huong": "Đại An gửi tiền không kỳ hạn tại Ngọc Ánh, một ngân hàng trong tập đoàn. Đại An ghi tiền gửi ngân hàng (1121TV); Ngọc Ánh ghi tiền gửi của khách hàng, là khoản nợ phải trả (311TG).",
-    "vi_sao": "Với tập đoàn, đó là tiền nằm trong két của chính mình, không phải khoản gửi ở ngân hàng bên ngoài; còn ngân hàng thì không nợ khách hàng nào. Tiền thật vẫn nằm trong tài sản của Ngọc Ánh, nên tiền của tập đoàn vẫn được tính, chỉ một lần.",
+    "vi_sao": "Với tập đoàn, đó là tiền nằm trong két của chính mình, không phải khoản gửi ở ngân hàng bên ngoài; còn ngân hàng thì không nợ khách hàng nào. Tiền thật vẫn nằm trong tài sản của Ngọc Ánh, nên tiền của tập đoàn vẫn được tính, chỉ một lần (TT202 Điều 32).",
     "cach_nghi": "Đối chiếu số Đại An ghi với số Ngọc Ánh ghi (WP 24400.T03). Ghi Nợ 311TG, Có 1121TV. Khoản không kỳ hạn hoặc kỳ hạn từ 3 tháng trở xuống thuộc tiền và tương đương tiền (WP 23100).",
     "neu_khong": "Tiền và nợ phải trả hợp nhất cùng bị phóng to bằng số tiền gửi nội bộ."
   },
   "E19": {
     "tinh_huong": "Ngọc Ánh cho Gia Hưng vay: Ngọc Ánh ghi cho vay khách hàng (tài sản), Gia Hưng ghi vay ngân hàng (nợ phải trả).",
-    "vi_sao": "Cùng lý do như vay nội bộ ở E10: tập đoàn không thể cho chính mình vay. Riêng khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ.",
+    "vi_sao": "Cùng lý do như vay nội bộ ở E10: tập đoàn không thể cho chính mình vay. Riêng khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ (TT202 Điều 31).",
     "cach_nghi": "Đối chiếu số dư hai bên. Ghi Nợ 341TV khoản vay của Gia Hưng, Có 1283KH khoản cho vay khách hàng của Ngọc Ánh.",
     "neu_khong": "Cho vay khách hàng và nợ vay hợp nhất cùng bị cao lên."
   },
   "E20": {
     "tinh_huong": "Tiền gửi ở E18 có lãi: Đại An ghi thu lãi tiền gửi; Ngọc Ánh ghi chi phí trả lãi, là giá vốn hoạt động ngân hàng.",
-    "vi_sao": "Đây là thu nhập và chi phí giữa các đơn vị trong tập đoàn, triệt tiêu lẫn nhau.",
+    "vi_sao": "Lãi tiền gửi Ngọc Ánh trả cho Đại An là doanh thu của Đại An và chi phí của Ngọc Ánh, cùng một số tiền, không có ai ngoài tập đoàn tham gia. Lợi nhuận tập đoàn không đổi nhưng thu nhập tài chính và giá vốn đang bị phóng to, phải loại theo đúng dòng mỗi bên đã ghi (TT202 Điều 32 khoản 3).",
     "cach_nghi": "Lãi = lãi suất × số dư tiền gửi. Ghi Nợ 515 thu lãi của Đại An, Có 632 chi phí lãi (giá vốn) của Ngọc Ánh.",
     "neu_khong": "Doanh thu và chi phí hợp nhất bị cao, lợi nhuận không đổi."
   },
   "E21": {
     "tinh_huong": "Khoản vay ở E19 có lãi: Ngọc Ánh ghi thu lãi cho vay, là doanh thu của ngân hàng; Gia Hưng ghi chi phí lãi vay (635).",
-    "vi_sao": "Đây là thu nhập và chi phí nội bộ, cùng số tiền.",
+    "vi_sao": "Lãi Gia Hưng trả cho Ngọc Ánh là doanh thu của ngân hàng (ghi 511 vì cho vay là hoạt động chính) và chi phí tài chính của Gia Hưng (635), cùng một số tiền trong nội bộ. Lợi nhuận không đổi nhưng doanh thu và chi phí tài chính bị phóng to, phải loại theo đúng dòng mỗi bên đã ghi (TT202 Điều 31, 32).",
     "cach_nghi": "Lãi = lãi suất × số dư khoản vay. Ghi Nợ 511 doanh thu lãi của Ngọc Ánh, Có 635 của Gia Hưng.",
     "neu_khong": "Doanh thu và chi phí tài chính hợp nhất bị cao."
   }
