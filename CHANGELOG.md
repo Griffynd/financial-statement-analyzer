@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v84 | 2026-12-04 | Viết lại chi tiết 59 khung dẫn dắt bút toán (tình huống, vì sao, từng bước, nếu bỏ sót) ở các bài tình huống riêng: số liệu cụ thể, tài khoản, căn cứ TT202/TT99/VAS, hậu quả bằng số; bỏ ý tự suy (ngưỡng trọng yếu, cách hiểu của bài). Thêm căn cứ điều khoản cho 26 khung bút toán cơ bản E00–E21. |
 | v83 | 2026-12-04 | Dẫn TT99 Phụ lục II (TK 136 mục 1a, TK 336 mục 1b) cho phần không dùng 136/336 giữa các công ty con. Thêm số điều TT202 (đối chiếu văn bản gốc) cho 43 đoạn nguyên tắc còn thiếu dẫn chứng. Bỏ lời khuyên thực hành không có căn cứ: ngưỡng chưa ghi (liên kết, khác chính sách), nguyên tắc thận trọng, lý do bỏ qua chi phí, lỗ cả đơn vị (nhà thầu), khung Đơn vị điều chỉnh hồi tố. Bỏ phần suy luận không có căn cứ: khung "Trên BCTC hợp nhất: phần suy luận" (sáp nhập Quế Lâm) và câu tự suy về ánh xạ mã hợp nhất. |
 | v82 | 2026-12-04 | Thêm ghi chú: công ty con sở hữu ngược công ty mẹ là trường hợp ít gặp (Luật DN 2020 Điều 195 cấm). Bài 17 Tân Phú và câu a-rs: bỏ ví dụ phát hành dưới giá trị sổ sách (Luật DN 2020 Điều 126 hạn chế). Giá phát hành mới 20 > sổ sách 10, Đại An 64%, thiệt 40: Nợ 421, Có 429. Câu a-rs: giá 40, mẹ 56%, thiệt 120. Sửa câu trắc nghiệm liên quan. |
 | v81 | 2026-12-04 | Viết lại giải thích đáp án đúng của cả 71 câu trắc nghiệm: nêu vì sao đúng, nguyên tắc, các bước tính và căn cứ TT202/TT99. |
