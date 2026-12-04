@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v82 | 2026-12-04 | Thêm ghi chú: công ty con sở hữu ngược công ty mẹ là trường hợp ít gặp (Luật DN 2020 Điều 195 cấm). Bài 17 Tân Phú và câu a-rs: bỏ ví dụ phát hành dưới giá trị sổ sách (Luật DN 2020 Điều 126 hạn chế). Giá phát hành mới 20 > sổ sách 10, Đại An 64%, thiệt 40: Nợ 421, Có 429. Câu a-rs: giá 40, mẹ 56%, thiệt 120. Sửa câu trắc nghiệm liên quan. |
 | v81 | 2026-12-04 | Viết lại giải thích đáp án đúng của cả 71 câu trắc nghiệm: nêu vì sao đúng, nguyên tắc, các bước tính và căn cứ TT202/TT99. |
 | v80 | 2026-12-04 | Viết lại lời giải của cả 64 câu tính số (nút Kiểm tra): nêu nguyên tắc vì sao tính như vậy, từng bước, nguồn của từng số và cách hiểu sai thường gặp. |
 | v79 | 2026-12-04 | Ghi cách ra các con số đang cho sẵn: tỷ lệ 70% Tân Phú theo số cổ phần (bài 17), cổ phiếu quỹ 450/900 (bài 12), NCI 57% Hải Đăng (bài 1), lợi ích 57,8% Minh Tâm (bài 8), Liên Minh NCI 40% → 30%, Hoa Sen, mua thêm 10% (bài 18), LTTM và chênh lệch khác Kiến An (bài 14), cổ phiếu ưu đãi (bài 41), cổ tức cấp 1, cấp 2 (bài 42). |
