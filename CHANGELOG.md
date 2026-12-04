@@ -4,6 +4,8 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v81 | 2026-12-04 | Viết lại giải thích đáp án đúng của cả 71 câu trắc nghiệm: nêu vì sao đúng, nguyên tắc, các bước tính và căn cứ TT202/TT99. |
+| v80 | 2026-12-04 | Viết lại lời giải của cả 64 câu tính số (nút Kiểm tra): nêu nguyên tắc vì sao tính như vậy, từng bước, nguồn của từng số và cách hiểu sai thường gặp. |
 | v79 | 2026-12-04 | Ghi cách ra các con số đang cho sẵn: tỷ lệ 70% Tân Phú theo số cổ phần (bài 17), cổ phiếu quỹ 450/900 (bài 12), NCI 57% Hải Đăng (bài 1), lợi ích 57,8% Minh Tâm (bài 8), Liên Minh NCI 40% → 30%, Hoa Sen, mua thêm 10% (bài 18), LTTM và chênh lệch khác Kiến An (bài 14), cổ phiếu ưu đãi (bài 41), cổ tức cấp 1, cấp 2 (bài 42). |
 | v78 | 2026-12-04 | Rà bảng trong bài: bảng giá trị đầu tư bài 9 bỏ phân bổ LTTM còn sót (khớp V8: 118,72 / 127,97 / 1.532,99); cổ tức LCTT bài 30 theo V8 (cộng ngang 2.820, nội bộ 1.464,1, hợp nhất 1.355,9); bài 33 bỏ 136/336, công nợ nội bộ gộp vào 131/331; ẩn bút toán toàn số 0. |
 | v77 | 2026-12-04 | Bộ số V8: LTTM của công ty liên kết nằm trong giá trị đầu tư, không phân bổ (TT202 Điều 65; làm theo WP thật 23700.T04). Phần lãi liên kết 2024 118,72 (cũ 112,32), 2025 127,97 (cũ 121,57); đầu tư liên kết, LNST, NCI, LNCPP đổi theo. WP mới: kỳ 2025 V5 (00000, 24400 V6), kỳ 2024 V5; Luyen-tap-co-ban_V5. Sửa lời: lỗ chưa thực hiện (bài 23), lãi mua rẻ liên kết (bài 44), ghi chú NCI (bài 8), lỗi chữ bài 41. |
