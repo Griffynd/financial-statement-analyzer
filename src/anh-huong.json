@@ -1028,6 +1028,6 @@
     ]
    }
   ],
-  "ghi": "Cột cuối của bảng lưu chuyển: giá thanh toán trừ phần trả bằng trái phiếu, cổ phiếu hay tài sản, rồi trừ tiền của công ty con đi theo nó. Tài sản, nợ của công ty con mua hoặc bán trong kỳ không phải dòng tiền, nên phải loại khỏi số đầu kỳ trước khi tính biến động. Tập đoàn không bán TSCĐ mà bán công ty con, nên dòng thu thanh lý TSCĐ bằng 0."
+  "ghi": "Cột cuối của bảng lưu chuyển: giá thanh toán trừ phần trả bằng trái phiếu, cổ phiếu hay tài sản, rồi trừ tiền của công ty con đi theo nó. Tài sản, nợ của công ty con mua hoặc bán trong kỳ không phải dòng tiền, nên phải loại khỏi số đầu kỳ trước khi tính biến động. Tập đoàn không bán TSCĐ mà bán công ty con, nên dòng thu thanh lý TSCĐ bằng 0. Căn cứ: TT202 Điều 74 khoản 5, 6."
  }
 }

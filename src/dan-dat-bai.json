@@ -199,7 +199,7 @@
   },
   "Thuế hoãn lại": {
    "t": "Sau khi hoàn dự phòng, lợi nhuận hợp nhất cao hơn 100 so với lợi nhuận Đại An đã dùng để tính thuế (Đại An đã trừ 100 chi phí dự phòng).",
-   "v": "Chênh lệch 100 sẽ đảo ngược khi Đại An hoàn nhập dự phòng trên sổ riêng, nên là chênh lệch tạm thời chịu thuế; ghi thuế thu nhập hoãn lại phải trả (VAS 17, TT202 Điều 35).",
+   "v": "Chênh lệch 100 sẽ đảo ngược khi Đại An hoàn nhập dự phòng trên sổ riêng, nên là chênh lệch tạm thời chịu thuế; ghi thuế thu nhập hoãn lại phải trả (VAS 17 đoạn 09, TT202 Điều 35).",
    "c": "Bước 1: chênh lệch tạm thời = 100. Bước 2: 100 × thuế suất 20% = 20. Bước 3: Nợ 821 20, Có 347 20.",
    "n": "Thiếu 20 thuế hoãn lại phải trả; chi phí thuế thấp hơn 20 so với lợi nhuận kế toán."
   },
@@ -211,7 +211,7 @@
   },
   "Thuế của khoản hoàn dự phòng đầu tư": {
    "t": "Hoàn dự phòng đầu tư làm lợi nhuận hợp nhất cao hơn 200 so với lợi nhuận Đại An đã dùng để tính thuế.",
-   "v": "Nếu chi phí dự phòng 200 đã được trừ khi tính thuế và sẽ đảo ngược khi Đại An hoàn nhập, đây là chênh lệch tạm thời chịu thuế; ghi thuế hoãn lại phải trả (VAS 17, TT202 Điều 37). Nếu khoản dự phòng không được trừ khi tính thuế thì không ghi.",
+   "v": "Nếu chi phí dự phòng 200 đã được trừ khi tính thuế và sẽ đảo ngược khi Đại An hoàn nhập, đây là chênh lệch tạm thời chịu thuế; ghi thuế hoãn lại phải trả (VAS 17 đoạn 09, TT202 Điều 37). Nếu khoản dự phòng không được trừ khi tính thuế thì không ghi.",
    "c": "Bước 1: chênh lệch tạm thời = 200. Bước 2: 200 × 20% = 40. Bước 3: Nợ 821 40, Có 347 40.",
    "n": "Thiếu 40 thuế hoãn lại phải trả; chi phí thuế thấp hơn 40."
   },
@@ -223,7 +223,7 @@
   },
   "Mang sang thuế": {
    "t": "Năm trước đã ghi thuế hoãn lại phải trả 20 = 100 × 20% cho khoản hoàn dự phòng phải thu.",
-   "v": "Khi dự phòng 100 được mang sang qua 421, thuế hoãn lại 20 của nó cũng phải ghi lại, đối ứng 421 vì chi phí thuế đó thuộc năm trước (VAS 17, TT202 Điều 35).",
+   "v": "Khi dự phòng 100 được mang sang qua 421, thuế hoãn lại 20 của nó cũng phải ghi lại, đối ứng 421 vì chi phí thuế đó thuộc năm trước (VAS 17 đoạn 09, TT202 Điều 35).",
    "c": "Bước 1: thuế hoãn lại năm trước = 20. Bước 2: Có 347 20. Bước 3: Nợ 421 20. Ảnh hưởng thuần lên 421 = 100 − 20 = 80, khớp lợi nhuận sau thuế đã tăng năm trước.",
    "n": "Thuế hoãn lại phải trả đầu kỳ thiếu 20; 421 đầu kỳ cao hơn số đã chốt 20."
   },
