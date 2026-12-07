@@ -656,7 +656,7 @@ const ADV = [
       ${quiz('a-fx2', 'Tỷ giá mua 25.000, tỷ giá bán 25.100. Hai tỷ giá lệch khoảng 0,4%. Khoản nợ phải trả 2 USD quy đổi thành bao nhiêu VND?', 50200, 'Tài sản quy đổi theo tỷ giá mua, nợ phải trả theo tỷ giá bán; chỉ được dùng bình quân khi hai tỷ giá lệch không quá 0,2% (TT202 Điều 57 khoản 3). Mức lệch = (25.100 − 25.000) / 25.000 = 0,4%, lớn hơn 0,2%, nên khoản nợ dùng tỷ giá bán 25.100: 2 × 25.100 = 50.200. Căn cứ: TT202 Điều 57 khoản 3.')}
       ${quiz('a-fx', 'Tài sản thuần 200 USD, tỷ giá cuối 25. Vốn 150 USD tỷ giá 20, lãi 50 USD tỷ giá 24. Chênh lệch quy đổi là bao nhiêu?', 800, 'Bước 1: tài sản thuần theo tỷ giá cuối kỳ = 200 × 25 = 5.000. Bước 2: vốn theo tỷ giá lịch sử = 150 × 20 = 3.000. Bước 3: lãi năm theo tỷ giá bình quân = 50 × 24 = 1.200. Bước 4: chênh lệch quy đổi là phần còn lại để cân = 5.000 − 3.000 − 1.200 = 800. Căn cứ: TT202 Điều 58, 59.')}` },
   { t: 'Chuẩn hóa số liệu', r: () => `<div class="card"><h2>Thu thập và chuẩn hóa</h2>${CASE}
-      <p>Trước khi cộng ngang, số của đơn vị phải cùng mẫu và cùng chính sách (TT202 Điều 10 khoản 4, 5). Ngân hàng Khải Hoàn dùng mẫu ngân hàng nên phải ánh xạ sang mẫu chung, ví dụ chứng khoán sẵn sàng để bán sang 221 nếu tập đoàn kiểm soát bên được đầu tư, 228 nếu không kiểm soát và không có ảnh hưởng đáng kể (TT99 Phụ lục II, tài khoản 221, 228).</p>
+      <p>Trước khi cộng ngang, số của đơn vị phải cùng mẫu và cùng chính sách (TT202 Điều 10 khoản 3, 4). Ngân hàng Khải Hoàn dùng mẫu ngân hàng nên phải ánh xạ sang mẫu chung, ví dụ chứng khoán sẵn sàng để bán sang 221 nếu tập đoàn kiểm soát bên được đầu tư, 228 nếu không kiểm soát và không có ảnh hưởng đáng kể (TT99 Phụ lục II, tài khoản 221, 228).</p>
       ${table(['Kiểm tra', 'Câu hỏi'], [['Package với báo cáo', 'Số gửi lên có khớp BCTC đã kiểm toán không?'], ['Biểu vốn với tài sản thuần', 'Có lệch cố định từ năm trước không?'], ['Đơn vị đổi số sau kiểm toán', 'Đã cập nhật bản mới nhất chưa?']])}</div>
       ${box('Khác chính sách kế toán', '<p>Mẹ đưa chi phí hoạt động vào KQKD. Con đưa vào 242 rồi phân bổ theo doanh thu. Trên hợp nhất đưa về chính sách của mẹ (TT202 Điều 10 khoản 4 điểm a): phần treo 100 gồm 60 các năm trước và 40 năm nay.</p>' +
         bt('Đưa về chính sách mẹ', 'Năm nay vào giá vốn, lũy kế vào 421.', [['Nợ 632 – Giá vốn', 40, 0], ['Nợ 421 – LNCPP', 60, 0], ['Có 242 – Chi phí trả trước', 0, 100]]))}
@@ -861,7 +861,7 @@ function mcqHtml() {
   const t = LESSONS[lesson].t;
   const basic = lesson <= LESSONS.findIndex(l => l.t === BASIC_LAST);
   if (lesson === 0 && !pl1Done()) return '';
-  const list = MCQ[t].map((q, i) => basic && year === 2024 && /2025/.test(q.q) ? '' : mcqOne(lesson + '-' + i, q)).join('');
+  const list = (MCQ[t] || []).map((q, i) => basic && year === 2024 && /2025/.test(q.q) ? '' : mcqOne(lesson + '-' + i, q)).join(''); // v90 (Ngo Ba Hung): bai khong co trac nghiem (Chuan hoa so lieu tu v88) thi khong loi
   return list ? box('Câu hỏi trắc nghiệm', list) : '';
 }
 const quizV = {}, quizDone = new Set();

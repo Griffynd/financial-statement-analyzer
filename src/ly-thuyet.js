@@ -308,7 +308,7 @@ const LY_THUYET = {
       'Kiểm tra số gửi lên khớp với báo cáo đã kiểm toán và đã cập nhật bản mới nhất.',
       'Khác kỳ kế toán thì lập thêm báo cáo cùng kỳ; không được thì lệch không quá 3 tháng và điều chỉnh các giao dịch trọng yếu trong khoảng lệch.',
     ],
-    c: 'VAS 25 đoạn 16, 18, 19; Thông tư 202/2014/TT-BTC Điều 10 khoản 4, 5.',
+    c: 'VAS 25 đoạn 16, 18, 19; Thông tư 202/2014/TT-BTC Điều 10 khoản 3, 4, 5.',
   },
   'Khép sổ': {
     y: 'Ghi xong bút toán chưa phải là xong. Trước khi phát hành, phải chứng minh số cuối: vốn chủ đầu kỳ cộng lãi trừ cổ tức ra đúng số cuối kỳ.',
