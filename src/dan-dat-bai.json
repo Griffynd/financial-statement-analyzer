@@ -73,11 +73,11 @@
   }
  },
  "Vốn công ty con biến động": {
-  "Phần tăng lớn hơn vốn góp": {
-   "t": "Công ty con phát hành thêm vốn, và cổ đông bên ngoài góp 100. Sau phát hành, phần NCI trong tài sản thuần chỉ tăng từ 400 lên 450.",
-   "v": "Đây là giao dịch giữa các chủ sở hữu, không tạo lãi lỗ và không tạo LTTM. Cổ đông ngoài góp 100 nhưng chỉ được 50 tài sản thuần; 50 còn lại chuyển sang làm tăng phần của công ty mẹ (TT202 Điều 54).",
-   "c": "Trên bảng cộng ngang, NCI đang được ghi theo tiền góp (100), trong khi đúng ra chỉ tăng 50. Ghi Nợ 429 số 50 (giảm NCI về đúng), Có 421 số 50 (phần của mẹ tăng).",
-   "n": "NCI cao hơn phần tài sản thuần thật sự của cổ đông ngoài; phần của mẹ thấp hơn."
+  "Phần tăng nhỏ hơn vốn góp": {
+   "t": "Tân Phú (con, Đại An giữ 60%) phát hành 25 cổ phần mới giá 20, cao hơn giá trị sổ sách 10. Đại An mua 20 cổ phần (góp 400), cổ đông ngoài mua 5 (góp 100). Tỷ lệ Đại An lên 64%.",
+   "v": "Đây là giao dịch giữa các chủ sở hữu, không tạo lãi lỗ và không tạo LTTM. Đại An góp 400 nhưng phần trong tài sản thuần chỉ tăng 360; cổ đông ngoài góp 100 mà phần tăng 140. Chênh lệch ghi vào lợi nhuận sau thuế chưa phân phối (TT202 Điều 54 khoản 2, khoản 3 điểm b).",
+   "c": "Phần của mẹ trước 60% × 1.000 = 600, sau 64% × 1.500 = 960, tăng 360, nhỏ hơn 400 góp thêm 40. Ghi Nợ 421 số 40 (phần của mẹ giảm), Có 429 số 40 (NCI tăng về đúng 540).",
+   "n": "NCI thấp hơn phần tài sản thuần thật sự của cổ đông ngoài; phần của mẹ cao hơn."
   },
   "Phần của mẹ giảm": {
    "t": "Công ty con mua lại cổ phiếu quỹ từ cổ đông ngoài với giá cao hơn phần tài sản thuần của số cổ phiếu đó.",
