@@ -67,7 +67,7 @@
     "neu_khong": "Chi phí thuế hợp nhất không khớp với lợi nhuận kế toán hợp nhất, và thiếu tài sản thuế hoãn lại."
   },
   "E09a": {
-    "tinh_huong": "Đối chiếu công nợ cuối năm: Cát Tường ghi phải thu Đại An nhiều hơn số Đại An ghi phải trả 150. Nguyên nhân là ngày cuối năm Đại An đã chuyển tiền, nhưng Cát Tường chưa nhận được nên chưa ghi.",
+    "tinh_huong": "Đối chiếu công nợ cuối năm: Cát Tường ghi phải thu Đại An nhiều hơn số Đại An ghi phải trả 150. Nguyên nhân: ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu.",
     "vi_sao": "Hai bên phải khớp số thì mới bù trừ được. Không được bù trừ ép cho khớp: phải tìm nguyên nhân rồi điều chỉnh theo nguyên nhân đó (TT202 Điều 32 khoản 2). Ở đây tiền đã rời tài khoản Đại An nhưng chưa về tài khoản Cát Tường, tức là tiền đang chuyển.",
     "cach_nghi": "Lập ma trận đối chiếu (WP 23300.T01), xác định chênh lệch và nguyên nhân. Điều chỉnh bên chưa ghi: Nợ 113 tiền đang chuyển, Có 131 phải thu khách hàng của Cát Tường, số 150. Sau bước này hai bên khớp nhau.",
     "neu_khong": "E09 sẽ để lại một khoản lệch 150 không có chủ; tiền của tập đoàn bị thiếu đúng khoản đang trên đường chuyển."

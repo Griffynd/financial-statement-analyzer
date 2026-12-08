@@ -2972,7 +2972,7 @@
    {
     "id": "E09a",
     "tieu_de": "Xử lý chênh lệch công nợ nội bộ",
-    "giai_thich": "Đại An đã chuyển 150 cuối năm, Cát Tường chưa nhận: ghi tiền đang chuyển.",
+    "giai_thich": "Ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu. Trên hợp nhất ghi tiền đang chuyển.",
     "dong": [
      {
       "tk": "113",
@@ -4103,7 +4103,7 @@
      "phai_tra": 300.0
     }
    ],
-   "nguyen_nhan": "Đại An chuyển tiền 150 ngày cuối năm, Cát Tường chưa ghi nhận"
+   "nguyen_nhan": "Ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu."
   }
  },
  "loi_the_thuong_mai": {
