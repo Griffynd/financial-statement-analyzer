@@ -2,11 +2,12 @@
 # Tao boi: Ngo Ba Hung - Ngay: 2026-11-11
 # Chay: python kiem-tra.py
 # Danh sach ten that nam NGOAI repo, duong dan lay tu bien moi truong TU_CAM
-# (mac dinh: D:\Claude\PVN - TT99\Data hoc hop nhat\tu-cam.txt).
+# (mac dinh: D:\Antigravity\Tai lieu hoc hop nhat\Data hoc hop nhat\tu-cam.txt).
+# Sua boi Ngo Ba Hung - Ngay: 2026-12-07: doi duong dan mac dinh, data da chuyen khoi PVN - TT99
 import json, os, re, subprocess, sys, tempfile, zipfile
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
-TU_CAM = os.environ.get('TU_CAM', r'D:\Claude\PVN - TT99\Data hoc hop nhat\tu-cam.txt')
+TU_CAM = os.environ.get('TU_CAM', r'D:\Antigravity\Tai lieu hoc hop nhat\Data hoc hop nhat\tu-cam.txt')
 MA_THAT = re.compile(r'\bPV\d{4,}')          # ma don vi that: chu PV + tu 4 chu so
 MA_CU = ['131NB', '331NB']                  # ma tai khoan da bo
 loi = []
