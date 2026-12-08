@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v97 | 2026-12-08 | Bỏ nội dung cho vay ủy thác (không có số trong BS, PL final): bài Ngân hàng thành viên (khế ước 120, câu hỏi, trắc nghiệm, dẫn dắt), ý lý thuyết, dẫn dắt E19; WP 24400 bỏ dòng T03 và câu mục tiêu, Danh mục sửa mô tả 24400. Bổ sung nguồn số trước hợp nhất cho bài tập: bài Công nợ và vay nội bộ thêm bảng số sổ từng đơn vị (1121TV, 311TG, 1283KH, 341TV) cho câu tiền gửi trên hợp nhất; bảng LTTM thêm dòng cộng; trắc nghiệm dùng số một năm ghi rõ năm và chỉ hiện ở năm đó. |
 | v96 | 2026-12-08 | `phat-hanh.ps1` thêm `tao-wp-xem.py` (script sinh `wp/xem.json` để xem WP trên web) vào danh sách file đưa lên repo. |
 | v95 | 2026-12-08 | Rà định dạng % cả 32 WP: 335 ô tỷ lệ đang lẫn `0%`, `0.0%` (T02 Phan loai, T03, T04, T09 của 23700; Control component 25100; T01 23400; cột % biến động Note for FS) đổi về `0.00%`. Không ô tỷ lệ nào để dạng số thường. |
 | v94 | 2026-12-08 | Rà định dạng số thập phân cả 32 WP: 7.810 ô số tiền đang lẫn 0, 1, 2 số lẻ (và ô B4 T01 của 23400 bị hỏng định dạng do locale) đổi về một định dạng 2 số lẻ `#,##0.00`; ô %, mã số BS/IS giữ nguyên. Không ô nào hiện quá 2 số lẻ. |

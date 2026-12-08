@@ -146,7 +146,7 @@
   },
   "E19": {
     "tinh_huong": "Ngọc Ánh cho Gia Hưng vay: Ngọc Ánh ghi cho vay khách hàng (tài sản), Gia Hưng ghi vay ngân hàng (nợ phải trả).",
-    "vi_sao": "Cùng lý do như vay nội bộ ở E10: tập đoàn không thể cho chính mình vay. Riêng khoản cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ (TT202 Điều 31 khoản 1, 2; WP 24400.T03).",
+    "vi_sao": "Cùng lý do như vay nội bộ ở E10: tập đoàn không thể cho chính mình vay (TT202 Điều 31 khoản 1, 2; WP 24400.T03).",
     "cach_nghi": "Đối chiếu số dư hai bên. Ghi Nợ 341TV khoản vay của Gia Hưng, Có 1283KH khoản cho vay khách hàng của Ngọc Ánh.",
     "neu_khong": "Cho vay khách hàng và nợ vay hợp nhất cùng bị cao lên."
   },
