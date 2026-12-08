@@ -305,3 +305,5 @@ button.wp { border: 0; cursor: pointer; font-family: inherit; }
 .bai-final { margin: 4px 0 0; font-size: .85rem; padding: 4px 8px; border-radius: 6px; display: inline-block; }
 .bai-final.co { background: #e6f4ea; color: #1e6b34; }
 .bai-final.khong { background: #fff3e0; color: #8a4f00; }
+/* v92: nhan vi du rieng trong bai co anh huong final */
+.tag-rieng { display: inline-block; margin-right: 6px; padding: 1px 8px; border-radius: 10px; background: #fff3e0; color: #b26a00; font-size: .75rem; font-weight: 600; vertical-align: middle; }
