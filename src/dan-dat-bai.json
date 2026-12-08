@@ -286,9 +286,9 @@
    "n": "Tiền và nợ phải trả hợp nhất cùng cao 500."
   },
   "Khoản vay nội bộ": {
-   "t": "Khải Hoàn cho Bảo Tín vay 300 và Cát Tường vay 80, ghi cho vay (1283); hai bên vay ghi đi vay (341) cùng số. Đông Hải vay 120 vốn ủy thác qua Khải Hoàn, Khải Hoàn không chịu rủi ro.",
-   "v": "Khoản vay trong nội bộ tập đoàn phải loại trừ hoàn toàn (TT202 Điều 31 khoản 1, 2). Cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ (WP 24400.T03).",
-   "c": "Bước 1: đối chiếu từng khế ước: Bảo Tín 300, Cát Tường 80 khớp hai bên. Bước 2: phần loại = 300 + 80 = 380; khoản ủy thác 120 để nguyên. Bước 3: Nợ 341 380, Có 1283 380.",
+   "t": "Khải Hoàn cho Bảo Tín vay 300 và Cát Tường vay 80, ghi cho vay (1283); hai bên vay ghi đi vay (341) cùng số. Khách hàng ngoài tập đoàn vay 480.",
+   "v": "Khoản vay trong nội bộ tập đoàn phải loại trừ hoàn toàn (TT202 Điều 31 khoản 1, 2). Khoản cho bên ngoài tập đoàn vay không phải nội bộ, giữ nguyên.",
+   "c": "Bước 1: đối chiếu từng khế ước: Bảo Tín 300, Cát Tường 80 khớp hai bên. Bước 2: phần loại = 300 + 80 = 380; khoản 480 cho bên ngoài vay để nguyên. Bước 3: Nợ 341 380, Có 1283 380.",
    "n": "Cho vay và nợ vay hợp nhất cùng cao 380."
   },
   "Lãi cho vay": {

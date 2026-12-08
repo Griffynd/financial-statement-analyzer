@@ -274,7 +274,6 @@ const LY_THUYET = {
     y: 'Khi một ngân hàng là thành viên tập đoàn, tiền gửi, khoản vay và lãi giữa ngân hàng với các đơn vị khác là nội bộ, nhưng phải xét từng khế ước.',
     n: [
       'Tiền gửi của đơn vị tại ngân hàng thành viên, khoản ngân hàng cho đơn vị vay, lãi trong kỳ và lãi dự thu, dự trả đều phải loại trừ (TT202 Điều 31, Điều 32).',
-      'Cho vay ủy thác mà ngân hàng không chịu rủi ro thì không bù trừ (WP 24400.T03).',
       'Thu lãi cho vay là doanh thu của ngân hàng, chi trả lãi tiền gửi là giá vốn, nên bút toán loại lãi đối ứng 511 và 632 (WP 24400.T03, bút toán E20, E21).',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 31, Điều 32; WP 24400.T03.',
