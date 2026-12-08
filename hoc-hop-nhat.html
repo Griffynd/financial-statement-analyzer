@@ -1023,10 +1023,10 @@ const entries = () => D.but_toan_hop_nhat[year];
 const pick = ids => entries().filter(e => idIn(e.id, ids) && e.dong.some(l => l.no || l.co)); // v78: an but toan toan so 0
 
 // Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v55): nhan WP bam de tai file WP mau trong thu muc wp/
-const WP_FILE = { '00000': '00000 Danh muc WPs V6', 'RPT-001': 'RPT-001 Bang hop nhat tong V5', '23100': '23100 Tiền và tương đương tiền V5', '23300': '23300 Bù trừ công nợ nội bộ V5', '23400': '23400 Hàng tồn kho V5', '23700': '23700 Đầu tư, LTTM và NCI V5', '24400': '24400 Vay và ngân hàng thành viên V6', '25100': '25100 Vốn chủ sở hữu V5', '26010': '26010 Doanh thu, giá vốn, chi phí V5', '26300': '26300 Doanh thu và chi phí tài chính V5' }; // v62: ban WP hien du thap phan
+const WP_FILE = { '00000': '00000 Danh muc WPs', 'RPT-001': 'RPT-001 Bang hop nhat tong', '23100': '23100 Tiền và tương đương tiền', '23300': '23300 Bù trừ công nợ nội bộ', '23400': '23400 Hàng tồn kho', '23700': '23700 Đầu tư, LTTM và NCI', '24400': '24400 Vay và ngân hàng thành viên', '25100': '25100 Vốn chủ sở hữu', '26010': '26010 Doanh thu, giá vốn, chi phí', '26300': '26300 Doanh thu và chi phí tài chính' }; // v91 (Ngo Ba Hung 2026-12-08): bo WP final, ten file khong ghi version
 // v55b: bo WP ky 2024 nam o wp/2024/, ten file deu la V1
 // v74 (Ngo Ba Hung 2026-12-03): WP hien toi da 2 chu so thap phan: ky 2025 V4 (00000, 24400 V5), ky 2024 V4
-const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]].replace(/ V\d+$/, ' V5') + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
+const wpUrl = ma => encodeURI(year === 2024 ? 'wp/2024/' + WP_FILE[ma.split('.')[0]] + '.xlsx' : 'wp/' + WP_FILE[ma.split('.')[0]] + '.xlsx');
 // v56 (Ngo Ba Hung 2026-12-03): chi ro sheet trong file ung voi chi muc WP
 const WP_SHEET = { '23700.T02': 'sheet "T02 Phan loai": phân loại khoản đầu tư (công ty con, liên kết, khác)', '23700.T03': 'sheet "T03 Cong ty con": loại khoản đầu tư, tính LTTM và NCI ngày mua', '23700.T04': 'sheet "T04 Lien ket": phương pháp vốn chủ cho công ty liên kết', '23700.T09': 'sheet "T09 NCI": lợi ích cổ đông không kiểm soát trong kỳ', '23300.T01': 'sheet "T01 Ma tran": ma trận đối chiếu công nợ nội bộ', '23400.T01': 'sheet "T01 Lai chua TH": lãi chưa thực hiện trong hàng tồn kho', '24400.T01': 'sheet "T01 Vay noi bo": đối chiếu vay, cho vay nội bộ', '24400.T03': 'sheet "T03 Ngan hang TV": tiền gửi, cho vay với ngân hàng thành viên', '25100': 'sheet "Control component" và "AJE": vốn chủ sở hữu', '26010': 'sheet "AJE": doanh thu, giá vốn nội bộ', '26300': 'sheet "AJE": doanh thu, chi phí tài chính nội bộ', '23100': 'sheet "Summary": tiền và tương đương tiền' };
 const wpCho = ma => WP_SHEET[ma] || 'sheet "Summary" và "AJE"';
@@ -1209,6 +1209,35 @@ function icLoai(p) {
     + table(['Tài khoản', 'Nợ', 'Có'], [[`Nợ ${IC_TK[p.tk][1]} (${short(p.tra)})`, k, 0], [`Có ${IC_TK[p.tk][0]} (${short(p.thu)})`, 0, k]]);
 }
 const G = D.loi_the_thuong_mai;
+// v91 (Ngo Ba Hung 2026-12-08): bang can doi cac cong ty con tai ngay mua, de thay von gop (411) va LNSTCPP (421) tao nen tai san thuan
+function ngayMuaCard() {
+  const S = D.so_du_ngay_mua, v = (e, ...tk) => tk.reduce((s, a) => s + (S[e][a] || 0), 0);
+  const rows = Object.keys(G).map(e => [short(e), v(e, '111'), v(e, '131'), v(e, '156'), v(e, '211', '214'), v(e, '221', '222', '228'), -v(e, '331'), -v(e, '341'), -v(e, '411'), -v(e, '421'), -v(e, '411', '421')]);
+  const c = 'B' in G ? 'B' : Object.keys(G)[0];
+  return `<div class="card"><h3>Bảng cân đối các công ty con tại ngày mua 31/12/2023</h3><p>Tài sản thuần ở bảng trên lấy từ đây: tài sản thuần = tổng tài sản − nợ phải trả = vốn góp (411) + lợi nhuận sau thuế chưa phân phối (421) tại ngày mua. Ví dụ ${short(c)}: vốn góp ${fmt(-v(c, '411'))} + LNSTCPP ${fmt(-v(c, '421'))} = ${fmt(-v(c, '411', '421'))}. Nợ phải trả và vốn ghi số dương.</p>
+    ${table(['Công ty', 'Tiền', 'Phải thu', 'Hàng tồn kho', 'TSCĐ còn lại', 'Đầu tư', 'Phải trả người bán', 'Vay', 'Vốn góp (411)', 'LNSTCPP (421)', 'Tài sản thuần'], rows)}</div>`;
+}
+// v91 (Ngo Ba Hung 2026-12-08): so lieu nguon cho bai Hang ton kho noi bo, Co tuc noi bo, NCI (truoc day chi co but toan, khong thay so goc)
+const PL_TK = D.tai_khoan.filter(a => a.nhom !== 'BS').map(a => a.ma);
+const tlTapDoan = e => D.so_huu[e].ben_giu.filter(b => CONSOL.includes(b.dv)).reduce((t, b) => t + b.ty_le, 0);
+function icSoLieu() {
+  const c = D.ic[year];
+  return `<div class="card"><h3>Số liệu bán hàng nội bộ năm ${year}</h3><p>Cát Tường bán cho Đại An, biên lãi 20% trên giá bán nội bộ. Hàng Đại An còn giữ là hàng mua từ Cát Tường chưa bán ra ngoài tập đoàn, tính theo giá mua của Đại An.</p>
+    ${table(['Chỉ tiêu', 'Số tiền'], [['Doanh thu Cát Tường bán cho Đại An', c.sales], ['Giá vốn của Cát Tường', c.cost], ['Lãi gộp nội bộ (20%)', c.sales - c.cost], ['Hàng mua nội bộ Đại An còn giữ đầu kỳ', c.held_open], ['Lãi chưa thực hiện đầu kỳ (20%)', c.held_open * 0.2], ['Hàng mua nội bộ Đại An còn giữ cuối kỳ', c.held_close], ['Lãi chưa thực hiện cuối kỳ (20%)', c.held_close * 0.2]])}</div>`;
+}
+function coTucSoLieu() {
+  const ds = CONSOL.filter(e => e !== 'M' && D.co_tuc[year][e]);
+  if (!ds.length) return '';
+  const rows = ds.map(e => { const ct = D.co_tuc[year][e], tl = tlTapDoan(e); return [short(e), ct, pcVN(tl), ct * tl, ct * (1 - tl)]; });
+  return `<div class="card"><h3>Cổ tức các công ty con chia năm ${year}</h3><p>Tỷ lệ là phần các đơn vị trong tập đoàn nắm trực tiếp. Phần của tập đoàn loại với doanh thu tài chính bên nhận, phần còn lại giảm NCI.</p>
+    ${table(['Công ty', 'Cổ tức chia', 'Tỷ lệ tập đoàn nắm', 'Phần tập đoàn', 'Phần NCI'], [...rows, ['Cộng', ...[1, 2, 3, 4].map(i => i === 2 ? '' : rows.reduce((t, r) => t + r[i], 0))]], true)}</div>`;
+}
+function nciSoLieu() {
+  const tb = D.tb[year], n = D.nci_chi_tiet[year];
+  const rows = Object.keys(n).map(e => [short(e), -['411', '421', ...PL_TK].reduce((t, a) => t + (tb[e][a] || 0), 0), D.lnst[year][e], pcVN(1 - D.so_huu[e].loi_ich), n[e]]);
+  return `<div class="card"><h3>Số liệu từng công ty con năm ${year}</h3><p>Vốn chủ cuối kỳ = vốn góp + LNSTCPP + lãi năm nay trên BCTC riêng. Phần NCI trong lãi tính trên lãi đã điều chỉnh lãi chưa thực hiện của bên bán, nên có thể khác tỷ lệ NCI × LNST.</p>
+    ${table(['Công ty', 'Vốn chủ cuối kỳ', 'LNST năm', 'Tỷ lệ NCI', 'Phần NCI trong lãi'], [...rows, ['Cộng', '', '', '', rows.reduce((t, r) => t + r[4], 0)]], true)}</div>`;
+}
 // V25: bang tom tat bo du lieu mau
 const ASSET_AC = ['111', '113', '131', '138', '156', '1283NB', '211', '214', '221', '222', '243', '269'];
 const PL_AC = D.tai_khoan.filter(a => a.nhom === 'PL' && a.ma !== 'NCI').map(a => a.ma);
@@ -1384,6 +1413,7 @@ const LESSONS = [
       return `<div class="card"><h2>Loại trừ đầu tư và lợi thế thương mại</h2><p>Khoản đầu tư của công ty mẹ và vốn của công ty con tại ngày mua là hai mặt của cùng một số, nên phải xóa cùng nhau (TT202 Điều 14, 16).</p>
         <p><strong>LTTM = Giá gốc − Tỷ lệ sở hữu × Tài sản thuần tại ngày mua.</strong> Trong bộ data này LTTM được phân bổ đều trong 10 năm, mức tối đa TT202 Điều 10 khoản 9 điểm a cho phép. Nếu có bằng chứng tổn thất vượt mức phân bổ hằng năm thì ghi nhận ngay trong kỳ.</p>
         ${table(['Công ty', 'Giá gốc', 'Tài sản thuần', 'Tỷ lệ', 'LTTM'], rows)}</div>
+        ${ngayMuaCard()}
         ${entriesCard(['E00', 'E01', 'E02', 'E03', 'E04a', 'E04'])}
         ${box('Khi không còn hoạt động liên tục', '<p>Điều 24 khoản 8 TT99: công ty mẹ dừng ghi nhận LTTM trên BCTC hợp nhất, phần chưa phân bổ hết tính ngay vào chi phí quản lý doanh nghiệp, không phân bổ tiếp.</p>' + bt('Ghi hết LTTM còn lại', 'LTTM gốc 1.000, đã phân bổ 600.', [['Nợ 642 – Chi phí quản lý', 400, 0], ['Có 269 – LTTM', 0, 400]]))}
         ${quiz('a-gc', 'LTTM gốc 1.000, đã phân bổ 300, tập đoàn không còn hoạt động liên tục. Phải tính ngay vào chi phí bao nhiêu?', 700, 'TT99 Điều 24 khoản 8: khi không còn hoạt động liên tục, công ty mẹ dừng ghi nhận LTTM, phần chưa phân bổ hết tính ngay vào chi phí quản lý doanh nghiệp. Phần còn lại = LTTM gốc 1.000 − đã phân bổ 300 = 700.')}
@@ -1391,7 +1421,7 @@ const LESSONS = [
   { t: 'Hàng tồn kho nội bộ', r: () => `<div class="card"><h2>Bán hàng nội bộ và lãi chưa thực hiện</h2>
       <p>Cát Tường bán hàng cho Đại An với biên lãi 20%. Với tập đoàn, lãi chỉ phát sinh khi hàng được bán ra ngoài. Hàng Đại An còn giữ cuối kỳ mang theo phần lãi chưa thực hiện, phải loại khỏi tồn kho (TT202 Điều 26).</p>
       <p>Có ba việc: loại doanh thu và giá vốn nội bộ; loại lãi trong tồn kho kèm thuế hoãn lại; năm sau hoàn nhập phần lãi đầu kỳ (TT202 Điều 26).</p></div>
-      ${entriesCard(['E05', 'E06a', 'E06b', 'E07', 'E08'])}
+      ${icSoLieu()}${entriesCard(['E05', 'E06a', 'E06b', 'E07', 'E08'])}
       ${quiz('q-urp', 'Cuối năm 2024 Đại An còn 3.750 hàng mua từ Cát Tường, biên lãi 20%. Lãi chưa thực hiện trước thuế là bao nhiêu?', 750, 'Lãi chưa thực hiện là phần lãi Cát Tường đã ghi khi bán cho Đại An nhưng hàng vẫn nằm trong kho Đại An, chưa bán ra ngoài tập đoàn. Biên lãi 20% tính trên giá Cát Tường bán, tức trên giá trị hàng tồn ở Đại An: 3.750 × 20% = 750 trước thuế. Thuế hoãn lại 20% × 750 = 150, nên lãi sau thuế bị loại là 750 − 150 = 600. Căn cứ: TT202 Điều 26 khoản 1 (lãi chưa thực hiện = giá trị tồn kho theo giá bán nội bộ − theo giá vốn bên bán; ghi tài sản thuế hoãn lại).')}` },
   { t: 'Công nợ và vay nội bộ', r: () => {
       const c = D.cong_no_noi_bo[year];
@@ -1432,7 +1462,7 @@ const LESSONS = [
           ${table(['Tổng các cặp', 'Phải thu', 'Phải trả', 'Chênh lệch'], [['Trước xử lý', tongPT, tongPTr, tongPT - tongPTr], ['Sau xử lý', sauPT, sauPTr, sauPT - sauPTr]])}
           <p style="margin-top:10px">Loại trừ phần bằng nhau theo từng cặp tài khoản:</p>${table(['Tài khoản', 'Nợ', 'Có'], Object.keys(IC_TK).flatMap(k => { const v = IC.filter(p => p.tk === k).reduce((t, p) => t + Math.min(p.ptS, p.ptrS), 0); return v ? [['Nợ ' + IC_TK[k][1], v, 0], ['Có ' + IC_TK[k][0], 0, v]] : []; }))}<p style="margin-top:10px">Tổng loại trừ ${fmt(sauPTr)}. Phần còn lại ${fmt(sauPT - sauPTr)} là cặp Cát Tường và Bảo Tín, lệch do phí ngân hàng, được ghi vào danh sách chênh lệch còn lại.</p></div>
         ${quiz('q-ma', 'Sau khi xử lý tất cả các cặp, tổng chênh lệch còn lại là bao nhiêu?', sauPT - sauPTr, 'Sau xử lý, tổng phải thu là ' + fmt(sauPT) + ' và tổng phải trả là ' + fmt(sauPTr) + ' (bảng Tổng các cặp). Các cặp khác đã xử lý hết chênh lệch, chỉ còn cặp Cát Tường và Bảo Tín lệch do phí ngân hàng nên để lại: ' + fmt(sauPT) + ' − ' + fmt(sauPTr) + ' = ' + fmt(sauPT - sauPTr) + '.')}`; } },
-  { t: 'Cổ tức nội bộ', r: () => `<div class="card"><h2>Cổ tức nội bộ</h2><p>Cổ tức công ty con trả cho công ty mẹ chỉ là chuyển tiền trong tập đoàn, nên loại khỏi doanh thu tài chính. Phần trả cho cổ đông không kiểm soát làm giảm NCI (TT202 Điều 30 khoản 1, khoản 3 điểm a). Bút toán chỉ ghi trong năm chia cổ tức, năm 2024 chỉ có Bảo Tín; năm 2025 có các công ty con đã có lãi năm trước.</p></div>${entriesCard(['E12', 'E13', 'E14'])}
+  { t: 'Cổ tức nội bộ', r: () => `<div class="card"><h2>Cổ tức nội bộ</h2><p>Cổ tức công ty con trả cho công ty mẹ chỉ là chuyển tiền trong tập đoàn, nên loại khỏi doanh thu tài chính. Phần trả cho cổ đông không kiểm soát làm giảm NCI (TT202 Điều 30 khoản 1, khoản 3 điểm a). Bút toán chỉ ghi trong năm chia cổ tức, năm 2024 chỉ có Bảo Tín; năm 2025 có các công ty con đã có lãi năm trước.</p></div>${coTucSoLieu()}${entriesCard(['E12', 'E13', 'E14'])}
       ${box('Cổ tức bằng cổ phiếu', '<p>TT202 Điều 30 khoản 2: công ty mẹ không thuộc sở hữu Nhà nước không ghi doanh thu tài chính (điểm b), trên hợp nhất chuyển 4111 của con sang 4118 (điểm c). Công ty mẹ 100% vốn Nhà nước nếu đã ghi tăng doanh thu và khoản đầu tư thì đảo lại khi hợp nhất.</p>' + bt('Công ty mẹ 100% vốn Nhà nước', 'Mẹ đã ghi cổ tức cổ phiếu 200 vào doanh thu và tăng khoản đầu tư. Các năm sau ghi Nợ 421 thay cho Nợ 515.', [['Nợ 515 – Doanh thu tài chính', 200, 0], ['Có 221 – Đầu tư vào công ty con', 0, 200]]))}` },
   { t: 'Cổ đông không kiểm soát', r: () => {
       const n = D.bien_dong_von[year].NCI;
@@ -1441,7 +1471,7 @@ const LESSONS = [
         ${box('Khi lỗ vượt phần của NCI: VAS 25 và TT202 khác nhau', table(['Con lỗ 1.000, NCI 30%, phần NCI trong tài sản thuần đang là 200', 'VAS 25 đoạn 24', 'TT202 Điều 21'], [['NCI chịu', 200, 300], ['Công ty mẹ chịu', 800, 700], ['NCI cuối kỳ', 0, -100]]) + '<p style="margin-top:10px">Vị trí NCI cũng khác: VAS 25 đoạn 23 tách NCI khỏi nợ và vốn chủ của công ty mẹ, TT202 đưa NCI vào vốn chủ. Bài theo TT202 vì đây là hướng dẫn lập báo cáo hợp nhất chi tiết và ban hành sau.</p>')}
         ${quiz('a-nciloss', 'Con lỗ 500, NCI 40%, phần NCI trong tài sản thuần đang là 100. Theo TT202, NCI chịu bao nhiêu lỗ?', 200, 'Theo TT202 Điều 21 khoản 2, lỗ của công ty con chia cho NCI đúng theo tỷ lệ sở hữu, kể cả khi làm NCI âm: 40% × 500 = 200. Phần NCI trong tài sản thuần chỉ có 100, nên sau khi chịu lỗ NCI còn 100 − 200 = −100. Theo VAS 25 đoạn 24 thì NCI chỉ chịu tối đa 100, phần còn lại công ty mẹ chịu; bài theo TT202.')}
         ${box('NCI khi có đầu tư chéo', '<p>Minh Tâm do Đại An giữ 53% và Phú Gia giữ 5%. Cổ đông ngoài nắm trực tiếp 42% Minh Tâm. Phú Gia lại có 4% cổ đông ngoài, nên họ hưởng thêm gián tiếp 4% × 5% = 0,2%. Tổng phần NCI trong lãi của Minh Tâm là 42,2%, đúng bằng 100% trừ lợi ích 57,8% của Đại An (53% trực tiếp + 96% × 5% qua Phú Gia = 53% + 4,8%).</p><p>Tiền cổ tức Minh Tâm trả vẫn chia theo tỷ lệ nắm trực tiếp: 58% loại với thu nhập của Đại An và Phú Gia, 42% giảm NCI (TT202 Điều 9 khoản 2; Điều 30 khoản 1).</p>')}
-        ${entriesCard(['E15a', 'E15'])}
+        ${nciSoLieu()}${entriesCard(['E15a', 'E15'])}
         ${year === 2025 ? quiz('q-nci', 'Cuối 2025, vốn chủ Cát Tường 5.758, lãi chưa thực hiện sau thuế 300; vốn chủ Đông Hải 1.837. Phần NCI của riêng hai đơn vị này (30% Cát Tường, 40% Đông Hải) là bao nhiêu?', 2372.2, 'Lãi chưa thực hiện thuộc bên bán Cát Tường, nên trừ khỏi vốn chủ Cát Tường trước khi chia NCI: 30% × (5.758 − 300) = 30% × 5.458 = 1.637,4. Đông Hải: 40% × 1.837 = 734,8. Cộng 1.637,4 + 734,8 = 2.372,2. NCI trên bảng cân đối còn gồm các công ty con khác. Căn cứ: TT202 Điều 22; Điều 26 khoản 1 (lãi chưa thực hiện ở công ty con bán phân bổ cho NCI).') : ''}`; } },
   { t: 'Công ty liên kết', r: () => `<div class="card"><h2>Công ty liên kết: phương pháp vốn chủ</h2><p>Công ty liên kết không được cộng ngang. Khoản đầu tư ghi theo giá gốc, tăng theo phần lãi của Đại An, giảm theo cổ tức nhận. LTTM của liên kết nằm trong giá trị đầu tư và không phân bổ, khác với công ty con (TT202 Điều 62 khoản 1, khoản 3 điểm a; Điều 65).</p>
       ${(() => { const sh = (e, y) => D.lien_ket[e].lntt[y] * D.lien_ket[e].ty_le, dv = (e, y) => D.lien_ket[e].co_tuc[y] * D.lien_ket[e].ty_le; const rows = ASSOC.map(e => [short(e) + ' (' + pcVN(D.lien_ket[e].ty_le) + ')', D.lien_ket[e].gia_goc, sh(e, 2024), -dv(e, 2024), sh(e, 2025), -dv(e, 2025), D.lien_ket[e].gia_goc + sh(e, 2024) - dv(e, 2024) + sh(e, 2025) - dv(e, 2025)]); return table(['Giá trị đầu tư', 'Giá gốc', 'Phần lãi 2024', 'Cổ tức 2024', 'Phần lãi 2025', 'Cổ tức 2025', 'Cuối 2025'], [...rows, ['Cộng', ...[1, 2, 3, 4, 5, 6].map(i => rows.reduce((t, r) => t + r[i], 0))]], true); })()}</div>${entriesCard(['E16a', 'E16', 'E17'])}
