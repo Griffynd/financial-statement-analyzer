@@ -9,14 +9,14 @@
         { "t": "Hợp nhất là gì?",
           "y": ["Trình bày cả tập đoàn như một doanh nghiệp duy nhất.",
                 "Mọi quan hệ bên trong tập đoàn phải được loại bỏ: đầu tư và vốn, mua bán, công nợ, vay, cổ tức nội bộ.",
-                "Căn cứ: Thông tư 202/2014/TT-BTC, VAS 25 (hợp nhất), VAS 07 (công ty liên kết); chế độ kế toán TT99/2025."] },
+                "Căn cứ: Thông tư 202/2014/TT-BTC, VAS 25 (hợp nhất), VAS 07 (công ty liên kết); chế độ kế toán TT200 cho số năm 2024, 2025, TT99/2025 từ năm 2026."] },
         { "t": "Tập đoàn mẫu Đại An",
           "y": ["Công ty mẹ: Đại An. Ngày mua các khoản đầu tư: 31/12/2023.",
                 "11 công ty con và cháu được hợp nhất, trong đó có ngân hàng Ngọc Ánh (51%).",
                 "6 công ty liên kết (23% đến 36%) dùng phương pháp vốn chủ, không cộng ngang."],
           "bang": { "cot": ["Nhóm", "Ví dụ", "Cách xử lý"],
                     "dong": [["Công ty con (trên 50% biểu quyết)", "Bảo Tín 100%, Cát Tường 70%", "Hợp nhất toàn bộ"],
-                             ["Công ty cháu", "Đông Hải (Cát Tường giữ 60%)", "Hợp nhất toàn bộ"],
+                             ["Công ty cháu", "Đông Hải (Bảo Tín giữ 60%)", "Hợp nhất toàn bộ"],
                              ["Liên kết (20% đến 50%)", "Đức Thành 30%, Thiên Ân 36%", "Phương pháp vốn chủ"]] } },
         { "t": "Phân loại theo quyền biểu quyết của cả tập đoàn",
           "y": ["Cộng quyền biểu quyết mà mọi đơn vị trong tập đoàn nắm, không chỉ công ty mẹ (TT202 Điều 9 khoản 1, Điều 61 khoản 3).",
@@ -58,7 +58,7 @@
                 "NCI nằm trong vốn chủ sở hữu và có thể âm khi con lỗ lớn (TT202 Điều 21 khoản 1, 2)."] },
         { "t": "Công ty liên kết: phương pháp vốn chủ",
           "y": ["Không cộng ngang. Khoản đầu tư ghi giá gốc, tăng theo phần lãi, giảm theo cổ tức nhận.",
-                "LTTM của liên kết nằm trong giá trị đầu tư, không phân bổ (TT202 Điều 62).",
+                "LTTM của liên kết nằm trong giá trị đầu tư, không phân bổ (TT202 Điều 62, Điều 65).",
                 "Lỗ vượt giá trị đầu tư: ghi đến 0 rồi dừng, trừ khi có nghĩa vụ trả thay (TT202 Điều 62 khoản 8)."] },
         { "t": "Bảng hợp nhất",
           "y": ["Preliminary: cộng ngang số các đơn vị.",
@@ -77,7 +77,7 @@
                 "Mọi chênh lệch phải có nguyên nhân, không bù trừ cho khớp.",
                 "Mỗi năm làm lại từ đầu, nhưng đầu kỳ phải khớp số đã chốt.",
                 "Học tiếp trên web: bài 1 đến 11 với năm 2024, rồi năm 2025, rồi phần nâng cao.",
-                "Cuối cùng: 8 bài theo ví dụ trong Phụ lục 3 Thông tư 202 (bài 36 đến 43), có bảng ảnh hưởng tới báo cáo hợp nhất."] }
+                "Cuối cùng: 8 bài theo ví dụ trong Phụ lục 3 Thông tư 202 (bài 35 đến 42), có bảng ảnh hưởng tới báo cáo hợp nhất."] }
       ]
     }
   ]

@@ -26,7 +26,7 @@
  },
  "Bảng tách chênh lệch đầu tư": {
   "Chuyển phần vốn tăng của Đại An sang vốn khác": {
-   "t": "Sau ngày mua, Cát Tường chia cổ tức bằng cổ phiếu 1.000: lợi nhuận sau ngày mua chuyển thành vốn góp (4111). Đại An chỉ ghi tăng số cổ phiếu, không ghi tăng giá trị đầu tư.",
+   "t": "Sau ngày mua, Kiến An chia cổ tức bằng cổ phiếu 1.000: lợi nhuận sau ngày mua chuyển thành vốn góp (4111). Đại An chỉ ghi tăng số cổ phiếu, không ghi tăng giá trị đầu tư.",
    "v": "Bút toán loại trừ đầu tư được cố định theo vốn tại ngày mua. Phần vốn góp tăng thêm thực chất là lợi nhuận của tập đoàn sau ngày mua, không phải vốn đã mua. Để cột vốn góp vẫn khớp với số loại trừ, phần của Đại An chuyển sang vốn khác (4118) (TT202 Điều 14 khoản 4, Điều 16 khoản 3).",
    "c": "Phần của Đại An = 70% × 1.000 = 700. Ghi Nợ 4111, Có 4118 vốn khác. Phần 30% của NCI đã nằm trong NCI theo từng thành phần vốn, nên không cần bút toán riêng.",
    "n": "Vốn góp hợp nhất còn sót 700 vốn của công ty con, còn lợi nhuận tập đoàn tạo ra sau ngày mua thì không thấy trên báo cáo."
@@ -106,7 +106,7 @@
  },
  "Đổi trạng thái": {
   "Dừng hợp nhất, phần còn lại theo vốn chủ": {
-   "t": "Đại An bán 60% Hoa Sen và chỉ còn giữ 40%: mất kiểm soát, Hoa Sen trở thành liên kết. Trên sổ riêng, lãi bán tính theo giá gốc. Lãi sau ngày mua của phần 60% (300) đã nằm trong hợp nhất các năm trước.",
+   "t": "Đại An bán 20% trong 60% đang giữ ở Hoa Sen và chỉ còn 40%: mất kiểm soát, Hoa Sen trở thành liên kết. Trên sổ riêng, lãi bán tính theo giá gốc. Lãi sau ngày mua của phần 60% (300) đã nằm trong hợp nhất các năm trước.",
    "v": "Lãi bán trên hợp nhất phải tính trên phần tài sản thuần đã bán, không theo giá gốc. Phần lãi 300 các năm trước đã được ghi một lần, nay lãi bán trên sổ riêng lại tính lại, nên phải giảm. Phần 40% còn lại phải tính theo vốn chủ: trên hợp nhất có giá trị 600 so với giá gốc 400 (TT202 Điều 10 khoản 12, Điều 48 khoản 3, Điều 50).",
    "c": "Tăng đầu tư liên kết lên theo vốn chủ: Nợ 222 số 200. Giảm lãi bán bị tính trùng: Nợ 515 số 100. Đối ứng phần lãi các năm trước đã có: Có 421 số 300.",
    "n": "Lãi bán trên hợp nhất bị tính trùng; phần còn giữ bị ghi ở giá gốc."
@@ -281,7 +281,7 @@
  "Ngân hàng thành viên": {
   "Tiền gửi của Đại An tại Khải Hoàn": {
    "t": "Đại An gửi 500 tại ngân hàng Khải Hoàn trong tập đoàn. Đại An ghi tiền gửi ngân hàng (112) 500; Khải Hoàn ghi tiền gửi của khách hàng (311) 500.",
-   "v": "Với tập đoàn, đây là tiền nằm trong chính nó, không phải khoản phải trả cho khách hàng nào. Số dư giữa các đơn vị trong tập đoàn phải loại trừ (TT202 Điều 32 khoản 1); WP 24400.T03 bù trừ khoản này ở bút toán E18.",
+   "v": "Với tập đoàn, đây là tiền nằm trong chính nó, không phải khoản phải trả cho khách hàng nào. Số dư giữa các đơn vị trong tập đoàn phải loại trừ (TT202 Điều 32 khoản 1); phần cơ bản bù trừ tiền gửi của Đại An tại Ngọc Ánh theo cùng cách (bút toán E18, WP 24400.T03).",
    "c": "Bước 1: đối chiếu: Đại An 500, Khải Hoàn 500, khớp. Bước 2: Nợ 311 500. Bước 3: Có 112 500.",
    "n": "Tiền và nợ phải trả hợp nhất cùng cao 500."
   },
@@ -293,13 +293,13 @@
   },
   "Lãi cho vay": {
    "t": "Khải Hoàn thu lãi cho vay nội bộ 30, ghi vào doanh thu của ngân hàng (511); Bảo Tín ghi chi phí lãi vay (635) 30.",
-   "v": "Thu nhập từ cho vay và chi phí đi vay nội bộ phải loại toàn bộ (TT202 Điều 31 khoản 1). Đối ứng theo dòng mỗi bên đã ghi: WP 24400.T03 ghi Nợ 511 ở bút toán E21 vì thu lãi là doanh thu của ngân hàng.",
+   "v": "Thu nhập từ cho vay và chi phí đi vay nội bộ phải loại toàn bộ (TT202 Điều 31 khoản 1). Đối ứng theo dòng mỗi bên đã ghi: thu lãi là doanh thu của ngân hàng nên ghi Nợ 511, giống bút toán E21 của Ngọc Ánh ở phần cơ bản (WP 24400.T03).",
    "c": "Bước 1: đối chiếu lãi hai bên: 30 = 30. Bước 2: Nợ 511 30. Bước 3: Có 635 30.",
    "n": "Doanh thu và chi phí tài chính hợp nhất cùng cao 30."
   },
   "Lãi tiền gửi": {
    "t": "Đại An thu lãi tiền gửi tại Khải Hoàn 25, ghi doanh thu tài chính (515). Khải Hoàn ghi chi phí trả lãi tiền gửi vào giá vốn (632) 25.",
-   "v": "Doanh thu, chi phí từ giao dịch nội bộ phải loại (TT202 Điều 32 khoản 3). WP 24400.T03 ghi Nợ 515 / Có 632 ở bút toán E20, vì với ngân hàng chi trả lãi là giá vốn.",
+   "v": "Doanh thu, chi phí từ giao dịch nội bộ phải loại (TT202 Điều 32 khoản 3). với ngân hàng chi trả lãi là giá vốn nên ghi Nợ 515 / Có 632, giống bút toán E20 của Ngọc Ánh ở phần cơ bản (WP 24400.T03).",
    "c": "Bước 1: đối chiếu lãi hai bên: 25 = 25. Bước 2: Nợ 515 25. Bước 3: Có 632 25.",
    "n": "Doanh thu tài chính và giá vốn hợp nhất cùng cao 25."
   },
@@ -452,7 +452,7 @@
  },
  "Giao dịch với liên kết": {
   "Loại phần lãi chưa thực hiện": {
-   "t": "A (nhà đầu tư) bán hàng cho X (liên kết, A nắm 30%). X còn tồn một phần hàng chưa bán ra ngoài.",
+   "t": "A (nhà đầu tư) bán hàng cho X (liên kết, A nắm 20%). X còn tồn 30% số hàng chưa bán ra ngoài.",
    "v": "Với liên kết, chỉ loại phần lãi tương ứng tỷ lệ của nhà đầu tư; phần còn lại là giao dịch thật với các cổ đông khác của X (TT202 Điều 62 khoản 2, Điều 67).",
    "c": "Doanh thu và giá vốn cùng giảm theo 30% × 20%. Theo Phụ lục: Nợ 511 số 600; Có 632 số 360; phần lãi 240 Có 3387 doanh thu chưa thực hiện.",
    "n": "Tập đoàn ghi lãi trên phần bán cho chính mình (qua tỷ lệ sở hữu ở X)."
