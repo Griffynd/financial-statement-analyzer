@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v96 | 2026-12-08 | `phat-hanh.ps1` thêm `tao-wp-xem.py` (script sinh `wp/xem.json` để xem WP trên web) vào danh sách file đưa lên repo. |
 | v95 | 2026-12-08 | Rà định dạng % cả 32 WP: 335 ô tỷ lệ đang lẫn `0%`, `0.0%` (T02 Phan loai, T03, T04, T09 của 23700; Control component 25100; T01 23400; cột % biến động Note for FS) đổi về `0.00%`. Không ô tỷ lệ nào để dạng số thường. |
 | v94 | 2026-12-08 | Rà định dạng số thập phân cả 32 WP: 7.810 ô số tiền đang lẫn 0, 1, 2 số lẻ (và ô B4 T01 của 23400 bị hỏng định dạng do locale) đổi về một định dạng 2 số lẻ `#,##0.00`; ô %, mã số BS/IS giữ nguyên. Không ô nào hiện quá 2 số lẻ. |
 | v93 | 2026-12-08 | WP 23400 Hàng tồn kho, sheet T01 Lai chua TH: ô B4 (hàng mua nội bộ còn tồn cuối kỳ) đổi từ định dạng % sang số tiền, cả kỳ 2025 và 2024. Đã quét toàn bộ WP, không còn ô số tiền nào để định dạng %. |
