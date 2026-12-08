@@ -9,7 +9,7 @@ const LY_THUYET = {
       'Công ty con là đơn vị bị kiểm soát: công ty mẹ nắm trực tiếp hoặc gián tiếp qua công ty con khác trên 50% quyền biểu quyết, trừ trường hợp chứng minh được tỷ lệ đó không tạo quyền kiểm soát (TT202 Điều 9 khoản 1). Công ty con được hợp nhất toàn bộ.',
       'Công ty liên kết là đơn vị tập đoàn có ảnh hưởng đáng kể nhưng không kiểm soát, nắm từ 20% quyền biểu quyết trở lên theo VAS 07 đoạn 04, phần sở hữu tính gộp của công ty mẹ và các công ty con (TT202 Điều 61 khoản 3). Liên kết không hợp nhất mà ghi theo phương pháp vốn chủ sở hữu.',
       'Dưới 20% và không có ảnh hưởng đáng kể là đầu tư khác, giữ theo giá gốc (VAS 07 đoạn 04).',
-      'Phân loại xét trên toàn tập đoàn: tính tỷ lệ sở hữu (nhân theo chuỗi) trước, rồi xét tỷ lệ biểu quyết (cộng phần của các công ty con nắm). Biểu quyết trên 50% hoặc từ 20% thì phân loại theo biểu quyết (TT202 Điều 9 khoản 1; VAS 07 đoạn 04).',
+      'Phân loại xét trên toàn tập đoàn: tính tỷ lệ sở hữu (nhân theo chuỗi) trước, rồi xét tỷ lệ biểu quyết (cộng phần của các công ty con nắm). Biểu quyết trên 50% là công ty con, từ 20% đến 50% là liên kết, kể cả khi tỷ lệ sở hữu thấp hơn (TT202 Điều 9 khoản 1; VAS 07 đoạn 04).',
     ],
     c: 'VAS 25 đoạn 03, 09; VAS 07 đoạn 03, 04; Thông tư 202/2014/TT-BTC Điều 8, Điều 9 khoản 1, Điều 61.',
   },
@@ -30,7 +30,7 @@ const LY_THUYET = {
       'Lợi thế thương mại = giá phí khoản đầu tư − phần sở hữu của mẹ trong giá trị hợp lý tài sản thuần tại ngày mua.',
       'Cổ đông không kiểm soát tại ngày mua = tỷ lệ của họ × giá trị hợp lý tài sản thuần.',
       'Lợi thế thương mại được phân bổ dần vào chi phí quản lý doanh nghiệp, không quá 10 năm. Phần đã phân bổ các năm trước được ghi lại qua lợi nhuận chưa phân phối.',
-      'Số loại trừ chỉ lấy vốn chủ tại ngày mua. Lãi của con sau ngày mua thuộc về tập đoàn, không bị loại.',
+      'Số loại trừ chỉ lấy vốn chủ tại ngày mua. Lãi của con sau ngày mua không bị loại mà chia cho công ty mẹ và cổ đông không kiểm soát theo tỷ lệ.',
     ],
     b: [
       'Loại trừ: Nợ 411, 421 và các quỹ (phần của mẹ tại ngày mua), Nợ 269 lợi thế thương mại / Có 221 đầu tư vào công ty con',
@@ -51,7 +51,7 @@ const LY_THUYET = {
     b: [
       'Loại doanh thu, giá vốn nội bộ: Nợ 511 / Có 632',
       'Loại lãi chưa thực hiện trong hàng tồn: Nợ 632 / Có 156',
-      'Thuế hoãn lại: Nợ 243 / Có 8212',
+      'Thuế hoãn lại: Nợ 243 / Có 821',
     ],
     c: 'VAS 25 đoạn 14, 15; VAS 17 đoạn 16, 33; Thông tư 202/2014/TT-BTC Điều 26.',
   },
@@ -102,7 +102,7 @@ const LY_THUYET = {
       'Phần lãi của NCI tính trên lãi của con đã điều chỉnh các giao dịch nội bộ mà con là bên bán.',
       'Khi lỗ vượt phần vốn của NCI, VAS 25 và TT202 xử lý khác nhau; bài này nói rõ cách làm.',
     ],
-    b: ['Tách phần lãi trong kỳ của NCI: Nợ 421 / Có 429'],
+    b: ['Tách phần lãi trong kỳ của NCI: Nợ Lợi nhuận sau thuế của cổ đông không kiểm soát (mã 62) / Có 429'],
     c: 'VAS 25 đoạn 12, 23; Thông tư 202/2014/TT-BTC Điều 9, Điều 21, Điều 22.',
   },
   'Công ty liên kết': {
@@ -209,7 +209,7 @@ const LY_THUYET = {
     y: 'Khi tỷ lệ thay đổi làm một đơn vị chuyển loại (công ty con thành liên kết, liên kết thành đầu tư khác…), cách ghi trên hợp nhất đổi từ ngày chuyển.',
     n: [
       'Kết quả kinh doanh của đơn vị chỉ được hợp nhất đến ngày mất kiểm soát.',
-      'Lãi, lỗ bán khoản đầu tư trên hợp nhất tính theo phần tài sản thuần đã bán, khác với lãi trên báo cáo riêng tính theo giá gốc.',
+      'Lãi, lỗ bán khoản đầu tư trên hợp nhất tính theo phần tài sản thuần đã bán và phần LTTM chưa phân bổ tương ứng, khác với lãi trên báo cáo riêng tính theo giá gốc.',
       'Phần còn giữ lại được ghi theo phương pháp mới (vốn chủ nếu thành liên kết, giá gốc nếu thành đầu tư khác) từ ngày chuyển.',
     ],
     c: 'VAS 25 đoạn 20; VAS 07 đoạn 11; Thông tư 202/2014/TT-BTC Điều 10 khoản 6, 12; Điều 48 đến Điều 53.',
@@ -409,7 +409,7 @@ const LY_THUYET = {
     b: [
       'Loại lãi bán: Nợ 211, Nợ 711 / Có 811, Có 214',
       'Giảm khấu hao: Nợ 214 / Có 642',
-      'Thuế hoãn lại: Nợ 243 / Có 8212',
+      'Thuế hoãn lại: Nợ 243 / Có 821',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 27; Phụ lục 3 Ví dụ 9.',
   },
@@ -477,7 +477,7 @@ const LY_THUYET = {
       'Khi lập theo biến động, loại tài sản và nợ của công ty con mua, bán trong kỳ khỏi số đầu kỳ trước khi tính.',
       'Bán công ty con không tạo ra tiền thu thanh lý TSCĐ.',
     ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 70 đến 73; Phụ lục 3 Ví dụ 23.',
+    c: 'Thông tư 202/2014/TT-BTC Điều 70 đến Điều 74; Phụ lục 3 Ví dụ 23.',
   },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval

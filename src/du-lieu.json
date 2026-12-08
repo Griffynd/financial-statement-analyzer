@@ -9,7 +9,7 @@
   "M": "Đại An (công ty mẹ)",
   "A": "Bảo Tín (công ty con, 100%)",
   "B": "Cát Tường (công ty con, 70%)",
-  "C": "Đông Hải (công ty cháu, Bravo sở hữu 60%)",
+  "C": "Đông Hải (công ty cháu, Bảo Tín sở hữu 60%)",
   "F": "Phú Gia (công ty con, 96%)",
   "G": "Gia Hưng (công ty con, 92%)",
   "H": "Hồng Lam (công ty con, 89%)",
@@ -1827,7 +1827,7 @@
    {
     "id": "E02",
     "tieu_de": "Loại trừ đầu tư vào Cát Tường",
-    "giai_thich": "Đại An sở hữu 70%: LTTM = 3.845 - 70% x 5.282; NCI = 30% x 5.282.",
+    "giai_thich": "Đại An sở hữu 70%: LTTM = 3.845 − 70% × 5.282; NCI = 30% × 5.282.",
     "dong": [
      {
       "tk": "411",
@@ -1860,7 +1860,7 @@
    {
     "id": "E03",
     "tieu_de": "Loại trừ đầu tư vào Đông Hải",
-    "giai_thich": "Bảo Tín sở hữu 60%: LTTM = 897 - 60% x 1.438; NCI = 40% x 1.438.",
+    "giai_thich": "Bảo Tín sở hữu 60%: LTTM = 897 − 60% × 1.438; NCI = 40% × 1.438.",
     "dong": [
      {
       "tk": "411",
@@ -1888,7 +1888,7 @@
    {
     "id": "E03.F",
     "tieu_de": "Loại trừ đầu tư vào Phú Gia",
-    "giai_thich": "Đại An sở hữu 96%: LTTM = 8.632 - 96% x 8.646; NCI = 4% x 8.646.",
+    "giai_thich": "Đại An sở hữu 96%: LTTM = 8.632 − 96% × 8.646; NCI = 4% × 8.646.",
     "dong": [
      {
       "tk": "411",
@@ -1916,7 +1916,7 @@
    {
     "id": "E03.G",
     "tieu_de": "Loại trừ đầu tư vào Gia Hưng",
-    "giai_thich": "Đại An sở hữu 92%: LTTM = 10.992 - 92% x 11.488; NCI = 8% x 11.488.",
+    "giai_thich": "Đại An sở hữu 92%: LTTM = 10.992 − 92% × 11.488; NCI = 8% × 11.488.",
     "dong": [
      {
       "tk": "411",
@@ -1944,7 +1944,7 @@
    {
     "id": "E03.H",
     "tieu_de": "Loại trừ đầu tư vào Hồng Lam",
-    "giai_thich": "Đại An sở hữu 89%: LTTM = 833 - 89% x 900; NCI = 11% x 900.",
+    "giai_thich": "Đại An sở hữu 89%: LTTM = 833 − 89% × 900; NCI = 11% × 900.",
     "dong": [
      {
       "tk": "411",
@@ -1972,7 +1972,7 @@
    {
     "id": "E03.I",
     "tieu_de": "Loại trừ đầu tư vào Kim Ngân",
-    "giai_thich": "Đại An sở hữu 80%: LTTM = 7.203 - 80% x 8.658; NCI = 20% x 8.658.",
+    "giai_thich": "Đại An sở hữu 80%: LTTM = 7.203 − 80% × 8.658; NCI = 20% × 8.658.",
     "dong": [
      {
       "tk": "411",
@@ -2000,7 +2000,7 @@
    {
     "id": "E03.J",
     "tieu_de": "Loại trừ đầu tư vào Lộc Phát",
-    "giai_thich": "Đại An sở hữu 76%: LTTM = 1.539 - 76% x 1.947; NCI = 24% x 1.947.",
+    "giai_thich": "Đại An sở hữu 76%: LTTM = 1.539 − 76% × 1.947; NCI = 24% × 1.947.",
     "dong": [
      {
       "tk": "411",
@@ -2028,7 +2028,7 @@
    {
     "id": "E03.K",
     "tieu_de": "Loại trừ đầu tư vào Minh Tâm",
-    "giai_thich": "Đại An và Phú Gia sở hữu 58%: LTTM = 822 - 58% x 1.368; NCI = 42% x 1.368.",
+    "giai_thich": "Đại An và Phú Gia nắm 58%: LTTM = 822 − 58% × 1.368; NCI = 42% × 1.368.",
     "dong": [
      {
       "tk": "411",
@@ -2056,7 +2056,7 @@
    {
     "id": "E03.L",
     "tieu_de": "Loại trừ đầu tư vào Ngọc Ánh",
-    "giai_thich": "Đại An sở hữu 51%: LTTM = 949 - 51% x 1.789; NCI = 49% x 1.789.",
+    "giai_thich": "Đại An sở hữu 51%: LTTM = 949 − 51% × 1.789; NCI = 49% × 1.789.",
     "dong": [
      {
       "tk": "411",
@@ -2084,7 +2084,7 @@
    {
     "id": "E03.N",
     "tieu_de": "Loại trừ đầu tư vào Nhật Tân",
-    "giai_thich": "Đại An sở hữu 51%: LTTM = 1.086 - 51% x 2.047; NCI = 49% x 2.047.",
+    "giai_thich": "Đại An sở hữu 51%: LTTM = 1.086 − 51% × 2.047; NCI = 49% × 2.047.",
     "dong": [
      {
       "tk": "411",
@@ -2166,7 +2166,7 @@
    {
     "id": "E08",
     "tieu_de": "Thuế hoãn lại của lãi chưa thực hiện",
-    "giai_thich": "Chênh lệch tạm thời được khấu trừ x 20%.",
+    "giai_thich": "Chênh lệch tạm thời được khấu trừ × 20%.",
     "dong": [
      {
       "tk": "243",
@@ -2284,7 +2284,7 @@
    {
     "id": "E20",
     "tieu_de": "Loại lãi tiền gửi nội bộ",
-    "giai_thich": "Đại An ghi thu lãi tiền gửi, Ngọc Ánh ghi chi phí lãi (giá vốn của ngân hàng): 4% x 3.000.",
+    "giai_thich": "Đại An ghi thu lãi tiền gửi, Ngọc Ánh ghi chi phí lãi (giá vốn của ngân hàng): 4% × 3.000.",
     "dong": [
      {
       "tk": "515",
@@ -2302,7 +2302,7 @@
    {
     "id": "E21",
     "tieu_de": "Loại lãi cho vay nội bộ",
-    "giai_thich": "Ngọc Ánh ghi thu lãi (doanh thu của ngân hàng), Gia Hưng ghi chi phí lãi vay: 9% x 2.000.",
+    "giai_thich": "Ngọc Ánh ghi thu lãi (doanh thu của ngân hàng), Gia Hưng ghi chi phí lãi vay: 9% × 2.000.",
     "dong": [
      {
       "tk": "511",
@@ -2338,7 +2338,7 @@
    {
     "id": "E15",
     "tieu_de": "NCI trong lợi nhuận năm nay",
-    "giai_thich": "Tổng phần của cổ đông không kiểm soát tại 10 đơn vị. Cát Tường tính sau điều chỉnh lãi nội bộ x 30% = -100; Đông Hải x 40% = 91.",
+    "giai_thich": "Tổng phần của cổ đông không kiểm soát tại 10 đơn vị. Cát Tường tính sau điều chỉnh lãi nội bộ × 30% = -100; Đông Hải x 40% = 91.",
     "dong": [
      {
       "tk": "NCI",
@@ -2561,7 +2561,7 @@
    {
     "id": "E02",
     "tieu_de": "Loại trừ đầu tư vào Cát Tường",
-    "giai_thich": "Đại An sở hữu 70%: LTTM = 3.845 - 70% x 5.282; NCI = 30% x 5.282.",
+    "giai_thich": "Đại An sở hữu 70%: LTTM = 3.845 − 70% × 5.282; NCI = 30% × 5.282.",
     "dong": [
      {
       "tk": "411",
@@ -2594,7 +2594,7 @@
    {
     "id": "E03",
     "tieu_de": "Loại trừ đầu tư vào Đông Hải",
-    "giai_thich": "Bảo Tín sở hữu 60%: LTTM = 897 - 60% x 1.438; NCI = 40% x 1.438.",
+    "giai_thich": "Bảo Tín sở hữu 60%: LTTM = 897 − 60% × 1.438; NCI = 40% × 1.438.",
     "dong": [
      {
       "tk": "411",
@@ -2622,7 +2622,7 @@
    {
     "id": "E03.F",
     "tieu_de": "Loại trừ đầu tư vào Phú Gia",
-    "giai_thich": "Đại An sở hữu 96%: LTTM = 8.632 - 96% x 8.646; NCI = 4% x 8.646.",
+    "giai_thich": "Đại An sở hữu 96%: LTTM = 8.632 − 96% × 8.646; NCI = 4% × 8.646.",
     "dong": [
      {
       "tk": "411",
@@ -2650,7 +2650,7 @@
    {
     "id": "E03.G",
     "tieu_de": "Loại trừ đầu tư vào Gia Hưng",
-    "giai_thich": "Đại An sở hữu 92%: LTTM = 10.992 - 92% x 11.488; NCI = 8% x 11.488.",
+    "giai_thich": "Đại An sở hữu 92%: LTTM = 10.992 − 92% × 11.488; NCI = 8% × 11.488.",
     "dong": [
      {
       "tk": "411",
@@ -2678,7 +2678,7 @@
    {
     "id": "E03.H",
     "tieu_de": "Loại trừ đầu tư vào Hồng Lam",
-    "giai_thich": "Đại An sở hữu 89%: LTTM = 833 - 89% x 900; NCI = 11% x 900.",
+    "giai_thich": "Đại An sở hữu 89%: LTTM = 833 − 89% × 900; NCI = 11% × 900.",
     "dong": [
      {
       "tk": "411",
@@ -2706,7 +2706,7 @@
    {
     "id": "E03.I",
     "tieu_de": "Loại trừ đầu tư vào Kim Ngân",
-    "giai_thich": "Đại An sở hữu 80%: LTTM = 7.203 - 80% x 8.658; NCI = 20% x 8.658.",
+    "giai_thich": "Đại An sở hữu 80%: LTTM = 7.203 − 80% × 8.658; NCI = 20% × 8.658.",
     "dong": [
      {
       "tk": "411",
@@ -2734,7 +2734,7 @@
    {
     "id": "E03.J",
     "tieu_de": "Loại trừ đầu tư vào Lộc Phát",
-    "giai_thich": "Đại An sở hữu 76%: LTTM = 1.539 - 76% x 1.947; NCI = 24% x 1.947.",
+    "giai_thich": "Đại An sở hữu 76%: LTTM = 1.539 − 76% × 1.947; NCI = 24% × 1.947.",
     "dong": [
      {
       "tk": "411",
@@ -2762,7 +2762,7 @@
    {
     "id": "E03.K",
     "tieu_de": "Loại trừ đầu tư vào Minh Tâm",
-    "giai_thich": "Đại An và Phú Gia sở hữu 58%: LTTM = 822 - 58% x 1.368; NCI = 42% x 1.368.",
+    "giai_thich": "Đại An và Phú Gia nắm 58%: LTTM = 822 − 58% × 1.368; NCI = 42% × 1.368.",
     "dong": [
      {
       "tk": "411",
@@ -2790,7 +2790,7 @@
    {
     "id": "E03.L",
     "tieu_de": "Loại trừ đầu tư vào Ngọc Ánh",
-    "giai_thich": "Đại An sở hữu 51%: LTTM = 949 - 51% x 1.789; NCI = 49% x 1.789.",
+    "giai_thich": "Đại An sở hữu 51%: LTTM = 949 − 51% × 1.789; NCI = 49% × 1.789.",
     "dong": [
      {
       "tk": "411",
@@ -2818,7 +2818,7 @@
    {
     "id": "E03.N",
     "tieu_de": "Loại trừ đầu tư vào Nhật Tân",
-    "giai_thich": "Đại An sở hữu 51%: LTTM = 1.086 - 51% x 2.047; NCI = 49% x 2.047.",
+    "giai_thich": "Đại An sở hữu 51%: LTTM = 1.086 − 51% × 2.047; NCI = 49% × 2.047.",
     "dong": [
      {
       "tk": "411",
@@ -2954,7 +2954,7 @@
    {
     "id": "E08",
     "tieu_de": "Thuế hoãn lại của lãi chưa thực hiện",
-    "giai_thich": "Chênh lệch tạm thời được khấu trừ x 20%.",
+    "giai_thich": "Chênh lệch tạm thời được khấu trừ × 20%.",
     "dong": [
      {
       "tk": "243",
@@ -3090,7 +3090,7 @@
    {
     "id": "E20",
     "tieu_de": "Loại lãi tiền gửi nội bộ",
-    "giai_thich": "Đại An ghi thu lãi tiền gửi, Ngọc Ánh ghi chi phí lãi (giá vốn của ngân hàng): 4% x 4.500.",
+    "giai_thich": "Đại An ghi thu lãi tiền gửi, Ngọc Ánh ghi chi phí lãi (giá vốn của ngân hàng): 4% × 4.500.",
     "dong": [
      {
       "tk": "515",
@@ -3108,7 +3108,7 @@
    {
     "id": "E21",
     "tieu_de": "Loại lãi cho vay nội bộ",
-    "giai_thich": "Ngọc Ánh ghi thu lãi (doanh thu của ngân hàng), Gia Hưng ghi chi phí lãi vay: 9% x 2.000.",
+    "giai_thich": "Ngọc Ánh ghi thu lãi (doanh thu của ngân hàng), Gia Hưng ghi chi phí lãi vay: 9% × 2.000.",
     "dong": [
      {
       "tk": "511",
@@ -3351,7 +3351,7 @@
    {
     "id": "E15",
     "tieu_de": "NCI trong lợi nhuận năm nay",
-    "giai_thich": "Tổng phần của cổ đông không kiểm soát tại 10 đơn vị. Cát Tường tính sau điều chỉnh lãi nội bộ x 30% = 176; Đông Hải x 40% = 98.",
+    "giai_thich": "Tổng phần của cổ đông không kiểm soát tại 10 đơn vị. Cát Tường tính sau điều chỉnh lãi nội bộ × 30% = 176; Đông Hải x 40% = 98.",
     "dong": [
      {
       "tk": "NCI",
@@ -4639,14 +4639,14 @@
   },
   {
    "nam": 2024,
-   "kiem_tra": "TB Đông Hải (công ty cháu, Bravo sở hữu 60%) tổng Nợ = tổng Có",
+   "kiem_tra": "TB Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
    "nam": 2024,
-   "kiem_tra": "Tiền Đông Hải (công ty cháu, Bravo sở hữu 60%) không âm",
+   "kiem_tra": "Tiền Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
@@ -5024,14 +5024,14 @@
   },
   {
    "nam": 2025,
-   "kiem_tra": "TB Đông Hải (công ty cháu, Bravo sở hữu 60%) tổng Nợ = tổng Có",
+   "kiem_tra": "TB Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
    "nam": 2025,
-   "kiem_tra": "Tiền Đông Hải (công ty cháu, Bravo sở hữu 60%) không âm",
+   "kiem_tra": "Tiền Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
