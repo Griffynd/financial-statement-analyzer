@@ -5,6 +5,8 @@ const off = new Set();
 const so6 = n => Number(Number(n).toFixed(6));
 // v74 (Ngo Ba Hung 2026-12-03): hien thi lam tron toi da 2 chu so thap phan; so luu va so tinh van giu du
 const soVN = n => so6(n).toLocaleString('vi-VN', { maximumFractionDigits: 2 });
+// v108 (Ngo Ba Hung 2026-12-09): cau tra loi luu theo nam dang xem (khoa 'nam|id'), nam 2026 khong ke thua sang 2027
+const kN = id => year + '|' + id;
 const fmt = n => { const v = so6(n); if (!v) return '–'; const s = soVN(Math.abs(v)); return v < 0 ? `(${s})` : s; };
 const pcVN = v => soVN(v * 100) + '%';
 const accName = Object.fromEntries(D.tai_khoan.map(a => [a.ma, a.ten]));
@@ -115,7 +117,7 @@ const xongBai = i => {
   if (!i) return pl1Done();
   if (!YEARS.some(y => seen.has(seenKey(i, y)))) return false;
   const coBan = i <= LESSONS.findIndex(l => l.t === BASIC_LAST);
-  return (MCQ[LESSONS[i].t] || []).every((q, k) => (coBan && /2027/.test(q.q) && year !== 2027) || mcqAns[i + '-' + k] === q.c);
+  return (MCQ[LESSONS[i].t] || []).every((q, k) => (coBan && /2027/.test(q.q) && year !== 2027) || (coBan ? mcqAns[kN(i + '-' + k)] === q.c : YEARS.some(y => mcqAns[y + '|' + i + '-' + k] === q.c)));
 };
 function lkDauBai(main) {
   const t = LESSONS[lesson].t, nut = (i, ve, moTa) => {
@@ -195,7 +197,7 @@ const IC_CACH = {
   g: [3, 'Ô này là mặt kia của lỗi ghi nhầm đối tượng ở cặp Đông Hải – Cát Tường. Sửa ở cặp đó thì ô này tự về 0; ghi thêm bút toán ở đây là sửa hai lần.'],
   h: [4, 'Đại An không có nghĩa vụ trả (chỉ bảo lãnh, khách hàng chưa vỡ nợ), nên đây không phải công nợ nội bộ. Chuyển sang phải thu khách hàng ngoài tập đoàn, không bù trừ.'],
 };
-const icPhanHoi = p => { const a = icAns[p.id]; if (!a) return ''; return a === icDung(p) ? '✓ ' + IC_CACH[p.id][1] : '✗ Chưa đúng. Xem lại nguyên nhân ở ô ma trận và điều kiện ngưỡng.'; };
+const icPhanHoi = p => { const a = icAns[kN(p.id)]; if (!a) return ''; return a === icDung(p) ? '✓ ' + IC_CACH[p.id][1] : '✗ Chưa đúng. Xem lại nguyên nhân ở ô ma trận và điều kiện ngưỡng.'; };
 const icDung = p => IC_PA[(IC_CACH[p.id] || [])[0]];
 const icNguong = () => box('Giả định ngưỡng: khi nào được để lại và chỉ giải thích', `<p>Bài giả định <strong>ngưỡng từng khoản ${IC_MUC}</strong> và <strong>ngưỡng tổng các khoản để lại ${IC_TONG}</strong> (triệu VND). Một chênh lệch chỉ được để lại và giải thích khi thỏa <strong>cả bốn</strong> điều kiện:</p>
   <ol><li>Đã tìm ra nguyên nhân và có chứng từ (TT202 Điều 32 khoản 2: không bù trừ khi chưa rõ nguyên nhân).</li><li>Số tiền không vượt ngưỡng từng khoản.</li><li>Không phải lỗi bỏ sót nghiệp vụ, sai đối tượng hay sai tài khoản. Các lỗi này dù nhỏ vẫn sửa, vì làm sai chỉ tiêu hoặc kỳ sau đối chiếu vẫn lệch.</li><li>Cộng dồn các khoản để lại không vượt ngưỡng tổng.</li></ol>
@@ -485,7 +487,7 @@ const LESSONS = [
           <p>Chọn cách xử lý cho từng cặp. Mỗi chênh lệch phải có nguyên nhân trước; sau đó hoặc ghi bút toán theo đúng nguyên nhân, hoặc để lại và giải thích nếu thỏa điều kiện ngưỡng ở khung trên. Có hai phương án luôn sai: bù trừ cho khớp và đưa chênh lệch vào chi phí khi chưa rõ bản chất.</p>
           ${table(['Cặp', 'Chênh lệch', 'Tình huống', 'Cách xử lý', ''], IC.filter(p => p.pt !== p.ptr).map(p => [
             `${short(p.thu)} – ${short(p.tra)}`, p.pt - p.ptr, `<span style="font-family:var(--sans);white-space:normal;display:block;min-width:150px;text-align:left">${p.vd.split('.')[0]}.</span>`,
-            `<select data-ica="${p.id}" aria-label="Cách xử lý cặp ${short(p.thu)} và ${short(p.tra)}">${['', ...IC_PA].map(o => `<option value="${o}" ${(icAns[p.id] || '') === o ? 'selected' : ''}>${o || 'Chọn'}</option>`).join('')}</select>`,
+            `<select data-ica="${p.id}" aria-label="Cách xử lý cặp ${short(p.thu)} và ${short(p.tra)}">${['', ...IC_PA].map(o => `<option value="${o}" ${(icAns[kN(p.id)] || '') === o ? 'selected' : ''}>${o || 'Chọn'}</option>`).join('')}</select>`,
             `<span id="ica-${p.id}" style="font-family:var(--sans);white-space:normal;display:block;min-width:150px;text-align:left">${icPhanHoi(p)}</span>`]))}</div>
         <div class="card"><h3>Sau xử lý</h3>
           ${table(['Tổng các cặp', 'Phải thu', 'Phải trả', 'Chênh lệch'], [['Trước xử lý', tongPT, tongPTr, tongPT - tongPTr], ['Sau xử lý', sauPT, sauPTr, sauPT - sauPTr]])}
@@ -542,8 +544,8 @@ CALC.dp = { f: [['Dự phòng đã hoàn đến đầu năm', 100], ['Số dư c
 CALC.top = { f: [['Số dư 242 đầu năm', 1000], ['Số dư 242 cuối năm', 1200], ['Tỷ lệ các năm trước (%)', 5], ['Tỷ lệ năm nay (%)', 6]],
   run: ([o, c, p, q]) => { const cum = (Math.min(o, c) * p + Math.max(c - o, 0) * q) / 100, op = o * p / 100; return table(['Dòng bút toán', 'Nợ', 'Có'], [['421 – LNCPP', op, 0], ['632 – Giá vốn', Math.max(cum - op, 0), Math.max(op - cum, 0)], ['242 – Chi phí trả trước', 0, cum]]); } };
 const calV = {};
-const calcOut = k => CALC[k].run(CALC[k].f.map((f, i) => (calV[k] || {})[i] ?? f[1]));
-const calcHtml = k => box('Tự đổi số', `<div class="toggles">${CALC[k].f.map((f, i) => `<label style="justify-content:space-between;align-items:center"><span>${f[0]}</span><input type="number" step="any" style="width:90px" data-cal="${k}" data-ci="${i}" value="${(calV[k] || {})[i] ?? f[1]}"></label>`).join('')}</div><div id="cal-${k}">${calcOut(k)}</div>`);
+const calcOut = k => CALC[k].run(CALC[k].f.map((f, i) => (calV[kN(k)] || {})[i] ?? f[1]));
+const calcHtml = k => box('Tự đổi số', `<div class="toggles">${CALC[k].f.map((f, i) => `<label style="justify-content:space-between;align-items:center"><span>${f[0]}</span><input type="number" step="any" style="width:90px" data-cal="${k}" data-ci="${i}" value="${(calV[kN(k)] || {})[i] ?? f[1]}"></label>`).join('')}</div><div id="cal-${k}">${calcOut(k)}</div>`);
 const XT = {"acc": ["111", "113", "1283", "1283NB", "131", "133", "138", "154", "156", "211", "214", "2141", "2147", "217", "221", "222", "228", "2292", "2293", "241", "242", "243", "246", "279", "311", "331", "333", "3334", "335", "338", "341", "341NB", "347", "411", "4112", "4118", "413", "421", "429", "511", "515", "632", "635", "642", "821", "LK", "NCI"], "names": {"111": "Tiền", "113": "Tiền đang chuyển", "131": "Phải thu khách hàng", "156": "Hàng tồn kho", "1283NB": "Cho vay nội bộ", "211": "Nguyên giá TSCĐ", "214": "Hao mòn lũy kế", "221": "Đầu tư công ty con", "222": "Đầu tư vào công ty liên kết", "243": "Tài sản thuế hoãn lại", "279": "Lợi thế thương mại", "331": "Phải trả người bán", "3334": "Thuế TNDN phải nộp", "341": "Vay ngoài tập đoàn", "341NB": "Vay nội bộ", "411": "Vốn góp của chủ sở hữu", "421": "Lợi nhuận chưa phân phối (trước kết chuyển kỳ này)", "429": "Lợi ích cổ đông không kiểm soát", "511": "Doanh thu", "515": "Doanh thu tài chính", "632": "Giá vốn hàng bán", "635": "Chi phí tài chính", "642": "Chi phí bán hàng và quản lý", "LK": "Phần lãi trong công ty liên kết", "821": "Chi phí thuế TNDN", "NCI": "LNST phân bổ cho cổ đông không kiểm soát", "154": "Chi phí dở dang", "241": "XDCB dở dang", "1283": "Cho vay", "311": "Tiền gửi khách hàng, vay ngắn hạn", "413": "Chênh lệch quy đổi", "4112": "Thặng dư vốn cổ phần", "4118": "Vốn khác", "228": "Đầu tư khác", "112": "Tiền gửi ngân hàng", "133": "Thuế phải thu", "138": "Phải thu khác", "333": "Thuế phải nộp", "335": "Chi phí phải trả", "338": "Phải trả khác", "246": "Chi phí thăm dò, phát triển mỏ", "2293": "Dự phòng phải thu", "2292": "Dự phòng đầu tư", "347": "Thuế hoãn lại phải trả", "242": "Chi phí trả trước", "217": "Bất động sản đầu tư", "2147": "Hao mòn BĐS đầu tư", "2141": "Hao mòn TSCĐ"}, "cols": ["Đại An", "Bảo Tín", "Cát Tường", "Đông Hải", "Giao dịch mới", "Khải Hoàn", "Trường Sơn", "Hoàng Mai", "Liên Minh", "Kiến An", "Quang Minh"], "tb": [[2322.0, 0, 0, 1000.0, 1900, 0, 0, 0, 2450, 6900, -2050, 0, 0, 0, 8500, 1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1880.0, 0, -42.0, 0, 0, -3000, 0, 0, -12000, 0, 0, 0, -4020.0, 0, -9800, -320.0, 7650, 240, 940, 210.0, 0, 0], [1248.0, 0, 0, 0, 1200, 0, 0, 0, 1100, 4600, -1620, 0, 0, 0, 1500, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -900, 0, -28.0, 0, 0, -1200, 0, 0, -4000, 0, 0, 0, -1280.0, 0, -6500, -60.0, 4850, 100, 850, 140.0, 0, 0], [3374.0, 0, 0, 0, 1200.0, 0, 0, 0, 290, 4650, -1600, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -900, 0, -34.0, 0, 0, -1000, -1000.0, 0, -3000, 0, 0, 0, -1300.0, 0, -6600, 0, 4960, 160, 630, 170.0, 0, 0], [544.0, 0, 0, 0, 600, 0, 0, 0, 700, 2350, -810, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -550, 0, -14.0, 0, 0, -400, 0, 0, -2000, 0, 0, 0, -140.0, 0, -2800, 0, 2000, 30, 420, 70.0, 0, 0], [-9950, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -300, 800, 5830, 1050, 100, -200, -100, 1000, 200, 0, 600, 0, 0, -300, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -30, 0, -50, -260, 1300, 230, 100, 0, -20, 0], [1500, 0, 1000, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1700, 0, 0, 0, 0, 0, 0, 0, 0, -600, 0, 0, 0, -100, 0, -200, 0, 60, 0, 20, 20, 0, 0], [550, 0, 0, 0, 300, 0, 0, 200, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -400, 0, 0, 0, 0, 0, 0, 0, -200, 0, 0, 0, -50, 0, -4500, 0, 4050, 0, 30, 20, 0, 0], [400, 0, 0, 0, 0, 0, 0, 0, 0, 600, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -400, 0, 0, -400, 0, 0, -100, 0, 0, -300, 0, 176, 0, 0, 24, 0, 0], [1250, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -1000, 0, 0, 0, 50, 0, -600, 0, 225, 0, 0, 75, 0, 0], [5500, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -5000, -500, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0], [750, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, -500, 0, 0, 0, -150, 0, -300, 0, 180, 0, 0, 20, 0, 0]], "en": [{"id": "X0", "t": "Các bút toán cơ bản gộp sẵn", "w": "Gộp sẵn các bút toán cơ bản của bộ số nhỏ này.", "l": [["411", 9000, 0], ["421", 1882.0, 0], ["221", 0, 10000], ["279", 800.0, 0], ["429", 0, 2450.0], ["642", 100.0, 0], ["511", 1200, 0], ["632", 0, 1250.0], ["821", 10.0, 0], ["156", 0, 50.0], ["243", 10.0, 0], ["113", 20, 0], ["131", 0, 200], ["331", 180, 0], ["341NB", 1000, 0], ["1283NB", 0, 1000], ["515", 380.0, 0], ["635", 0, 80], ["NCI", 328.0, 0], ["222", 300.0, 0], ["LK", 0, 180.0]]}, {"id": "X1", "t": "Loại trừ đầu tư vào Khải Hoàn", "w": "Đại An sở hữu 100%.", "l": [["411", 600, 0], ["221", 0, 600]]}, {"id": "X2", "t": "Loại trừ đầu tư vào Trường Sơn", "w": "Đại An sở hữu 100%.", "l": [["411", 200, 0], ["221", 0, 200]]}, {"id": "X3", "t": "Loại trừ đầu tư vào Hoàng Mai", "w": "Đại An sở hữu 80%, NCI 20% × 400.", "l": [["411", 400, 0], ["221", 0, 320], ["429", 0, 80]]}, {"id": "X4", "t": "NCI của chênh lệch quy đổi", "w": "20% × 100.", "l": [["413", 20, 0], ["429", 0, 20]]}, {"id": "X5", "t": "NCI trong lợi nhuận Hoàng Mai", "w": "20% × 100.", "l": [["NCI", 20, 0], ["429", 0, 20]]}, {"id": "X6", "t": "Tiền gửi của Đại An tại Khải Hoàn", "w": "Theo từng khế ước.", "l": [["311", 500, 0], ["111", 0, 500]]}, {"id": "X7", "t": "Khải Hoàn cho Bảo Tín vay", "w": "Phần còn lại 620 là cho vay ra ngoài.", "l": [["341", 380, 0], ["1283", 0, 380]]}, {"id": "X8", "t": "Lãi Khải Hoàn cho Bảo Tín vay", "w": "Khải Hoàn ghi vào doanh thu ngân hàng.", "l": [["511", 30, 0], ["635", 0, 30]]}, {"id": "X9", "t": "Lãi tiền gửi của Đại An", "w": "Chi phí lãi của ngân hàng nằm ở giá vốn.", "l": [["515", 25, 0], ["632", 0, 25]]}, {"id": "X10", "t": "Doanh thu công trình nội bộ", "w": "Lãi 100 phải loại khỏi XDCB.", "l": [["511", 1000, 0], ["632", 0, 900], ["241", 0, 100]]}, {"id": "X11", "t": "Thuế của lãi chưa thực hiện", "w": "100 × 20%.", "l": [["243", 20, 0], ["821", 0, 20]]}, {"id": "X12", "t": "Công nợ Trường Sơn và Đại An", "w": "Hai bên đã khớp.", "l": [["331", 300, 0], ["131", 0, 300]]}, {"id": "X13", "t": "Loại trừ đầu tư vào Liên Minh", "w": "Giá 600 cho 60%, NCI 40% × 1.000.", "l": [["411", 1000, 0], ["221", 0, 600], ["429", 0, 400]]}, {"id": "X14", "t": "Mua thêm 10% Liên Minh ngày 1/7", "w": "10% × 1.100, giá đúng 110 nên không có chênh lệch.", "l": [["429", 110, 0], ["221", 0, 110]]}, {"id": "X15", "t": "NCI trong lãi Liên Minh", "w": "40% × 100 + 30% × 200.", "l": [["NCI", 100, 0], ["429", 0, 100]]}, {"id": "X16", "t": "Cổ tức Liên Minh", "w": "Đại An nhận 35, NCI 15.", "l": [["515", 35, 0], ["429", 15, 0], ["421", 0, 50]]}, {"id": "X17", "t": "Make up: phân loại 5% Mỹ Hòa", "w": "Cát Tường đang ghi 228.", "l": [["222", 100, 0], ["228", 0, 100]]}, {"id": "X18", "t": "Make up: vốn chủ phần Cát Tường", "w": "Lãi trước 40, năm nay 20.", "l": [["222", 60, 0], ["421", 0, 28], ["429", 0, 12], ["LK", 0, 20]]}, {"id": "X19", "t": "NCI trong phần lãi Mỹ Hòa", "w": "30% × 20.", "l": [["NCI", 6, 0], ["429", 0, 6]]}, {"id": "X20", "t": "Vốn chủ phần 25% của Đại An", "w": "Lãi 300, năm nay 100.", "l": [["222", 300, 0], ["421", 0, 200], ["LK", 0, 100]]}, {"id": "X21", "t": "Hoa Sen: phần còn lại theo vốn chủ", "w": "Lãi bán trên hợp nhất còn 100.", "l": [["222", 200, 0], ["515", 100, 0], ["421", 0, 300]]}, {"id": "X22", "t": "Loại trừ đầu tư vào Kiến An", "w": "Có LTTM 400 và chênh lệch khác 50.", "l": [["411", 2800, 0], ["4112", 350, 0], ["279", 400, 0], ["421", 50, 0], ["221", 0, 3600]]}, {"id": "X23", "t": "Phân bổ LTTM Kiến An", "w": "400 / 10 năm.", "l": [["642", 40, 0], ["279", 0, 40]]}, {"id": "X24", "t": "Cổ tức cổ phiếu của Kiến An", "w": "70% × 1.000.", "l": [["411", 700, 0], ["4118", 0, 700]]}, {"id": "X25", "t": "NCI trong vốn Kiến An", "w": "30% × 5.000 và 30% × 500.", "l": [["411", 1500, 0], ["4112", 150, 0], ["429", 0, 1650]]}, {"id": "X26", "t": "Doanh thu qua Lam Sơn JOC", "w": "Lô phát triển còn lãi 60 trong tài sản.", "l": [["511", 1100, 0], ["632", 0, 1040], ["246", 0, 60]]}, {"id": "X27", "t": "Revert: đảo vốn chủ Bảo Tín tại Quang Minh", "w": "Quang Minh đã hợp nhất toàn bộ. 30 năm trước, 20 năm nay.", "l": [["421", 30, 0], ["LK", 20, 0], ["222", 0, 50]]}, {"id": "X28", "t": "Phân loại phần gốc của Bảo Tín", "w": "Giá gốc 100 chuyển sang đầu tư công ty con.", "l": [["221", 100, 0], ["222", 0, 100]]}, {"id": "X29", "t": "Loại trừ đầu tư vào Quang Minh", "w": "Cát Tường 400 và Bảo Tín 100.", "l": [["411", 500, 0], ["221", 0, 500]]}, {"id": "X30", "t": "NCI gián tiếp tại Quang Minh", "w": "30% × 80% = 24% trên lãi 150 và 100.", "l": [["421", 36, 0], ["NCI", 24, 0], ["429", 0, 60]]}, {"id": "X31", "t": "Hoàn dự phòng phải thu nội bộ", "w": "Đại An trích cho khoản phải thu Cát Tường.", "l": [["2293", 100, 0], ["642", 0, 100]]}, {"id": "X32", "t": "Hoàn dự phòng đầu tư vào công ty con", "w": "Đại An trích cho khoản đầu tư Bảo Tín.", "l": [["2292", 200, 0], ["635", 0, 200]]}, {"id": "X33", "t": "Thuế hoãn lại của hai khoản dự phòng", "w": "300 × 20%.", "l": [["821", 60, 0], ["347", 0, 60]]}, {"id": "X34", "t": "Loại bao tiêu tự động", "w": "Phần Đại An 5% × 1.000.", "l": [["511", 50, 0], ["632", 0, 50]]}, {"id": "X35", "t": "Chuyển phần thừa từ 632 sang 242", "w": "5% × 200.", "l": [["632", 10, 0], ["242", 0, 10]]}, {"id": "X36", "t": "BĐS đầu tư thành TSCĐ", "w": "Bảo Tín thuê nên tập đoàn tự sử dụng, không là BĐS đầu tư trên hợp nhất (VAS 05 đoạn 12).", "l": [["211", 800, 0], ["2147", 300, 0], ["217", 0, 800], ["2141", 0, 300]]}], "chk": [["Đầu tư công ty con còn lại", "221", 0], ["Đầu tư khác của Cát Tường vào Mỹ Hòa", "228", 0], ["Vốn góp bằng vốn công ty mẹ", "411", -12000], ["Đầu tư liên kết", "222", 2860], ["NCI trên báo cáo tình hình tài chính", "429", -4673], ["LTTM", "279", 1160.0], ["Vốn khác của Kiến An", "4118", -700], ["Phải thu ngoài tập đoàn", "131", 4700], ["Tiền gửi khách hàng ngoài tập đoàn", "311", -1200], ["Cho vay ra ngoài tập đoàn", "1283", 620], ["XDCB dở dang", "241", 900], ["Phải thu khác", "138", 0], ["Thuế hoãn lại phải trả tăng thêm", "347", -60], ["Chi phí trả trước", "242", 190], ["Bất động sản đầu tư", "217", 0]]};
 
 // v97: bang NCI theo tung tinh huong cua bai Hop nhat mo rong (nguon so cho cau a-x1)
@@ -811,7 +813,7 @@ const ADV = [
       const LOI = [['Năm nay bảng lệch đúng bằng lãi chưa thực hiện đã ghi năm trước', 0], ['Tổng phải thu và phải trả nội bộ khớp, nhưng hai cặp lệch trái dấu cùng số', 1], ['Sau loại trừ vẫn còn vốn góp của công ty con đúng bằng phần cổ phiếu chia cho mẹ', 2], ['Thuyết minh thiếu một phần sau khi file được lưu lại', 3], ['Khoản đầu tư là con trên tập đoàn nhưng vẫn còn lãi liên kết', 4], ['XDCB và phải trả khác cùng cao hơn thực tế một số bằng nhau', 5], ['NCI cuối kỳ lệch biến động, phần lệch nằm ở khoản cổ tức khi tỷ lệ vừa đổi trong năm', 6], ['Phải thu của bên góp vốn bị giảm gấp đôi số nợ với BCC', 7]];
       return `<div class="card classify"><h2>Nhìn triệu chứng, đoán nguyên nhân</h2>
         <p>Đây là các tình huống luyện tập, một số dựa trên điểm cần lưu ý trong hồ sơ làm việc mẫu. Chọn nguyên nhân cho từng dòng.</p>
-        ${table(['Triệu chứng', 'Nguyên nhân', ''], LOI.map(([m, a], i) => [`<span style="white-space:normal;display:block;min-width:220px">${m}</span>`, `<select data-pick="${i}" data-pa="${a}" aria-label="Nguyên nhân dòng ${i + 1}">${['Chọn', ...NN].map((o, k) => `<option value="${k - 1}" ${(pickAns[i] ?? -1) === k - 1 ? 'selected' : ''}>${o}</option>`).join('')}</select>`, `<span id="pick-${i}">${pickAns[i] === undefined || pickAns[i] < 0 ? '' : pickAns[i] === a ? '✓' : '✗'}</span>`]))}</div>
+        ${table(['Triệu chứng', 'Nguyên nhân', ''], LOI.map(([m, a], i) => [`<span style="white-space:normal;display:block;min-width:220px">${m}</span>`, `<select data-pick="${i}" data-pa="${a}" aria-label="Nguyên nhân dòng ${i + 1}">${['Chọn', ...NN].map((o, k) => `<option value="${k - 1}" ${(pickAns[kN(i)] ?? -1) === k - 1 ? 'selected' : ''}>${o}</option>`).join('')}</select>`, `<span id="pick-${i}">${pickAns[kN(i)] === undefined || pickAns[kN(i)] < 0 ? '' : pickAns[kN(i)] === a ? '✓' : '✗'}</span>`]))}</div>
         ${box('Thứ tự dò', table(['Bước', 'Câu hỏi'], [['1', 'Số lệch có bằng đúng một bút toán năm trước không?'], ['2', 'Lệch ở cột đơn vị hay cột bút toán?'], ['3', 'Từng bút toán có cân không?'], ['4', 'Số đơn vị có khớp bản báo cáo mới nhất không?'], ['5', 'Có dòng kiểm tra nào đang ra False không?']]))}`; } },
   // Sua boi Ngo Ba Hung - Ngay: 2026-12-03 (v52): 6 bai theo vi du Phu luc 3 TT202, so lieu giu nhu van ban (da cong lai cho khop)
   { g: 'Theo Phụ lục 3 TT202', t: 'Giá trị hợp lý khác ghi sổ', r: () => `<div class="card"><h2>Tài sản của con có giá trị hợp lý khác giá trị ghi sổ</h2>${P3}
@@ -953,7 +955,7 @@ MCQ['Tính tỷ lệ và phân loại lại'] = [
 ];
 const mcqAns = {};
 function mcqOne(id, q) {
-  const a = mcqAns[id];
+  const a = mcqAns[kN(id)];
   const fb = a === undefined ? '' : a === q.c ? `<span class="fb ok">${q.o[a][1]}</span>` : `<span class="fb no">Chưa đúng. ${q.o[a][1]} Hãy chọn lại.</span>`;
   return `<div class="mcq" id="mcq-${id}"><p class="mcq-q">${q.q}</p>${q.o.map((o, i) => `<button type="button" class="mcq-o ${i === q.c ? 'ok' : 'no'}" data-mcq="${id}" data-o="${i}" aria-pressed="${a === i}">${o[0]}</button>`).join('')}<div role="status">${fb}</div></div>`;
 }
@@ -1054,7 +1056,7 @@ document.addEventListener('click', ev => {
 });
 //--- Ket thuc sua Ngo Ba Hung 2026-11-17 (v50) ---*
 function stateNow() {
-  return { bo2: 1, nam99: 1, seen: [...seen], pl1, chot, year, lesson, scroll: window.scrollY, off: [...off], labOff: [...labOff], xoff: [...xoff], calV, pickAns, icAns, quizV, quizDone: [...quizDone], mcqAns, notes, anGhi }; // v47 (Ngo Ba Hung): them anGhi
+  return { bo2: 1, nam99: 1, tachNam: 1, seen: [...seen], pl1, chot, year, lesson, scroll: window.scrollY, off: [...off], labOff: [...labOff], xoff: [...xoff], calV, pickAns, icAns, quizV, quizDone: [...quizDone], mcqAns, notes, anGhi }; // v47 (Ngo Ba Hung): them anGhi
 }
 async function sbFetch(path, opt = {}) {
   const r = await fetch(SB_URL + path, { ...opt, headers: { apikey: SB_KEY, 'Content-Type': 'application/json', ...(sess ? { Authorization: 'Bearer ' + sess.access_token } : {}), ...(opt.headers || {}) } });
@@ -1134,8 +1136,14 @@ function chuyenNam(p) {
   q.nam99 = 1;
   return q;
 }
+function tachNam(p) {
+  if (!p || p.tachNam) return p;
+  const y0 = YEARS[0], moi = (o, ys) => Object.fromEntries(Object.entries(o || {}).flatMap(([k, v]) => /^\d{4}\|/.test(k) ? [[k, v]] : ys.map(y => [y + '|' + k, v])));
+  return { ...p, tachNam: 1, quizV: moi(p.quizV, [y0]), calV: moi(p.calV, [y0]), pickAns: moi(p.pickAns, [y0]), icAns: moi(p.icAns, [y0]), mcqAns: moi(p.mcqAns, YEARS),
+    quizDone: (p.quizDone || []).map(x => /^\d{4}\|/.test(x) ? x : y0 + '|' + x) };
+}
 function applyState(p) {
-  p = chuyenNam(chuyenTienDo(p));
+  p = tachNam(chuyenNam(chuyenTienDo(p)));
   seen.clear(); off.clear(); labOff.clear(); xoff.clear(); quizDone.clear();
   [pl1, calV, pickAns, icAns, quizV, mcqAns, notes].forEach(o => Object.keys(o).forEach(k => delete o[k]));
   chot = !!p.chot; year = 2026; lesson = 0;
@@ -1196,8 +1204,8 @@ function checkQuiz(t) {
 function restoreQuizzes() {
   document.querySelectorAll('[data-quiz]').forEach(t => {
     const id = t.dataset.quiz;
-    if (quizV[id] !== undefined) document.getElementById(id).value = quizV[id];
-    if (quizDone.has(id)) checkQuiz(t);
+    if (quizV[kN(id)] !== undefined) document.getElementById(id).value = quizV[kN(id)];
+    if (quizDone.has(kN(id))) checkQuiz(t);
   });
 }
 function saveProgress() {
@@ -1317,14 +1325,14 @@ document.addEventListener('click', ev => {
   else if (t.dataset.l !== undefined) { if (!moBai(+t.dataset.l)) return khoaBai(+t.dataset.l); lesson = +t.dataset.l; render(true); }
   else if (t.dataset.all) { entries().forEach(e => t.dataset.all === 'off' ? off.add(year + e.id) : off.delete(year + e.id)); render(); }
   else if (t.dataset.quiz) {
-    quizDone.add(t.dataset.quiz);
+    quizDone.add(kN(t.dataset.quiz));
     checkQuiz(t);
   }
 });
 document.addEventListener('input', ev => {
   const k = ev.target.dataset.cal;
   if (!k) return;
-  (calV[k] = calV[k] || {})[ev.target.dataset.ci] = Number(ev.target.value) || 0;
+  (calV[kN(k)] = calV[kN(k)] || {})[ev.target.dataset.ci] = Number(ev.target.value) || 0;
   document.getElementById('cal-' + k).innerHTML = calcOut(k);
 });
 document.addEventListener('change', ev => {
@@ -1342,13 +1350,13 @@ document.addEventListener('change', ev => {
   }
   if (ev.target.dataset.pick !== undefined) {
     const i = ev.target.dataset.pick, v = Number(ev.target.value);
-    pickAns[i] = v;
+    pickAns[kN(i)] = v;
     document.getElementById('pick-' + i).textContent = v < 0 ? '' : v === Number(ev.target.dataset.pa) ? '✓' : '✗';
     return;
   }
   if (ev.target.dataset.ica !== undefined) {
     const id = ev.target.dataset.ica, p = IC.find(x => x.id === id);
-    icAns[id] = ev.target.value;
+    icAns[kN(id)] = ev.target.value;
     document.getElementById('ica-' + id).innerHTML = icPhanHoi(p);
     return;
   }
@@ -1361,7 +1369,7 @@ document.addEventListener('click', ev => {
   const b = ev.target.closest('[data-mcq]');
   if (!b) return;
   const id = b.dataset.mcq, q = MCQ[LESSONS[lesson].t][+id.split('-')[1]];
-  mcqAns[id] = +b.dataset.o;
+  mcqAns[kN(id)] = +b.dataset.o;
   document.getElementById('mcq-' + id).outerHTML = mcqOne(id, q);
   const m = document.getElementById('main'), lk = m.querySelector('.lk-dau'); if (lk) { lk.remove(); lkDauBai(m); } // v66: cap nhat khoa lien ket sau khi tra loi
   if (xongBai(lesson)) { const y = scrollY; render(); scrollTo(0, y); } // v67: vua hoan thanh thi mo bai sau tren thanh ben va nut Bai sau
@@ -1378,7 +1386,7 @@ document.addEventListener('click', ev => {
   saveProgress();
 });
 document.addEventListener('input', ev => {
-  if (document.querySelector(`[data-quiz="${ev.target.id}"]`)) quizV[ev.target.id] = ev.target.value;
+  if (document.querySelector(`[data-quiz="${ev.target.id}"]`)) quizV[kN(ev.target.id)] = ev.target.value;
   saveProgress();
 });
 document.addEventListener('change', saveProgress);
