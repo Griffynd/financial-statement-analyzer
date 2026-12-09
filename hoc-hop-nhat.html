@@ -1244,6 +1244,8 @@ function ngayMuaCard() {
 }
 // v91 (Ngo Ba Hung 2026-12-08): so lieu nguon cho bai Hang ton kho noi bo, Co tuc noi bo, NCI (truoc day chi co but toan, khong thay so goc)
 const PL_TK = D.tai_khoan.filter(a => a.nhom !== 'BS').map(a => a.ma);
+// v103 (Ngo Ba Hung 2026-12-09): ghi ro don vi nao trong tap doan dau tu vao cong ty va ty le
+const benGiu = e => `<span style="font-family:var(--sans);white-space:normal;display:block;min-width:120px;text-align:left">${D.so_huu[e].ben_giu.map(h => `${short(h.dv)} ${pcVN(h.ty_le)}`).join(', ')}</span>`;
 const tlTapDoan = e => D.so_huu[e].ben_giu.filter(b => CONSOL.includes(b.dv)).reduce((t, b) => t + b.ty_le, 0);
 function icSoLieu() {
   const c = D.ic[year];
@@ -1253,15 +1255,14 @@ function icSoLieu() {
 function coTucSoLieu() {
   const ds = CONSOL.filter(e => e !== 'M' && D.co_tuc[year][e]);
   if (!ds.length) return '';
-  const rows = ds.map(e => { const ct = D.co_tuc[year][e], tl = tlTapDoan(e); return [short(e), ct, pcVN(tl), ct * tl, ct * (1 - tl)]; });
+  const rows = ds.map(e => { const ct = D.co_tuc[year][e], tl = tlTapDoan(e); return [short(e), benGiu(e), ct, pcVN(tl), ct * tl, ct * (1 - tl)]; });
   return `<div class="card"><h3>Cổ tức các công ty con chia năm ${year}</h3><p>Tỷ lệ là phần các đơn vị trong tập đoàn nắm trực tiếp. Phần của tập đoàn loại với doanh thu tài chính bên nhận, phần còn lại giảm NCI.</p>
-    ${table(['Công ty', 'Cổ tức chia', 'Tỷ lệ tập đoàn nắm', 'Phần tập đoàn', 'Phần NCI'], [...rows, ['Cộng', ...[1, 2, 3, 4].map(i => i === 2 ? '' : rows.reduce((t, r) => t + r[i], 0))]], true)}</div>`;
+    ${table(['Công ty', 'Bên nắm giữ (bên nhận cổ tức)', 'Cổ tức chia', 'Tỷ lệ tập đoàn nắm', 'Phần tập đoàn', 'Phần NCI'], [...rows, ['Cộng', '', ...[2, 3, 4, 5].map(i => i === 3 ? '' : rows.reduce((t, r) => t + r[i], 0))]], true)}</div>`;
 }
 function nciSoLieu() {
   const tb = D.tb[year], n = D.nci_chi_tiet[year];
   const goc = e => n[e] / (1 - D.so_huu[e].bieu_quyet);
-  const benGiu = e => D.so_huu[e].ben_giu.map(h => `${short(h.dv)} ${pcVN(h.ty_le)}`).join(', '); // v102 (Ngo Ba Hung 2026-12-09): ghi ro ai dau tu vao ai
-  const rows = Object.keys(n).map(e => [short(e), `<span style="font-family:var(--sans);white-space:normal;display:block;min-width:120px;text-align:left">${benGiu(e)}</span>`, -['411', '421', ...PL_TK].reduce((t, a) => t + (tb[e][a] || 0), 0), D.lnst[year][e], goc(e) - D.lnst[year][e], goc(e), pcVN(1 - D.so_huu[e].bieu_quyet), n[e]]);
+  const rows = Object.keys(n).map(e => [short(e), benGiu(e), -['411', '421', ...PL_TK].reduce((t, a) => t + (tb[e][a] || 0), 0), D.lnst[year][e], goc(e) - D.lnst[year][e], goc(e), pcVN(1 - D.so_huu[e].bieu_quyet), n[e]]);
   const bt7 = D.but_toan_hop_nhat[year].find(x => x.id === 'E07'), bt8 = D.but_toan_hop_nhat[year].find(x => x.id === 'E08');
   const urp = bt7 ? bt7.dong[0].no : 0, thue = bt8 ? bt8.dong[0].no : 0;
   const bt7t = year > 2024 && D.but_toan_hop_nhat[year - 1] ? D.but_toan_hop_nhat[year - 1].find(x => x.id === 'E07') : null, bt8t = year > 2024 && D.but_toan_hop_nhat[year - 1] ? D.but_toan_hop_nhat[year - 1].find(x => x.id === 'E08') : null;
