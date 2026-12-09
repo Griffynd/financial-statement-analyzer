@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v113 | 2026-12-09 | Trang đầu có nút "Hướng dẫn học" (mở bộ slide hướng dẫn), sửa "42 bài" thành "33 bài". Bộ slide hướng dẫn thêm 2 slide: cách dùng 📌 Ghim (khung bên cạnh hoặc dưới màn hình, đổi, bỏ ghim, kéo xem bảng rộng) và 📝 Ghi chú (ghi chú phần, ghi chú chung, ẩn ghi chú, lưu theo năm và tài khoản). |
 | v112 | 2026-12-09 | Thêm bộ slide Hướng dẫn học trên website (13 slide): lộ trình 33 bài, các bước trong một bài, chốt số, lưu theo năm, công cụ trong bài, WP mẫu, file Excel luyện tập. Xóa 9 file slide thừa bai-34 đến bai-42. |
 | v111 | 2026-12-09 | Bỏ nhóm 8 bài theo Phụ lục 3 TT202 (bài 34 đến 41), cùng lý thuyết, trắc nghiệm, lời dẫn của các bài; còn 33 bài. Tiến độ của các bài này bị bỏ khỏi bản lưu. |
 | v110 | 2026-12-09 | Bài Bắt lỗi bảng hợp nhất: bỏ tình huống và nguyên nhân về BCC, vì đã không còn bài BCC. Bảng đổi tài khoản TT99 ghi 2281 không có bài riêng. |

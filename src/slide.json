@@ -297,11 +297,11 @@
                         "dong": [
                             [
                                 "📌 Ghim",
-                                "Ghim một bảng lên trên để vừa xem vừa làm; kéo chuột để xem bảng nhiều cột; Bỏ ghim để tắt"
+                                "Đưa một phần sang khung bên cạnh để vừa xem vừa làm (xem slide sau)"
                             ],
                             [
                                 "📝 Ghi chú phần này",
-                                "Ghi chú riêng cho từng phần, lưu cùng tiến độ"
+                                "Ghi chú riêng cho từng phần của bài (xem slide sau)"
                             ],
                             [
                                 "Ẩn ghi chú",
@@ -321,6 +321,52 @@
                             ]
                         ]
                     }
+                },
+                {
+                    "t": "📌 Ghim: vừa xem bảng vừa làm bài",
+                    "buoc": [
+                        "Bấm 📌 Ghim ở góc phần cần xem",
+                        "Phần đó hiện ở khung riêng",
+                        "Cuộn bài làm câu hỏi",
+                        "Bấm ✕ hoặc Đang ghim để bỏ"
+                    ],
+                    "y": [
+                        "Màn hình rộng: khung ghim là cột bên phải. Laptop nhỏ, điện thoại: khung nằm ở dưới màn hình.",
+                        "Mỗi lúc ghim một phần; bấm Ghim ở phần khác là đổi sang phần đó. Sang bài khác thì tự bỏ ghim.",
+                        "Khung ghim chỉ để xem: bật, tắt bút toán trong bài thì bảng ghim tự cập nhật. Bảng nhiều cột: giữ chuột và kéo ngang để xem."
+                    ]
+                },
+                {
+                    "t": "📝 Ghi chú: ghi lại chỗ cần nhớ",
+                    "bang": {
+                        "cot": [
+                            "Loại",
+                            "Ở đâu",
+                            "Ghi chú"
+                        ],
+                        "dong": [
+                            [
+                                "Ghi chú phần này",
+                                "Cuối mỗi phần của bài",
+                                "Bấm để mở ô, gõ là tự lưu. Phần đã có ghi chú tự mở sẵn và ghi “(đã có)”"
+                            ],
+                            [
+                                "Ghi chú chung của bài",
+                                "Cuối bài",
+                                "Tóm tắt, câu hỏi còn vướng của cả bài"
+                            ],
+                            [
+                                "Ẩn ghi chú",
+                                "Đầu bài",
+                                "Ẩn, hiện toàn bộ ô ghi chú khi muốn đọc gọn"
+                            ]
+                        ]
+                    },
+                    "y": [
+                        "Bài 1 đến 11: ghi chú năm 2026 và 2027 riêng. Phần Lý thuyết đang gập vẫn báo “📝 có ghi chú”.",
+                        "Đã đăng nhập: ghi chú lưu theo tài khoản, mở máy khác vẫn thấy. Chưa đăng nhập: chỉ lưu trên trình duyệt này.",
+                        "Xóa tiến độ đã lưu cũng xóa luôn ghi chú."
+                    ]
                 },
                 {
                     "t": "Hồ sơ làm việc (WP) mẫu",
