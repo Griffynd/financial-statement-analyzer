@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v104 | 2026-12-09 | Bài Cổ tức nội bộ: bảng cổ tức các công ty con thêm cột bên nắm giữ (bên nhận cổ tức và tỷ lệ). |
 | v103 | 2026-12-09 | Bài Cổ đông không kiểm soát: bảng số liệu từng công ty con thêm cột bên nắm giữ (đơn vị nào trong tập đoàn đầu tư và tỷ lệ). |
 | v102 | 2026-12-09 | Ma trận công nợ: ô chọn cách xử lý không giãn theo phương án dài nhất, bảng luyện tập vừa khung, thấy cột giải thích không cần kéo ngang. |
 | v101 | 2026-12-09 | Khung ghim: bảng nhiều cột cuộn ngang được (bỏ inert, chỉ khóa ô nhập, nút, link); máy tính kéo chuột để xem ngang. Script phát hành gọi py thay cho python. |
