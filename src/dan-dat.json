@@ -15,7 +15,7 @@
   "E02": {
     "tinh_huong": "Đại An mua 70% Cát Tường và trả giá phí cao hơn 70% tài sản thuần của Cát Tường tại ngày mua. 30% còn lại thuộc cổ đông bên ngoài.",
     "vi_sao": "Tập đoàn kiểm soát Cát Tường nên cộng 100% tài sản, nợ của Cát Tường. Nhưng chỉ 70% vốn chủ là của tập đoàn. Phần vốn chủ còn lại phải trình bày riêng là NCI. Phần giá phí trả cao hơn tài sản thuần là khoản trả cho kỳ vọng sinh lời, ghi thành LTTM (TT202 Điều 10 khoản 9, Điều 14, 16, 22).",
-    "cach_nghi": "Bước 1: lấy tài sản thuần ngày mua của Cát Tường. Bước 2: phần của tập đoàn = 70% × tài sản thuần; LTTM = giá phí − phần đó. Bước 3: NCI = 30% × tài sản thuần. Bút toán: Nợ vốn chủ ngày mua của Cát Tường (100%), Nợ 269 LTTM; Có 221 (giá phí), Có 429 NCI. Kiểm tra: tổng Nợ phải bằng tổng Có.",
+    "cach_nghi": "Bước 1: lấy tài sản thuần ngày mua của Cát Tường. Bước 2: phần của tập đoàn = 70% × tài sản thuần; LTTM = giá phí − phần đó. Bước 3: NCI = 30% × tài sản thuần. Bút toán: Nợ vốn chủ ngày mua của Cát Tường (100%), Nợ 279 LTTM; Có 221 (giá phí), Có 429 NCI. Kiểm tra: tổng Nợ phải bằng tổng Có.",
     "neu_khong": "Khoản đầu tư bị tính trùng; LTTM không xuất hiện; vốn chủ của tập đoàn bị lẫn cả phần của cổ đông bên ngoài."
   },
   "E03": {
@@ -27,13 +27,13 @@
   "E04a": {
     "tinh_huong": "Năm trước đã phân bổ một phần LTTM vào chi phí. Bút toán đó chỉ nằm trên bảng hợp nhất năm trước, không nằm trên sổ của đơn vị nào.",
     "vi_sao": "Bảng hợp nhất năm nay được lập lại từ báo cáo riêng, nên các bút toán năm trước không tự mang sang. Phần LTTM đã phân bổ các năm trước đã làm giảm lợi nhuận lũy kế, nay phải ghi lại vào lợi nhuận sau thuế chưa phân phối đầu kỳ (TT202 Điều 20).",
-    "cach_nghi": "Lấy số LTTM đã phân bổ lũy kế đến cuối năm trước. Ghi Nợ 421 (chứ không ghi Nợ 642, vì chi phí đó thuộc năm trước), Có 269 (giảm LTTM).",
-    "neu_khong": "Giá trị LTTM còn lại bị phóng to; lợi nhuận chưa phân phối đầu năm 2025 không khớp với số cuối năm 2024 đã chốt."
+    "cach_nghi": "Lấy số LTTM đã phân bổ lũy kế đến cuối năm trước. Ghi Nợ 421 (chứ không ghi Nợ 642, vì chi phí đó thuộc năm trước), Có 279 (giảm LTTM).",
+    "neu_khong": "Giá trị LTTM còn lại bị phóng to; lợi nhuận chưa phân phối đầu năm 2027 không khớp với số cuối năm 2026 đã chốt."
   },
   "E04": {
     "tinh_huong": "LTTM là tài sản trên bảng hợp nhất. Theo VAS 11 đoạn 53 và TT202 Điều 10 khoản 9 điểm a, Điều 20, LTTM được phân bổ dần vào chi phí trong tối đa 10 năm.",
     "vi_sao": "LTTM chỉ có trên hợp nhất, không đơn vị nào tự ghi chi phí phân bổ, nên kế toán hợp nhất phải tự ghi (TT202 Điều 20).",
-    "cach_nghi": "Chi phí năm nay = tổng LTTM của các công ty con ÷ 10 năm. Ghi Nợ 642 (chi phí quản lý), Có 269 (giảm LTTM). Không ghi thuế hoãn lại phải trả cho LTTM (TT202 Điều 18 khoản 2).",
+    "cach_nghi": "Chi phí năm nay = tổng LTTM của các công ty con ÷ 10 năm. Ghi Nợ 642 (chi phí quản lý), Có 279 (giảm LTTM). Không ghi thuế hoãn lại phải trả cho LTTM (TT202 Điều 18 khoản 2).",
     "neu_khong": "Chi phí của tập đoàn thiếu, lợi nhuận bị cao hơn thực tế; LTTM không giảm theo thời gian."
   },
   "E05": {
@@ -45,7 +45,7 @@
   "E06a": {
     "tinh_huong": "Cuối năm trước, hàng Đại An mua nội bộ còn tồn kho nên lãi nội bộ đã bị loại khỏi hàng tồn kho trên hợp nhất. Năm nay lô hàng đó đã bán ra ngoài.",
     "vi_sao": "Khi hàng bán cho bên ngoài thì phần lãi nội bộ năm trước trở thành lãi thật của tập đoàn trong năm nay. Bảng hợp nhất lập lại từ đầu, nên phải vừa ghi lại phần đã loại năm trước vào lợi nhuận đầu kỳ, vừa ghi nhận phần lãi đó vào năm nay (TT202 Điều 26).",
-    "cach_nghi": "Lấy số lãi chưa thực hiện cuối năm trước (E07 năm 2024). Ghi Nợ 421 đầu kỳ, Có 632 (giảm giá vốn năm nay).",
+    "cach_nghi": "Lấy số lãi chưa thực hiện cuối năm trước (E07 năm 2026). Ghi Nợ 421 đầu kỳ, Có 632 (giảm giá vốn năm nay).",
     "neu_khong": "Lợi nhuận năm nay thiếu phần lãi đã thực hiện, còn lợi nhuận chưa phân phối đầu kỳ không khớp số đã chốt năm trước."
   },
   "E06b": {
@@ -67,7 +67,7 @@
     "neu_khong": "Chi phí thuế hợp nhất không khớp với lợi nhuận kế toán hợp nhất, và thiếu tài sản thuế hoãn lại."
   },
   "E09a": {
-    "tinh_huong": "Đối chiếu công nợ cuối năm: Cát Tường ghi phải thu Đại An nhiều hơn số Đại An ghi phải trả 150. Nguyên nhân: ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu.",
+    "tinh_huong": "Đối chiếu công nợ cuối năm: Cát Tường ghi phải thu Đại An nhiều hơn số Đại An ghi phải trả 150. Nguyên nhân: ngày 31/12/2027 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2028 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2027 Cát Tường chưa ghi giảm phải thu.",
     "vi_sao": "Hai bên phải khớp số thì mới bù trừ được. Không được bù trừ ép cho khớp: phải tìm nguyên nhân rồi điều chỉnh theo nguyên nhân đó (TT202 Điều 32 khoản 2). Ở đây tiền đã rời tài khoản Đại An nhưng chưa về tài khoản Cát Tường, tức là tiền đang chuyển.",
     "cach_nghi": "Lập ma trận đối chiếu (WP 23300.T01), xác định chênh lệch và nguyên nhân. Điều chỉnh bên chưa ghi: Nợ 113 tiền đang chuyển, Có 131 phải thu khách hàng của Cát Tường, số 150. Sau bước này hai bên khớp nhau.",
     "neu_khong": "E09 sẽ để lại một khoản lệch 150 không có chủ; tiền của tập đoàn bị thiếu đúng khoản đang trên đường chuyển."
@@ -117,7 +117,7 @@
   "E15": {
     "tinh_huong": "Báo cáo kết quả hợp nhất đang cộng 100% lợi nhuận của mọi công ty con, kể cả công ty tập đoàn chỉ nắm 51%.",
     "vi_sao": "Lợi nhuận phải tách thành hai phần: phần của cổ đông công ty mẹ và phần của cổ đông không kiểm soát. Phần của NCI được tính trên lợi nhuận đã điều chỉnh: nếu công ty con là bên bán hàng có lãi chưa thực hiện, thì loại lãi đó trước rồi mới nhân tỷ lệ (TT202 Điều 21, 22).",
-    "cach_nghi": "Với từng công ty con: lợi nhuận sau thuế đã điều chỉnh × tỷ lệ NCI (WP 23700.T09), rồi cộng lại. Ghi Nợ dòng \"Lợi nhuận của cổ đông không kiểm soát\" trên báo cáo kết quả (NCI), Có 429 NCI trên bảng cân đối.",
+    "cach_nghi": "Với từng công ty con: lợi nhuận sau thuế đã điều chỉnh × tỷ lệ NCI (WP 23700.T09), rồi cộng lại. Ghi Nợ dòng \"Lợi nhuận của cổ đông không kiểm soát\" trên báo cáo kết quả (NCI), Có 429 NCI trên báo cáo tình hình tài chính.",
     "neu_khong": "Lợi nhuận của cổ đông công ty mẹ và EPS bị phóng to; NCI cuối kỳ thiếu phần lãi năm nay."
   },
   "E16a": {

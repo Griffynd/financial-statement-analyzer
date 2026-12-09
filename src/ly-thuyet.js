@@ -33,9 +33,9 @@ const LY_THUYET = {
       'Số loại trừ chỉ lấy vốn chủ tại ngày mua. Lãi của con sau ngày mua không bị loại mà chia cho công ty mẹ và cổ đông không kiểm soát theo tỷ lệ.',
     ],
     b: [
-      'Loại trừ: Nợ 411, 421 và các quỹ (phần của mẹ tại ngày mua), Nợ 269 lợi thế thương mại / Có 221 đầu tư vào công ty con',
-      'Phân bổ năm nay: Nợ 642 / Có 269',
-      'Phân bổ lũy kế các năm trước: Nợ 421 / Có 269',
+      'Loại trừ: Nợ 411, 421 và các quỹ (phần của mẹ tại ngày mua), Nợ 279 lợi thế thương mại / Có 221 đầu tư vào công ty con',
+      'Phân bổ năm nay: Nợ 642 / Có 279',
+      'Phân bổ lũy kế các năm trước: Nợ 421 / Có 279',
     ],
     c: 'VAS 11 đoạn 24, 36, 50, 53; VAS 25 đoạn 12; Thông tư 202/2014/TT-BTC Điều 10 khoản 7 đến 9, Điều 14, Điều 16, Điều 20.',
   },
@@ -126,7 +126,7 @@ const LY_THUYET = {
     n: [
       'Mỗi bút toán điều chỉnh chỉ ghi trên bảng hợp nhất, không ghi vào sổ của đơn vị nào.',
       'Sau điều chỉnh, các tài khoản nội bộ (đầu tư vào công ty con, phải thu, phải trả, vay nội bộ) phải về 0.',
-      'Bảng cân đối hợp nhất phải cân: tổng tài sản bằng tổng nguồn vốn.',
+      'Báo cáo tình hình tài chính hợp nhất phải cân: tổng tài sản bằng tổng nguồn vốn.',
       'Năm sau phải lập lại các bút toán của năm trước, phần ảnh hưởng tới lãi lỗ năm trước được ghi qua lợi nhuận chưa phân phối đầu kỳ.',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 11, Điều 12, Điều 33.',
@@ -134,7 +134,7 @@ const LY_THUYET = {
   'Báo cáo hợp nhất': {
     y: 'Từ bảng hợp nhất lập ra bộ báo cáo tài chính hợp nhất, trình bày theo mẫu như báo cáo của một doanh nghiệp.',
     n: [
-      'Bộ báo cáo gồm Bảng cân đối kế toán, Báo cáo kết quả kinh doanh, Báo cáo lưu chuyển tiền tệ và Thuyết minh hợp nhất.',
+      'Bộ báo cáo gồm Báo cáo tình hình tài chính, Báo cáo kết quả kinh doanh, Báo cáo lưu chuyển tiền tệ và Thuyết minh hợp nhất.',
       'Vốn chủ sở hữu và lợi nhuận sau thuế đều tách phần của chủ sở hữu công ty mẹ và phần của cổ đông không kiểm soát.',
       'Lợi thế thương mại và khoản đầu tư vào liên kết theo phương pháp vốn chủ là những dòng chỉ có trên báo cáo hợp nhất.',
       'Số cuối kỳ được chốt làm số đầu kỳ của năm sau.',
@@ -340,7 +340,7 @@ const LY_THUYET = {
   'Thay đổi theo TT99': {
     y: 'Thông tư 99/2025/TT-BTC thay Thông tư 200/2014/TT-BTC từ năm tài chính bắt đầu ngày 01/01/2026, nên tên và mã một số tài khoản, chỉ tiêu thay đổi.',
     n: [
-      'Báo cáo năm 2025 vẫn theo TT200, nên các bài dùng tên tài khoản của TT200.',
+      'Bộ số các bài là năm 2026, 2027 nên dùng tài khoản, tên và mã báo cáo theo TT99; số dư ngày mua 31/12/2025 lập theo TT200 được chuyển sang TT99 đầu năm 2026.',
       'TT99 không thay TT202: báo cáo hợp nhất vẫn làm theo pháp luật về báo cáo tài chính hợp nhất.',
       'Khi chuyển sang TT99, phải đổi mã chỉ tiêu và đối chiếu các tài khoản có thay đổi tên, nội dung.',
     ],
@@ -381,7 +381,7 @@ const LY_THUYET = {
       'Các năm sau khấu hao thêm phần chênh lệch, và phần lãi của cổ đông không kiểm soát tính trên lợi nhuận đã trừ khấu hao thêm.',
     ],
     b: [
-      'Loại trừ đầu tư: Nợ 4111, Nợ 421, Nợ 211 – Phần chênh lệch giá trị hợp lý, Nợ 269 / Có 221, Có 429',
+      'Loại trừ đầu tư: Nợ 4111, Nợ 421, Nợ 211 – Phần chênh lệch giá trị hợp lý, Nợ 279 / Có 221, Có 429',
       'Khấu hao thêm: Nợ 642 / Có 214',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 14, 16, 19; Phụ lục 3 Ví dụ 4.',
@@ -464,7 +464,7 @@ const LY_THUYET = {
       'Lãi chưa thực hiện do cấp 2 bán thì NCI chịu theo tỷ lệ NCI tại cấp 2.',
     ],
     b: [
-      'Bỏ phần LTTM của NCI cấp 1: Nợ 429 / Có 269',
+      'Bỏ phần LTTM của NCI cấp 1: Nợ 429 / Có 279',
       'Tính lại NCI cấp 1 sau khi loại cổ tức cấp 2: Nợ 429 / Có NCI – Lãi của NCI',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 44, 45; Phụ lục 3 Ví dụ 16.',
