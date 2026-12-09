@@ -190,6 +190,8 @@ details.chon[open] > summary { margin-bottom: 10px; border-bottom: 1px solid var
 .pl-row strong { margin-right: 8px; }
 .pl-row .mcq-o { display: inline-block; width: auto; min-height: 40px; margin: 6px 6px 0 0; }
 .classify select { padding: 4px 6px; border: 1px solid var(--ke); border-radius: var(--bo); background: var(--mat); }
+/* v101 (Ngo Ba Hung 2026-12-09): o chon khong gian theo phuong an dai nhat, de cot giai thich con cho; danh sach xo xuong van hien du chu */
+.classify td select { width: 100%; min-width: 130px; max-width: 190px; text-overflow: ellipsis; }
 .tree { display: grid; gap: 8px; }
 .node { padding: 8px 12px; border: 1px solid var(--muc-nhat); border-radius: var(--bo); background: var(--mat); }
 .node small { display: block; color: var(--muc-nhat); }
