@@ -480,9 +480,9 @@ const LESSONS = [
         <div class="card classify"><h3>Luyện tập: mỗi cặp xử lý thế nào?</h3>
           <p>Chọn cách xử lý cho từng cặp. Mỗi chênh lệch phải có nguyên nhân trước; sau đó hoặc ghi bút toán theo đúng nguyên nhân, hoặc để lại và giải thích nếu thỏa điều kiện ngưỡng ở khung trên. Có hai phương án luôn sai: bù trừ cho khớp và đưa chênh lệch vào chi phí khi chưa rõ bản chất.</p>
           ${table(['Cặp', 'Chênh lệch', 'Tình huống', 'Cách xử lý', ''], IC.filter(p => p.pt !== p.ptr).map(p => [
-            `${short(p.thu)} – ${short(p.tra)}`, p.pt - p.ptr, `<span style="font-family:var(--sans);white-space:normal;display:block;min-width:220px;text-align:left">${p.vd.split('.')[0]}.</span>`,
+            `${short(p.thu)} – ${short(p.tra)}`, p.pt - p.ptr, `<span style="font-family:var(--sans);white-space:normal;display:block;min-width:150px;text-align:left">${p.vd.split('.')[0]}.</span>`,
             `<select data-ica="${p.id}" aria-label="Cách xử lý cặp ${short(p.thu)} và ${short(p.tra)}">${['', ...IC_PA].map(o => `<option value="${o}" ${(icAns[p.id] || '') === o ? 'selected' : ''}>${o || 'Chọn'}</option>`).join('')}</select>`,
-            `<span id="ica-${p.id}" style="font-family:var(--sans);white-space:normal;display:block;min-width:200px;text-align:left">${icPhanHoi(p)}</span>`]))}</div>
+            `<span id="ica-${p.id}" style="font-family:var(--sans);white-space:normal;display:block;min-width:150px;text-align:left">${icPhanHoi(p)}</span>`]))}</div>
         <div class="card"><h3>Sau xử lý</h3>
           ${table(['Tổng các cặp', 'Phải thu', 'Phải trả', 'Chênh lệch'], [['Trước xử lý', tongPT, tongPTr, tongPT - tongPTr], ['Sau xử lý', sauPT, sauPTr, sauPT - sauPTr]])}
           <p style="margin-top:10px">Loại trừ phần bằng nhau theo từng cặp tài khoản:</p>${table(['Tài khoản', 'Nợ', 'Có'], Object.keys(IC_TK).flatMap(k => { const v = IC.filter(p => p.tk === k).reduce((t, p) => t + Math.min(p.ptS, p.ptrS), 0); return v ? [['Nợ ' + IC_TK[k][1], v, 0], ['Có ' + IC_TK[k][0], 0, v]] : []; }))}<p style="margin-top:10px">Tổng loại trừ ${fmt(sauPTr)}. Phần còn lại ${fmt(sauPT - sauPTr)} là cặp Cát Tường và Bảo Tín, lệch do phí ngân hàng, được ghi vào danh sách chênh lệch còn lại.</p></div>
