@@ -1000,13 +1000,27 @@ function veGhim() {
   b.querySelectorAll('.ghi-phan, .nut-ghim, .co, [id]').forEach(e => e.classList.contains('ghi-phan') || e.classList.contains('nut-ghim') || e.classList.contains('co') ? e.remove() : e.removeAttribute('id'));
   if (b.matches('details')) { b.open = true; b.querySelector(':scope > summary').hidden = true; }
   const hd = b.querySelector('h2:not([hidden]), h3'); if (hd && hd.textContent.trim() === c.dataset.ten) hd.hidden = true; // tieu de da nam o dau khung
-  a.innerHTML = `<div class="ghim-dau"><strong>📌 ${esc(c.dataset.ten)}</strong><button type="button" id="bo-ghim" aria-label="Bỏ ghim">✕</button></div><div class="ghim-nd" inert></div>`;
+  a.innerHTML = `<div class="ghim-dau"><strong>📌 ${esc(c.dataset.ten)}</strong><button type="button" id="bo-ghim" aria-label="Bỏ ghim">✕</button></div><div class="ghim-nd"></div>`;
+  // v101 (Ngo Ba Hung 2026-12-09): bo inert vi inert chan cuon bang rong; chi khoa o nhap, nut, link
+  b.querySelectorAll('input, select, textarea, button').forEach(e => { e.disabled = true; e.tabIndex = -1; });
+  b.querySelectorAll('a[href], [tabindex]').forEach(e => e.tabIndex = -1);
   a.querySelector('.ghim-nd').append(b);
   a.hidden = false; document.body.classList.add('co-ghim');
   // Phan dang ghim tu ve lai mot phan (bang, chon but toan) thi chep lai
   ghimObs = new MutationObserver(lamMoiGhim);
   ghimObs.observe(c, { subtree: true, childList: true, characterData: true });
 }
+// v101 (Ngo Ba Hung 2026-12-09): keo chuot de xem bang rong trong khung ghim
+let keoGhim = null;
+document.addEventListener('pointerdown', ev => {
+  if (ev.pointerType !== 'mouse' || ev.button) return;
+  let e = ev.target.closest('.ghim-nd *');
+  while (e && !e.matches('.ghim-nd') && !(e.scrollWidth > e.clientWidth + 1 && getComputedStyle(e).overflowX !== 'visible')) e = e.parentElement;
+  if (!e || e.matches('.ghim-nd')) return;
+  keoGhim = { e, x: ev.clientX, l: e.scrollLeft }; e.classList.add('dang-keo');
+});
+document.addEventListener('pointermove', ev => { if (keoGhim) keoGhim.e.scrollLeft = keoGhim.l - (ev.clientX - keoGhim.x); });
+document.addEventListener('pointerup', () => { if (keoGhim) keoGhim.e.classList.remove('dang-keo'); keoGhim = null; });
 const lamMoiGhim = () => { if (ghimK === null) return; clearTimeout(ghimTimer); ghimTimer = setTimeout(veGhim, 150); };
 document.addEventListener('change', lamMoiGhim);
 document.addEventListener('click', ev => {
