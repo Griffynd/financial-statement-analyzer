@@ -4,6 +4,7 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v112 | 2026-12-09 | Thêm bộ slide Hướng dẫn học trên website (13 slide): lộ trình 33 bài, các bước trong một bài, chốt số, lưu theo năm, công cụ trong bài, WP mẫu, file Excel luyện tập. Xóa 9 file slide thừa bai-34 đến bai-42. |
 | v111 | 2026-12-09 | Bỏ nhóm 8 bài theo Phụ lục 3 TT202 (bài 34 đến 41), cùng lý thuyết, trắc nghiệm, lời dẫn của các bài; còn 33 bài. Tiến độ của các bài này bị bỏ khỏi bản lưu. |
 | v110 | 2026-12-09 | Bài Bắt lỗi bảng hợp nhất: bỏ tình huống và nguyên nhân về BCC, vì đã không còn bài BCC. Bảng đổi tài khoản TT99 ghi 2281 không có bài riêng. |
 | v109 | 2026-12-09 | Bỏ bài Lưu chuyển tiền tệ hợp nhất (bài 29 cũ, chuyên đề), cùng lý thuyết và câu trắc nghiệm của bài; còn 41 bài. Tiến độ và ghi chú đã lưu tự dời số bài. Bài Lưu chuyển tiền khi mua, bán con giữ nguyên, liên kết đầu bài trỏ về Báo cáo hợp nhất. |

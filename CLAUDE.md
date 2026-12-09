@@ -10,7 +10,7 @@ Web tĩnh trên GitHub Pages, repo công khai. Trả lời tiếng Việt, user 
 | `src/giao-dien.css` | Toàn bộ CSS |
 | `src/bai-hoc.js` | Nội dung bài và code (không gồm bộ số) |
 | `src/du-lieu.json` | Bộ số giả. Sinh bởi script **ở máy, không có trên repo**: `D:\Antigravity\Tai lieu hoc hop nhat\Data hoc hop nhat\gen_data_hop_nhat_Vx.py` |
-| `D:\Antigravity\Tai lieu hoc hop nhat\` (ngoài repo) | Data sinh số, `Template WPs\`, `financial-statement-analyzer\`, `_plans\` (kế hoạch + tóm tắt session của web). Chuyển từ `D:\Claude\PVN - TT99` ngày 2026-12-07: đường dẫn cũ trong `_plans` hiểu là thư mục này |
+| `D:\Antigravity\Tai lieu hoc hop nhat\` (ngoài repo) | Data sinh số, `Template WPs\`, `learning consolidation\`, `_plans\` (kế hoạch + tóm tắt session của web). Chuyển từ `D:\Claude\PVN - TT99` ngày 2026-12-07: đường dẫn cũ trong `_plans` hiểu là thư mục này |
 | `src/index.html` | Trang đầu |
 | `hoc-hop-nhat.html`, `index.html` | **File sinh ra**, không sửa tay. Chạy `python build.py` |
 | `*_Vx.html` cũ | Bản cũ, giữ để link cũ không gãy, không sửa |
