@@ -1,5 +1,5 @@
 # Tao boi: Ngo Ba Hung - Ngay: 2026-12-03 (v57)
-# Doc cac file WP mau (gia tri da tinh) trong wp/ va wp/2024/, ghi wp/xem.json va wp/2024/xem.json
+# Doc cac file WP mau (gia tri da tinh) trong wp/ va wp/2026/, ghi wp/xem.json va wp/2026/xem.json
 # de trang hoc mo xem sheet ngay tren web, khong can tai file.
 # Chay lai moi khi doi file WP: python -X utf8 -I tao-wp-xem.py
 import glob, json, os, re, datetime
@@ -15,7 +15,7 @@ def o(v):
     return v
 
 
-for thu in ('wp', 'wp/2024'):
+for thu in ('wp', 'wp/2026'):
     kq = {}
     for f in sorted(f for f in glob.glob(thu + '/*.xlsx') if not re.search(r' V\d+\.xlsx$', f)):
         ma = os.path.basename(f).split(' ')[0]

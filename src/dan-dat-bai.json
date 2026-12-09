@@ -4,8 +4,8 @@
   "Ghi hết LTTM còn lại": {
    "t": "Công ty con không còn hoạt động liên tục, ví dụ sắp giải thể. LTTM gốc 1.000, đã phân bổ 600, trên hợp nhất còn 400.",
    "v": "TT99 Điều 24 khoản 8: khi không còn hoạt động liên tục, công ty mẹ dừng ghi nhận LTTM trên BCTC hợp nhất, phần chưa phân bổ hết tính ngay vào chi phí quản lý doanh nghiệp, không phân bổ tiếp.",
-   "c": "Phần còn lại = gốc − đã phân bổ = 1.000 − 600 = 400. Ghi Nợ 642 (chi phí kỳ này), Có 269 (xóa hết LTTM).",
-   "n": "Bảng cân đối giữ một tài sản không còn giá trị; chi phí kỳ này thấp hơn thực tế."
+   "c": "Phần còn lại = gốc − đã phân bổ = 1.000 − 600 = 400. Ghi Nợ 642 (chi phí kỳ này), Có 279 (xóa hết LTTM).",
+   "n": "Báo cáo tình hình tài chính giữ một tài sản không còn giá trị; chi phí kỳ này thấp hơn thực tế."
   }
  },
  "Cổ tức nội bộ": {
@@ -195,7 +195,7 @@
    "t": "Đại An có khoản phải thu Cát Tường quá hạn, đã trích dự phòng 100 trên sổ riêng: Nợ 642 100, Có 2293 100.",
    "v": "Khoản phải thu Cát Tường đã bị loại với khoản phải trả tương ứng (TT202 Điều 32 khoản 1), nên trên hợp nhất không còn khoản phải thu để dự phòng. TT202 Điều 34, 35 yêu cầu loại dự phòng phải thu khó đòi phát sinh từ giao dịch nội bộ.",
    "c": "Bước 1: lấy số dự phòng cho khoản phải thu nội bộ: 100. Bước 2: xóa số dư: Nợ 2293 100. Bước 3: xóa chi phí đã ghi trong năm: Có 642 100.",
-   "n": "Chi phí quản lý cao hơn 100, lợi nhuận thấp hơn 100; bảng cân đối còn dự phòng 100 cho một khoản không tồn tại."
+   "n": "Chi phí quản lý cao hơn 100, lợi nhuận thấp hơn 100; báo cáo tình hình tài chính còn dự phòng 100 cho một khoản không tồn tại."
   },
   "Thuế hoãn lại": {
    "t": "Sau khi hoàn dự phòng, lợi nhuận hợp nhất cao hơn 100 so với lợi nhuận Đại An đã dùng để tính thuế (Đại An đã trừ 100 chi phí dự phòng).",
@@ -327,7 +327,7 @@
    "t": "Đại An ghi tòa nhà là bất động sản đầu tư (217), vì đang cho Bảo Tín thuê.",
    "v": "VAS 05 đoạn 12: bất động sản cho công ty mẹ hoặc công ty con khác trong tập đoàn thuê không được coi là bất động sản đầu tư trên BCTC hợp nhất của tập đoàn; trên hợp nhất tòa nhà do tập đoàn tự sử dụng nên là TSCĐ.",
    "c": "Chuyển nguyên giá: Nợ 211, Có 217 số 800. Chuyển hao mòn: Nợ 2147, Có 2141 số 300. Doanh thu và chi phí thuê cũng phải loại.",
-   "n": "Tài sản bị trình bày sai loại, sai chỉ tiêu trên bảng cân đối."
+   "n": "Tài sản bị trình bày sai loại, sai chỉ tiêu trên báo cáo tình hình tài chính."
   },
   "Loại doanh thu và chi phí thuê": {
    "t": "Đại An cho Bảo Tín thuê tòa nhà, tiền thuê năm nay 60: Đại An ghi doanh thu cho thuê, Bảo Tín ghi chi phí quản lý.",
@@ -364,7 +364,7 @@
   "Loại trừ đầu tư, ghi tăng TSCĐ": {
    "t": "A mua 80% B với giá 18.000. Tài sản thuần trên sổ B là 20.000, nhưng giá trị hợp lý là 21.000: TSCĐ cao hơn sổ sách 1.000.",
    "v": "LTTM và NCI phải tính trên giá trị hợp lý. Phần chênh 1.000 không có trên sổ của B nên phải ghi thẳng vào TSCĐ trên hợp nhất (TT202 Điều 10 khoản 7, 9, Điều 19).",
-   "c": "Phần của A: 80% × 21.000 = 16.800; LTTM = 18.000 − 16.800 = 1.200. Loại 80% vốn trên sổ (Nợ 4111, 421), Nợ 211 số 1.000, Nợ 269 số 1.200; Có 221 số 18.000; Có 429 số 200 (20% phần chênh lệch).",
+   "c": "Phần của A: 80% × 21.000 = 16.800; LTTM = 18.000 − 16.800 = 1.200. Loại 80% vốn trên sổ (Nợ 4111, 421), Nợ 211 số 1.000, Nợ 279 số 1.200; Có 221 số 18.000; Có 429 số 200 (20% phần chênh lệch).",
    "n": "LTTM bị tính thừa 800; TSCĐ hợp nhất thấp hơn giá trị hợp lý."
   },
   "Tách NCI phần trên sổ": {
@@ -510,7 +510,7 @@
   "Loại trừ đầu tư vào Z": {
    "t": "Giá phí khoản đầu tư vào Z đã là 460 tỷ. Z có 100 cổ phiếu, 10 là cổ phiếu quỹ; X giữ 46 trên 90 cổ phiếu đang lưu hành.",
    "v": "Loại trừ như mua công ty con (TT202 Điều 14, 16), tỷ lệ tính trên cổ phiếu đang lưu hành 46/90 vì cổ phiếu quỹ không có quyền biểu quyết (TT202 Điều 17 khoản 2).",
-   "c": "Bước 1: phần của X trong từng dòng vốn Z theo 46/90: vốn góp 102, LNCPP 164, cổ phiếu quỹ (51); tài sản thuần = 102 + 164 − 51 = 215. Bước 2: LTTM = 460 − 215 = 245, Nợ 269 245. Bước 3: Nợ 4111 102, Nợ 421 164, Có 419 51, Có 221 460.",
+   "c": "Bước 1: phần của X trong từng dòng vốn Z theo 46/90: vốn góp 102, LNCPP 164, cổ phiếu quỹ (51); tài sản thuần = 102 + 164 − 51 = 215. Bước 2: LTTM = 460 − 215 = 245, Nợ 279 245. Bước 3: Nợ 4111 102, Nợ 421 164, Có 419 51, Có 221 460.",
    "n": "Khoản đầu tư 460 tỷ và vốn của Z bị tính trùng trên hợp nhất."
   },
   "Tách NCI của Z": {
@@ -523,7 +523,7 @@
    "t": "Z có 20 triệu cổ phiếu, X giữ 9,2 triệu (46%). Ngày 1/1/20X5 Z mua lại 10% làm cổ phiếu quỹ, còn 18 triệu cổ phiếu đang lưu hành (90 phần). X có 46/90 = 51,1% nên Z thành công ty con từ ngày này; cổ đông ngoài còn 44/90 = 48,9%. Năm 20X5 Z lãi 110 tỷ.",
    "v": "Lợi ích cổ đông không kiểm soát trong lợi nhuận sau thuế xác định theo tỷ lệ lợi ích của họ và trình bày riêng (TT202 Điều 21 khoản 3); bút toán Nợ Lợi nhuận sau thuế của cổ đông không kiểm soát, Có Lợi ích cổ đông không kiểm soát (TT202 Điều 22 khoản 1 điểm b). Cổ phiếu quỹ không tính khi xác định tỷ lệ, nên dùng 44/90, không dùng 44%.",
    "c": "Bước 1: tỷ lệ NCI = 44 / 90 = 48,9%. Bước 2: 110 × 44 / 90 = 53,78, Phụ lục làm tròn 54 tỷ. Bước 3: Nợ NCI – lãi của NCI 54, Có 429 54.",
-   "n": "Lợi nhuận của cổ đông mẹ cao hơn 54 tỷ và NCI trên bảng cân đối thiếu 54 tỷ."
+   "n": "Lợi nhuận của cổ đông mẹ cao hơn 54 tỷ và NCI trên báo cáo tình hình tài chính thiếu 54 tỷ."
   }
  },
  "Cổ phiếu ưu đãi và NCI": {
@@ -550,7 +550,7 @@
   "Loại trừ đầu tư của cấp 1 vào cấp 2": {
    "t": "Công ty con cấp 1 mua 80% cấp 2 giá 190.000. Ngày mua, vốn cấp 2 gồm vốn góp 100.000 và quỹ 80.000.",
    "v": "Khoản đầu tư của cấp 1 vào cấp 2 là nội bộ tập đoàn, phải loại theo cùng cách loại trừ đầu tư của mẹ vào con ở TT202 Điều 16 (TT202 Điều 44, 45).",
-   "c": "Bước 1: 80% × 100.000 = 80.000, Nợ 4111 80.000. Bước 2: 80% × 80.000 = 64.000, Nợ 418 64.000. Bước 3: LTTM = 190.000 − 144.000 = 46.000, Nợ 269 46.000; Có 221 190.000.",
+   "c": "Bước 1: 80% × 100.000 = 80.000, Nợ 4111 80.000. Bước 2: 80% × 80.000 = 64.000, Nợ 418 64.000. Bước 3: LTTM = 190.000 − 144.000 = 46.000, Nợ 279 46.000; Có 221 190.000.",
    "n": "Khoản đầu tư 190.000 và vốn cấp 2 bị tính trùng."
   },
   "Tách NCI trực tiếp 20% ở cấp 2": {
@@ -562,7 +562,7 @@
   "Bỏ phần LTTM của NCI ở cấp 1": {
    "t": "LTTM 46.000 do cấp 1 trả khi mua cấp 2, mà cấp 1 có 30% NCI.",
    "v": "TT202 Điều 45: giá phí khoản đầu tư vào cấp 2 phân bổ theo phần của cổ đông mẹ và NCI ở cấp 1. LTTM trên hợp nhất chỉ là phần của tập đoàn; NCI ở cấp 1 đã gánh 30% khoản trả.",
-   "c": "Bước 1: phần NCI = 30% × 46.000 = 13.800. Bước 2: Nợ 429 13.800. Bước 3: Có 269 13.800, LTTM còn 46.000 − 13.800 = 32.200.",
+   "c": "Bước 1: phần NCI = 30% × 46.000 = 13.800. Bước 2: Nợ 429 13.800. Bước 3: Có 279 13.800, LTTM còn 46.000 − 13.800 = 32.200.",
    "n": "LTTM và NCI cùng cao 13.800."
   },
   "NCI trong lãi": {

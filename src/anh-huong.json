@@ -2,8 +2,8 @@
  "Giá trị hợp lý khác ghi sổ": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Ngày 1/1/20X6",
      "A",
@@ -144,13 +144,13 @@
     ]
    }
   ],
-  "ghi": "Tổng tài sản hợp nhất bằng tổng nguồn vốn, 54.200; cột Nợ và Có cùng 22.200. Phụ lục giả định A không có lãi trong năm và bỏ qua thuế. Bảng cân đối cuối năm 20X6 xem ở bài sau."
+  "ghi": "Tổng tài sản hợp nhất bằng tổng nguồn vốn, 54.200; cột Nợ và Có cùng 22.200. Phụ lục giả định A không có lãi trong năm và bỏ qua thuế. Báo cáo tình hình tài chính cuối năm 20X6 xem ở bài sau."
  },
  "Cổ tức trước ngày mua": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Ngày 31/12/20X6",
      "A",
@@ -311,8 +311,8 @@
  "Bán TSCĐ cũ trong nội bộ": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Năm 20X6, dòng bị ảnh hưởng",
      "Mẹ bán",
@@ -424,8 +424,8 @@
  "Giao dịch với liên kết": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Bán xuôi, năm 20X5",
      "A",
@@ -525,8 +525,8 @@
  "Cổ phiếu quỹ ở con và liên kết": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Khoản mục, tỷ đồng",
      "X",
@@ -678,8 +678,8 @@
  "Cổ phiếu ưu đãi và NCI": {
   "bang": [
    {
-    "ten": "Bảng cân đối",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Ngày 31/12/20X3",
      "A",
@@ -795,13 +795,13 @@
     ]
    }
   ],
-  "ghi": "Phụ lục chỉ trình bày NCI. Phần loại trừ đầu tư bài tự tính theo số ngày mua: Nợ 4111 85.000 (60% phổ thông + 25% ưu đãi), Nợ 4112 42.000, Nợ 421 6.000, Nợ 269 11.000 / Có 221 144.000. Ngày mua, vốn chủ phần phổ thông của B là 180.000 = vốn 100.000 + thặng dư 70.000 + lợi nhuận giữ lại 10.000 (6.000 / 60%); vốn ưu đãi 100.000. Bài giả định giá phí 144.000 gồm 117.000 trả cho cổ phiếu phổ thông và 27.000 cho cổ phiếu ưu đãi. LTTM = (117.000 − 60% × 180.000) + (27.000 − 25% × 100.000) = 9.000 + 2.000 = 11.000, chưa tính phân bổ. Lợi nhuận chưa phân phối giảm 70.000 = 6.000 + 8.800 + 71.000 − 15.800. Tổng tài sản bằng tổng nguồn vốn, 737.000."
+  "ghi": "Phụ lục chỉ trình bày NCI. Phần loại trừ đầu tư bài tự tính theo số ngày mua: Nợ 4111 85.000 (60% phổ thông + 25% ưu đãi), Nợ 4112 42.000, Nợ 421 6.000, Nợ 279 11.000 / Có 221 144.000. Ngày mua, vốn chủ phần phổ thông của B là 180.000 = vốn 100.000 + thặng dư 70.000 + lợi nhuận giữ lại 10.000 (6.000 / 60%); vốn ưu đãi 100.000. Bài giả định giá phí 144.000 gồm 117.000 trả cho cổ phiếu phổ thông và 27.000 cho cổ phiếu ưu đãi. LTTM = (117.000 − 60% × 180.000) + (27.000 − 25% × 100.000) = 9.000 + 2.000 = 11.000, chưa tính phân bổ. Lợi nhuận chưa phân phối giảm 70.000 = 6.000 + 8.800 + 71.000 − 15.800. Tổng tài sản bằng tổng nguồn vốn, 737.000."
  },
  "Công ty con cấp 2": {
   "bang": [
    {
-    "ten": "Bảng cân đối, các dòng liên quan khi cấp 1 mua cấp 2",
-    "slide": "Ảnh hưởng tới bảng cân đối hợp nhất",
+    "ten": "Báo cáo tình hình tài chính, các dòng liên quan khi cấp 1 mua cấp 2",
+    "slide": "Ảnh hưởng tới báo cáo tình hình tài chính hợp nhất",
     "cot": [
      "Khi cấp 1 mua cấp 2",
      "Cấp 1",
@@ -933,14 +933,14 @@
     ]
    }
   ],
-  "ghi": "Bảng cân đối: tài sản liên quan giảm 157.800, bằng vốn chủ của cấp 2 bị loại 180.000 trừ phần NCI tăng 22.200. Khoản 190.000 cấp 1 bỏ ra nằm trong vốn chủ của cấp 1 nên không hiện ở đây. Kết quả kinh doanh: lợi nhuận cộng ngang 11.600 giảm 2.500 cổ tức nội bộ và 105 lãi chưa thực hiện, còn 8.995. Phụ lục bỏ qua thuế của phần lãi chưa thực hiện."
+  "ghi": "Báo cáo tình hình tài chính: tài sản liên quan giảm 157.800, bằng vốn chủ của cấp 2 bị loại 180.000 trừ phần NCI tăng 22.200. Khoản 190.000 cấp 1 bỏ ra nằm trong vốn chủ của cấp 1 nên không hiện ở đây. Kết quả kinh doanh: lợi nhuận cộng ngang 11.600 giảm 2.500 cổ tức nội bộ và 105 lãi chưa thực hiện, còn 8.995. Phụ lục bỏ qua thuế của phần lãi chưa thực hiện."
  },
  "Lưu chuyển tiền khi mua, bán con": {
-  "title": "Ảnh hưởng tới BCĐKT và LCTT hợp nhất",
+  "title": "Ảnh hưởng tới báo cáo tình hình tài chính và LCTT hợp nhất",
   "bang": [
    {
-    "ten": "Bảng cân đối: TSCĐ hữu hình (Ví dụ 23b)",
-    "slide": "Ảnh hưởng của TSCĐ trên bảng cân đối",
+    "ten": "Báo cáo tình hình tài chính: TSCĐ hữu hình (Ví dụ 23b)",
+    "slide": "Ảnh hưởng của TSCĐ trên báo cáo tình hình tài chính",
     "cot": [
      "TSCĐ hữu hình, tỷ đồng",
      "a) Không mua bán con",

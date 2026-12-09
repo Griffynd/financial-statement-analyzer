@@ -2,8 +2,8 @@
  "ghi_chu": "SỐ LIỆU GIẢ LẬP phục vụ học tập. Tên đơn vị là hư cấu; số liệu đã quy đổi tỷ lệ và ước tính, không dùng để tham chiếu doanh nghiệp nào.",
  "don_vi_tinh": "Triệu VND",
  "nam": [
-  2024,
-  2025
+  2026,
+  2027
  ],
  "don_vi": {
   "M": "Đại An (công ty mẹ)",
@@ -68,24 +68,24 @@
  "ngan_hang": {
   "dv": "L",
   "tien_gui": {
-   "2024": {
+   "2026": {
     "ben_gui": "M",
     "so_du": 3000.0,
     "lai": 120.0
    },
-   "2025": {
+   "2027": {
     "ben_gui": "M",
     "so_du": 4500.0,
     "lai": 180.0
    }
   },
   "cho_vay": {
-   "2024": {
+   "2026": {
     "ben_vay": "G",
     "so_du": 2000.0,
     "lai": 180.0
    },
-   "2025": {
+   "2027": {
     "ben_vay": "G",
     "so_du": 2000.0,
     "lai": 180.0
@@ -186,7 +186,7 @@
    "nhom": "BS"
   },
   {
-   "ma": "269",
+   "ma": "279",
    "ten": "Lợi thế thương mại",
    "nhom": "BS"
   },
@@ -462,7 +462,7 @@
   }
  },
  "tb": {
-  "2024": {
+  "2026": {
    "M": {
     "111": 4163.84,
     "1121TV": 3000.0,
@@ -478,7 +478,7 @@
     "222": 1125.0,
     "228": 85.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -7849.0,
     "338": -450.0,
     "3334": -12.28,
@@ -513,7 +513,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -141,
     "338": 0.0,
     "3334": -195.36,
@@ -548,7 +548,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -4656.0,
     "338": 0.0,
     "3334": -13.4,
@@ -583,7 +583,7 @@
     "222": 0.0,
     "228": 23.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -238,
     "338": 0.0,
     "3334": -11.24,
@@ -618,7 +618,7 @@
     "222": 0.0,
     "228": 68.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -2077,
     "338": 0.0,
     "3334": -180.44,
@@ -653,7 +653,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -4980,
     "338": 0.0,
     "3334": -8.92,
@@ -688,7 +688,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -39,
     "338": 0.0,
     "3334": 0.0,
@@ -723,7 +723,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -5411,
     "338": 0.0,
     "3334": -10.68,
@@ -758,7 +758,7 @@
     "222": 0.0,
     "228": 87.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -555,
     "338": 0.0,
     "3334": -24.88,
@@ -793,7 +793,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -300,
     "338": 0.0,
     "3334": -22.44,
@@ -828,7 +828,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": 0,
     "338": 0.0,
     "3334": -3.4,
@@ -863,7 +863,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -404,
     "338": 0.0,
     "3334": -11.6,
@@ -898,7 +898,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -172,
     "338": 0.0,
     "3334": -8.24,
@@ -933,7 +933,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -86,
     "338": 0.0,
     "3334": -1.04,
@@ -968,7 +968,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -310,
     "338": 0.0,
     "3334": -7.44,
@@ -1003,7 +1003,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -241,
     "338": 0.0,
     "3334": -1.92,
@@ -1038,7 +1038,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -55,
     "338": 0.0,
     "3334": -1.76,
@@ -1073,7 +1073,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -41,
     "338": 0.0,
     "3334": -0.68,
@@ -1094,7 +1094,7 @@
     "NCI": 0.0
    }
   },
-  "2025": {
+  "2027": {
    "M": {
     "111": 4073.0,
     "1121TV": 4500.0,
@@ -1110,7 +1110,7 @@
     "222": 1125.0,
     "228": 85.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -7370.0,
     "338": -300.0,
     "3334": -17.84,
@@ -1145,7 +1145,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -152,
     "338": 0.0,
     "3334": -210.92,
@@ -1180,7 +1180,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -5007.0,
     "338": 0.0,
     "3334": -14.4,
@@ -1215,7 +1215,7 @@
     "222": 0.0,
     "228": 23.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -256,
     "338": 0.0,
     "3334": -12.2,
@@ -1250,7 +1250,7 @@
     "222": 0.0,
     "228": 68.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -2234,
     "338": 0.0,
     "3334": -194.76,
@@ -1285,7 +1285,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -5355,
     "338": 0.0,
     "3334": -10.48,
@@ -1320,7 +1320,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -41,
     "338": 0.0,
     "3334": 0.0,
@@ -1355,7 +1355,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -5819,
     "338": 0.0,
     "3334": -12.4,
@@ -1390,7 +1390,7 @@
     "222": 0.0,
     "228": 87.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -596,
     "338": 0.0,
     "3334": -26.8,
@@ -1425,7 +1425,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -323,
     "338": 0.0,
     "3334": -24.76,
@@ -1460,7 +1460,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": 0,
     "338": 0.0,
     "3334": -1.36,
@@ -1495,7 +1495,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -434,
     "338": 0.0,
     "3334": -12.88,
@@ -1530,7 +1530,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -185,
     "338": 0.0,
     "3334": -8.88,
@@ -1565,7 +1565,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -92,
     "338": 0.0,
     "3334": -1.12,
@@ -1600,7 +1600,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -333,
     "338": 0.0,
     "3334": -8.0,
@@ -1635,7 +1635,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -259,
     "338": 0.0,
     "3334": -2.08,
@@ -1670,7 +1670,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -59,
     "338": 0.0,
     "3334": -1.92,
@@ -1705,7 +1705,7 @@
     "222": 0.0,
     "228": 0.0,
     "243": 0.0,
-    "269": 0.0,
+    "279": 0.0,
     "331": -44,
     "338": 0.0,
     "3334": -0.72,
@@ -1728,7 +1728,7 @@
   }
  },
  "but_toan_hop_nhat": {
-  "2024": [
+  "2026": [
    {
     "id": "E00.KF",
     "tieu_de": "Phân loại lại khoản Phú Gia đầu tư vào Minh Tâm",
@@ -1840,7 +1840,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 147.60000000000036,
       "co": 0
      },
@@ -1868,7 +1868,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 34.200000000000045,
       "co": 0
      },
@@ -1896,7 +1896,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 331.84000000000015,
       "co": 0
      },
@@ -1924,7 +1924,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 423.03999999999905,
       "co": 0
      },
@@ -1952,7 +1952,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 32.0,
       "co": 0
      },
@@ -1980,7 +1980,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 276.59999999999945,
       "co": 0
      },
@@ -2008,7 +2008,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 59.27999999999997,
       "co": 0
      },
@@ -2036,7 +2036,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 28.559999999999945,
       "co": 0
      },
@@ -2064,7 +2064,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 36.610000000000014,
       "co": 0
      },
@@ -2092,7 +2092,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 42.02999999999997,
       "co": 0
      },
@@ -2120,7 +2120,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 0,
       "co": 141.17599999999987
      }
@@ -2462,7 +2462,7 @@
     "wp": "23700.T04"
    }
   ],
-  "2025": [
+  "2027": [
    {
     "id": "E00.KF",
     "tieu_de": "Phân loại lại khoản Phú Gia đầu tư vào Minh Tâm",
@@ -2574,7 +2574,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 147.60000000000036,
       "co": 0
      },
@@ -2602,7 +2602,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 34.200000000000045,
       "co": 0
      },
@@ -2630,7 +2630,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 331.84000000000015,
       "co": 0
      },
@@ -2658,7 +2658,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 423.03999999999905,
       "co": 0
      },
@@ -2686,7 +2686,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 32.0,
       "co": 0
      },
@@ -2714,7 +2714,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 276.59999999999945,
       "co": 0
      },
@@ -2742,7 +2742,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 59.27999999999997,
       "co": 0
      },
@@ -2770,7 +2770,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 28.559999999999945,
       "co": 0
      },
@@ -2798,7 +2798,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 36.610000000000014,
       "co": 0
      },
@@ -2826,7 +2826,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 42.02999999999997,
       "co": 0
      },
@@ -2854,7 +2854,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 0,
       "co": 141.17599999999987
      }
@@ -2872,7 +2872,7 @@
       "co": 0
      },
      {
-      "tk": "269",
+      "tk": "279",
       "no": 0,
       "co": 141.17599999999987
      }
@@ -2972,7 +2972,7 @@
    {
     "id": "E09a",
     "tieu_de": "Xử lý chênh lệch công nợ nội bộ",
-    "giai_thich": "Ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu. Trên hợp nhất ghi tiền đang chuyển.",
+    "giai_thich": "Ngày 31/12/2027 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2028 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2027 Cát Tường chưa ghi giảm phải thu. Trên hợp nhất ghi tiền đang chuyển.",
     "dong": [
      {
       "tk": "113",
@@ -3693,7 +3693,7 @@
   ]
  },
  "hop_nhat": {
-  "2024": {
+  "2026": {
    "111": 29013.86,
    "1121TV": 0.0,
    "113": 0.0,
@@ -3708,7 +3708,7 @@
    "222": 1438.72,
    "228": 0.0,
    "243": 150.0,
-   "269": 1270.5839999999992,
+   "279": 1270.5839999999992,
    "331": -24400.0,
    "338": 0.0,
    "3334": -494.64,
@@ -3728,7 +3728,7 @@
    "821": 2323.2,
    "NCI": 635.1852000000001
   },
-  "2025": {
+  "2027": {
    "111": 40318.82,
    "1121TV": 0.0,
    "113": 150.0,
@@ -3743,7 +3743,7 @@
    "222": 1532.988,
    "228": 0.0,
    "243": 75.0,
-   "269": 1129.4079999999992,
+   "279": 1129.4079999999992,
    "331": -26237.0,
    "338": 0.0,
    "3334": -538.8,
@@ -3765,7 +3765,7 @@
   }
  },
  "bao_cao": {
-  "2024": {
+  "2026": {
    "pl": [
     [
      "Doanh thu thuần",
@@ -3893,7 +3893,7 @@
     ]
    ]
   },
-  "2025": {
+  "2027": {
    "pl": [
     [
      "Doanh thu thuần",
@@ -4023,7 +4023,7 @@
   }
  },
  "bien_dong_von": {
-  "2024": {
+  "2026": {
    "Vốn góp": [
     104155,
     0,
@@ -4043,7 +4043,7 @@
     8811.9452
    ]
   },
-  "2025": {
+  "2027": {
    "Vốn góp": [
     104155,
     0,
@@ -4065,7 +4065,7 @@
   }
  },
  "cong_no_noi_bo": {
-  "2024": {
+  "2026": {
    "phai_thu_Cat_Tuong": 2250.0,
    "phai_tra_Dai_An": 2250.0,
    "chenh_lech": 0.0,
@@ -4085,7 +4085,7 @@
    ],
    "nguyen_nhan": "Khớp"
   },
-  "2025": {
+  "2027": {
    "phai_thu_Cat_Tuong": 1500.0,
    "phai_tra_Dai_An": 1350.0,
    "chenh_lech": 150.0,
@@ -4103,7 +4103,7 @@
      "phai_tra": 300.0
     }
    ],
-   "nguyen_nhan": "Ngày 31/12/2025 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2026 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2025 Cát Tường chưa ghi giảm phải thu."
+   "nguyen_nhan": "Ngày 31/12/2027 Đại An chuyển khoản trả Cát Tường 150 tiền hàng (ủy nhiệm chi; ngân hàng đã trừ tiền, Đại An ghi Nợ 331, Có 112). Ngày 02/01/2028 tiền mới về tài khoản Cát Tường (giấy báo Có), nên tại 31/12/2027 Cát Tường chưa ghi giảm phải thu."
   }
  },
  "loi_the_thuong_mai": {
@@ -4180,12 +4180,12 @@
    "ty_le": 0.3,
    "lttm": 19,
    "lntt": {
-    "2024": 164.8,
-    "2025": 177.6
+    "2026": 164.8,
+    "2027": 177.6
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 50
+    "2026": 0,
+    "2027": 50
    }
   },
   "O": {
@@ -4193,12 +4193,12 @@
    "ty_le": 0.29,
    "lttm": 9,
    "lntt": {
-    "2024": 20.8,
-    "2025": 22.4
+    "2026": 20.8,
+    "2027": 22.4
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 10
+    "2026": 0,
+    "2027": 10
    }
   },
   "P": {
@@ -4206,12 +4206,12 @@
    "ty_le": 0.25,
    "lttm": 21,
    "lntt": {
-    "2024": 148.8,
-    "2025": 160.0
+    "2026": 148.8,
+    "2027": 160.0
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 40
+    "2026": 0,
+    "2027": 40
    }
   },
   "Q": {
@@ -4219,12 +4219,12 @@
    "ty_le": 0.23,
    "lttm": 5,
    "lntt": {
-    "2024": 38.4,
-    "2025": 41.6
+    "2026": 38.4,
+    "2027": 41.6
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 10
+    "2026": 0,
+    "2027": 10
    }
   },
   "R": {
@@ -4232,12 +4232,12 @@
    "ty_le": 0.35,
    "lttm": 6,
    "lntt": {
-    "2024": 35.2,
-    "2025": 38.4
+    "2026": 35.2,
+    "2027": 38.4
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 10
+    "2026": 0,
+    "2027": 10
    }
   },
   "S": {
@@ -4245,17 +4245,17 @@
    "ty_le": 0.36,
    "lttm": 4,
    "lntt": {
-    "2024": 13.6,
-    "2025": 14.4
+    "2026": 13.6,
+    "2027": 14.4
    },
    "co_tuc": {
-    "2024": 0,
-    "2025": 0
+    "2026": 0,
+    "2027": 0
    }
   }
  },
  "ic": {
-  "2024": {
+  "2026": {
    "sales": 7500.0,
    "cost": 6000.0,
    "held_open": 0.0,
@@ -4265,7 +4265,7 @@
    "paid_m": 5250.0,
    "recv_b": 5250.0
   },
-  "2025": {
+  "2027": {
    "sales": 9000.0,
    "cost": 7200.0,
    "held_open": 3750.0,
@@ -4279,11 +4279,11 @@
  "vay_nb": 7500.0,
  "lai_vay_nb": 600.0,
  "co_tuc": {
-  "2024": {
+  "2026": {
    "A": 1000,
    "M": 1110
   },
-  "2025": {
+  "2027": {
    "B": 80,
    "C": 70,
    "F": 1080,
@@ -4527,7 +4527,7 @@
   }
  },
  "nci_chi_tiet": {
-  "2024": {
+  "2026": {
    "B": -99.60000000000001,
    "C": 90.688,
    "F": 145.24960000000013,
@@ -4539,7 +4539,7 @@
    "L": 33.32,
    "N": 113.67999999999999
   },
-  "2025": {
+  "2027": {
    "B": 176.40000000000003,
    "C": 98.43200000000002,
    "F": 156.79840000000013,
@@ -4553,7 +4553,7 @@
   }
  },
  "lnst": {
-  "2024": {
+  "2026": {
    "M": 1245.6,
    "A": 3907.2,
    "B": 268.0,
@@ -4573,7 +4573,7 @@
    "R": 35.2,
    "S": 13.6
   },
-  "2025": {
+  "2027": {
    "M": 1803.6000000000029,
    "A": 4260.4,
    "B": 288.0,
@@ -4596,798 +4596,798 @@
  },
  "kiem_tra": [
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Đại An (công ty mẹ) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Đại An (công ty mẹ) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Bảo Tín (công ty con, 100%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Bảo Tín (công ty con, 100%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Cát Tường (công ty con, 70%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Cát Tường (công ty con, 70%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Phú Gia (công ty con, 96%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Phú Gia (công ty con, 96%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Gia Hưng (công ty con, 92%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Gia Hưng (công ty con, 92%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Hồng Lam (công ty con, 89%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Hồng Lam (công ty con, 89%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Kim Ngân (công ty con, 80%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Kim Ngân (công ty con, 80%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Lộc Phát (công ty con, 76%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Lộc Phát (công ty con, 76%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Minh Tâm (công ty con, 58%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Minh Tâm (công ty con, 58%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Ngọc Ánh (ngân hàng con, 51%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Ngọc Ánh (ngân hàng con, 51%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Nhật Tân (công ty con, 51%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Nhật Tân (công ty con, 51%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Đức Thành (liên kết, 30%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Đức Thành (liên kết, 30%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Sơn Hà (liên kết, 29%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Sơn Hà (liên kết, 29%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Vĩnh Phước (liên kết, 25%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Vĩnh Phước (liên kết, 25%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB An Khang (liên kết, 23%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền An Khang (liên kết, 23%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Tân Lộc (liên kết, 35%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Tân Lộc (liên kết, 35%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "TB Thiên Ân (liên kết, 36%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền Thiên Ân (liên kết, 36%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "BCĐKT hợp nhất: Tài sản = Nguồn vốn",
    "ve_trai": 195618.744,
    "ve_phai": 195618.744,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Phải thu khác (chi hộ nội bộ) sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Phải trả khác (chi hộ nội bộ) sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Cho vay nội bộ sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Vay nội bộ sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền gửi tại ngân hàng thành viên sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Vay ngân hàng thành viên sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Đầu tư vào công ty con sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Đầu tư khác sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Phải thu KH HN = cộng ngang - phải thu Cát Tường với Đại An",
    "ve_trai": 25421.0,
    "ve_phai": 25421.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Phải trả NB HN = cộng ngang - phải trả Đại An với Cát Tường",
    "ve_trai": -24400.0,
    "ve_phai": -24400.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tiền gửi khách hàng HN = số ngân hàng ghi - tiền gửi của Đại An",
    "ve_trai": -1601.0,
    "ve_phai": -1601.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Cho vay khách hàng HN = số ngân hàng ghi - khoản cho Gia Hưng vay",
    "ve_trai": 1616.0,
    "ve_phai": 1616.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Ngân hàng không có hàng tồn kho",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Vốn góp hợp nhất = vốn góp công ty mẹ",
    "ve_trai": 104155,
    "ve_phai": 104155,
    "chenh_lech": 0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "NCI tính độc lập = NCI trên BCĐKT",
    "ve_trai": 8811.9452,
    "ve_phai": 8811.9452,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "LTTM còn lại = LTTM gốc - phân bổ lũy kế",
    "ve_trai": 1270.584,
    "ve_phai": 1270.584,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Đầu tư liên kết = gốc + lãi - cổ tức",
    "ve_trai": 1438.72,
    "ve_phai": 1438.72,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "Tồn kho HN = tổng tồn kho - lãi chưa thực hiện",
    "ve_trai": 9053.0,
    "ve_phai": 9053.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Đại An (công ty mẹ) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Đại An (công ty mẹ) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Bảo Tín (công ty con, 100%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Bảo Tín (công ty con, 100%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Cát Tường (công ty con, 70%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Cát Tường (công ty con, 70%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Đông Hải (công ty cháu, Bảo Tín sở hữu 60%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Phú Gia (công ty con, 96%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Phú Gia (công ty con, 96%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Gia Hưng (công ty con, 92%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Gia Hưng (công ty con, 92%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Hồng Lam (công ty con, 89%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Hồng Lam (công ty con, 89%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Kim Ngân (công ty con, 80%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Kim Ngân (công ty con, 80%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Lộc Phát (công ty con, 76%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Lộc Phát (công ty con, 76%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Minh Tâm (công ty con, 58%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Minh Tâm (công ty con, 58%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Ngọc Ánh (ngân hàng con, 51%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Ngọc Ánh (ngân hàng con, 51%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Nhật Tân (công ty con, 51%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Nhật Tân (công ty con, 51%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Đức Thành (liên kết, 30%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Đức Thành (liên kết, 30%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Sơn Hà (liên kết, 29%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Sơn Hà (liên kết, 29%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Vĩnh Phước (liên kết, 25%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Vĩnh Phước (liên kết, 25%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB An Khang (liên kết, 23%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền An Khang (liên kết, 23%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Tân Lộc (liên kết, 35%) tổng Nợ = tổng Có",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Tân Lộc (liên kết, 35%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "TB Thiên Ân (liên kết, 36%) tổng Nợ = tổng Có",
    "ve_trai": -0.0,
    "ve_phai": 0,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền Thiên Ân (liên kết, 36%) không âm",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "BCĐKT hợp nhất: Tài sản = Nguồn vốn",
    "ve_trai": 207191.796,
    "ve_phai": 207191.796,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Phải thu khác (chi hộ nội bộ) sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Phải trả khác (chi hộ nội bộ) sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Cho vay nội bộ sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Vay nội bộ sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền gửi tại ngân hàng thành viên sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Vay ngân hàng thành viên sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Đầu tư vào công ty con sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Đầu tư khác sau loại trừ = 0",
    "ve_trai": 0.0,
    "ve_phai": 0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Phải thu KH HN = cộng ngang - phải thu Cát Tường với Đại An",
    "ve_trai": 27334.0,
    "ve_phai": 27334.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Phải trả NB HN = cộng ngang - phải trả Đại An với Cát Tường",
    "ve_trai": -26237.0,
    "ve_phai": -26237.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tiền gửi khách hàng HN = số ngân hàng ghi - tiền gửi của Đại An",
    "ve_trai": -1722.0,
    "ve_phai": -1722.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Cho vay khách hàng HN = số ngân hàng ghi - khoản cho Gia Hưng vay",
    "ve_trai": 1737.0,
    "ve_phai": 1737.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Ngân hàng không có hàng tồn kho",
    "ve_trai": 0,
    "ve_phai": 0,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Vốn góp hợp nhất = vốn góp công ty mẹ",
    "ve_trai": 104155,
    "ve_phai": 104155,
    "chenh_lech": 0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "NCI tính độc lập = NCI trên BCĐKT",
    "ve_trai": 9527.1796,
    "ve_phai": 9527.1796,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "LTTM còn lại = LTTM gốc - phân bổ lũy kế",
    "ve_trai": 1129.408,
    "ve_phai": 1129.408,
    "chenh_lech": -0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Đầu tư liên kết = gốc + lãi - cổ tức",
    "ve_trai": 1532.988,
    "ve_phai": 1532.988,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "Tồn kho HN = tổng tồn kho - lãi chưa thực hiện",
    "ve_trai": 7259.0,
    "ve_phai": 7259.0,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "LNCPP đầu kỳ + LN của mẹ - cổ tức = LNCPP cuối kỳ",
    "ve_trai": 12598.1588,
    "ve_phai": 12598.1588,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2024,
+   "nam": 2026,
    "kiem_tra": "NCI đầu kỳ + LN NCI - cổ tức = NCI cuối kỳ",
    "ve_trai": 8811.9452,
    "ve_phai": 8811.9452,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "LNCPP đầu kỳ + LN của mẹ - cổ tức = LNCPP cuối kỳ",
    "ve_trai": 21453.8164,
    "ve_phai": 21453.8164,
    "chenh_lech": 0.0
   },
   {
-   "nam": 2025,
+   "nam": 2027,
    "kiem_tra": "NCI đầu kỳ + LN NCI - cổ tức = NCI cuối kỳ",
    "ve_trai": 9527.1796,
    "ve_phai": 9527.1796,
