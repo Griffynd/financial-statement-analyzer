@@ -1,83 +1,352 @@
 {
-  "_ghi": "Noi dung slide. Tao boi: Ngo Ba Hung - Ngay: 2026-12-03. Sua o day roi chay build.py (web) va tao-slide.ps1 (file .pptx).",
-  "bo": [
-    {
-      "id": "tong-quan",
-      "ten": "Tổng quan hợp nhất báo cáo tài chính",
-      "phu": "Quy trình từ cộng ngang đến báo cáo hợp nhất, minh họa bằng tập đoàn mẫu Đại An. Số liệu giả lập, đơn vị triệu VND.",
-      "slide": [
-        { "t": "Hợp nhất là gì?",
-          "y": ["Trình bày cả tập đoàn như một doanh nghiệp duy nhất.",
-                "Mọi quan hệ bên trong tập đoàn phải được loại bỏ: đầu tư và vốn, mua bán, công nợ, vay, cổ tức nội bộ.",
-                "Căn cứ: Thông tư 202/2014/TT-BTC, VAS 25 (hợp nhất), VAS 07 (công ty liên kết); chế độ kế toán TT99/2025, áp dụng từ năm 2026."] },
-        { "t": "Tập đoàn mẫu Đại An",
-          "y": ["Công ty mẹ: Đại An. Ngày mua các khoản đầu tư: 31/12/2025.",
-                "11 công ty con và cháu được hợp nhất, trong đó có ngân hàng Ngọc Ánh (51%).",
-                "6 công ty liên kết (23% đến 36%) dùng phương pháp vốn chủ, không cộng ngang."],
-          "bang": { "cot": ["Nhóm", "Ví dụ", "Cách xử lý"],
-                    "dong": [["Công ty con (trên 50% biểu quyết)", "Bảo Tín 100%, Cát Tường 70%", "Hợp nhất toàn bộ"],
-                             ["Công ty cháu", "Đông Hải (Bảo Tín giữ 60%)", "Hợp nhất toàn bộ"],
-                             ["Liên kết (20% đến 50%)", "Đức Thành 30%, Thiên Ân 36%", "Phương pháp vốn chủ"]] } },
-        { "t": "Phân loại theo quyền biểu quyết của cả tập đoàn",
-          "y": ["Cộng quyền biểu quyết mà mọi đơn vị trong tập đoàn nắm, không chỉ công ty mẹ (TT202 Điều 9 khoản 1, Điều 61 khoản 3).",
-                "Ví dụ: Minh Tâm do Đại An giữ 53% và Phú Gia giữ 5%, tổng 58% nên là công ty con.",
-                "Khoản đơn vị con ghi là đầu tư khác (228) nhưng trên tập đoàn là con hoặc liên kết thì phân loại lại sang 221 hoặc 222."] },
-        { "t": "Lộ trình 4 bước",
-          "buoc": ["Cộng ngang BCTC riêng", "Ghi bút toán hợp nhất", "Ra số hợp nhất", "Đối chiếu, chốt số"],
-          "y": ["Làm năm 2026 (năm đầu sau ngày mua) trước, chốt số.",
-                "Năm 2027 bắt đầu lại từ cộng ngang, ghi lại các điều chỉnh năm trước để đầu kỳ khớp số đã chốt."] },
-        { "t": "Bước 1: Cộng ngang",
-          "y": ["Cộng số dư từng tài khoản của công ty mẹ và các công ty con.",
-                "Công ty liên kết không có mặt trong cộng ngang.",
-                "Số cộng ngang chưa phải số hợp nhất: còn khoản đầu tư, vốn công ty con và giao dịch nội bộ."] },
-        { "t": "Loại trừ đầu tư và lợi thế thương mại",
-          "y": ["Khoản đầu tư của mẹ và vốn của con tại ngày mua là hai mặt của cùng một số: xóa cùng nhau.",
-                "LTTM = Giá gốc − Tỷ lệ sở hữu × Tài sản thuần tại ngày mua.",
-                "Phân bổ LTTM tối đa 10 năm (TT202 Điều 10 khoản 9 điểm a). Tập đoàn mẫu: LTTM gốc 1.411,76, phân bổ 141,18 mỗi năm."],
-          "bt": [{ "ten": "Loại trừ đầu tư tại ngày mua",
-                   "no": ["411, 421 – Vốn và lãi của con tại ngày mua", "279 – Lợi thế thương mại"],
-                   "co": ["221 – Đầu tư vào công ty con", "429 – Lợi ích cổ đông không kiểm soát"] }] },
-        { "t": "Lãi chưa thực hiện trong hàng tồn kho",
-          "y": ["Cát Tường bán hàng cho Đại An, biên lãi 20%. Với tập đoàn, lãi chỉ có khi hàng bán ra ngoài.",
-                "Loại doanh thu và giá vốn nội bộ; loại lãi trong tồn kho cuối kỳ kèm thuế hoãn lại (TT202 Điều 26).",
-                "Ví dụ 2026: tồn 3.750 × 20% = 750 lãi chưa thực hiện, thuế hoãn lại 150, sau thuế 600.",
-                "Năm sau hoàn nhập phần lãi đầu kỳ khi hàng đã bán ra ngoài."] },
-        { "t": "Công nợ và vay nội bộ",
-          "y": ["Phải thu và phải trả trong tập đoàn bù trừ về 0.",
-                "Hai bên ghi lệch: tìm nguyên nhân trước (tiền đang chuyển, ghi nhầm đối tượng), không bù trừ cho khớp.",
-                "Lập ma trận công nợ theo từng cặp: tổng khớp vẫn có thể che lỗi (TT202 Điều 32 khoản 2).",
-                "Vay nội bộ (TT202 Điều 31): loại cả gốc vay và lãi vay, phân loại ngắn hạn, dài hạn giống nhau ở hai bên."] },
-        { "t": "Cổ tức nội bộ",
-          "y": ["Cổ tức con trả cho mẹ chỉ là chuyển tiền trong tập đoàn: loại khỏi doanh thu tài chính (TT202 Điều 30).",
-                "Phần trả cho cổ đông không kiểm soát làm giảm NCI (TT202 Điều 22).",
-                "Cổ tức bằng cổ phiếu: mẹ không thuộc sở hữu Nhà nước không ghi doanh thu (TT202 Điều 30 khoản 2 điểm b)."] },
-        { "t": "Lợi ích cổ đông không kiểm soát (NCI)",
-          "y": ["Công ty con hợp nhất 100% số liệu, rồi tách phần không thuộc công ty mẹ sang NCI.",
-                "NCI = phần tài sản thuần tại ngày mua + phần lãi sau ngày mua − cổ tức đã nhận.",
-                "Lãi chưa thực hiện nằm ở con bán hàng thì NCI chịu phần tương ứng (TT202 Điều 26 khoản 1).",
-                "NCI nằm trong vốn chủ sở hữu và có thể âm khi con lỗ lớn (TT202 Điều 21 khoản 1, 2)."] },
-        { "t": "Công ty liên kết: phương pháp vốn chủ",
-          "y": ["Không cộng ngang. Khoản đầu tư ghi giá gốc, tăng theo phần lãi, giảm theo cổ tức nhận.",
-                "LTTM của liên kết nằm trong giá trị đầu tư, không phân bổ (TT202 Điều 62, Điều 65).",
-                "Lỗ vượt giá trị đầu tư: ghi đến 0 rồi dừng, trừ khi có nghĩa vụ trả thay (TT202 Điều 62 khoản 8)."] },
-        { "t": "Bảng hợp nhất",
-          "y": ["Preliminary: cộng ngang số các đơn vị.",
-                "AJE: bút toán điều chỉnh, mỗi bút toán gắn chỉ mục giấy làm việc (WP).",
-                "Final = Preliminary + AJE, là số lên báo cáo hợp nhất."] },
-        { "t": "Mang số chốt 2026 sang 2027",
-          "y": ["Bảng hợp nhất không có số dư đầu kỳ để kế thừa: mỗi năm bắt đầu lại từ cộng ngang.",
-                "Ghi lại các điều chỉnh năm trước vào lợi nhuận chưa phân phối (bút toán có chữ a).",
-                "Ví dụ: LTTM đã phân bổ, lãi chưa thực hiện đầu kỳ, phần lãi liên kết lũy kế, NCI đầu kỳ."] },
-        { "t": "Báo cáo hợp nhất và kiểm tra",
-          "y": ["Báo cáo tình hình tài chính, kết quả kinh doanh, lưu chuyển tiền tệ hợp nhất, thuyết minh.",
-                "Kiểm tra: Nợ = Có trên từng bút toán; tài sản = nguồn vốn; công nợ nội bộ còn 0.",
-                "Lợi nhuận chia hai phần: thuộc công ty mẹ và thuộc cổ đông không kiểm soát."] },
-        { "t": "Ghi nhớ",
-          "y": ["Nhìn tập đoàn như một doanh nghiệp: giao dịch nội bộ không tạo ra lãi hay công nợ.",
-                "Mọi chênh lệch phải có nguyên nhân, không bù trừ cho khớp.",
-                "Mỗi năm làm lại từ đầu, nhưng đầu kỳ phải khớp số đã chốt.",
-                "Học tiếp trên web: bài 1 đến 11 với năm 2026, rồi năm 2027, rồi phần nâng cao."] }
-      ]
-    }
-  ]
+    "_ghi": "Noi dung slide. Tao boi: Ngo Ba Hung - Ngay: 2026-12-03. Sua o day roi chay build.py (web) va tao-slide.ps1 (file .pptx).",
+    "bo": [
+        {
+            "id": "tong-quan",
+            "ten": "Tổng quan hợp nhất báo cáo tài chính",
+            "phu": "Quy trình từ cộng ngang đến báo cáo hợp nhất, minh họa bằng tập đoàn mẫu Đại An. Số liệu giả lập, đơn vị triệu VND.",
+            "slide": [
+                {
+                    "t": "Hợp nhất là gì?",
+                    "y": [
+                        "Trình bày cả tập đoàn như một doanh nghiệp duy nhất.",
+                        "Mọi quan hệ bên trong tập đoàn phải được loại bỏ: đầu tư và vốn, mua bán, công nợ, vay, cổ tức nội bộ.",
+                        "Căn cứ: Thông tư 202/2014/TT-BTC, VAS 25 (hợp nhất), VAS 07 (công ty liên kết); chế độ kế toán TT99/2025, áp dụng từ năm 2026."
+                    ]
+                },
+                {
+                    "t": "Tập đoàn mẫu Đại An",
+                    "y": [
+                        "Công ty mẹ: Đại An. Ngày mua các khoản đầu tư: 31/12/2025.",
+                        "11 công ty con và cháu được hợp nhất, trong đó có ngân hàng Ngọc Ánh (51%).",
+                        "6 công ty liên kết (23% đến 36%) dùng phương pháp vốn chủ, không cộng ngang."
+                    ],
+                    "bang": {
+                        "cot": [
+                            "Nhóm",
+                            "Ví dụ",
+                            "Cách xử lý"
+                        ],
+                        "dong": [
+                            [
+                                "Công ty con (trên 50% biểu quyết)",
+                                "Bảo Tín 100%, Cát Tường 70%",
+                                "Hợp nhất toàn bộ"
+                            ],
+                            [
+                                "Công ty cháu",
+                                "Đông Hải (Bảo Tín giữ 60%)",
+                                "Hợp nhất toàn bộ"
+                            ],
+                            [
+                                "Liên kết (20% đến 50%)",
+                                "Đức Thành 30%, Thiên Ân 36%",
+                                "Phương pháp vốn chủ"
+                            ]
+                        ]
+                    }
+                },
+                {
+                    "t": "Phân loại theo quyền biểu quyết của cả tập đoàn",
+                    "y": [
+                        "Cộng quyền biểu quyết mà mọi đơn vị trong tập đoàn nắm, không chỉ công ty mẹ (TT202 Điều 9 khoản 1, Điều 61 khoản 3).",
+                        "Ví dụ: Minh Tâm do Đại An giữ 53% và Phú Gia giữ 5%, tổng 58% nên là công ty con.",
+                        "Khoản đơn vị con ghi là đầu tư khác (228) nhưng trên tập đoàn là con hoặc liên kết thì phân loại lại sang 221 hoặc 222."
+                    ]
+                },
+                {
+                    "t": "Lộ trình 4 bước",
+                    "buoc": [
+                        "Cộng ngang BCTC riêng",
+                        "Ghi bút toán hợp nhất",
+                        "Ra số hợp nhất",
+                        "Đối chiếu, chốt số"
+                    ],
+                    "y": [
+                        "Làm năm 2026 (năm đầu sau ngày mua) trước, chốt số.",
+                        "Năm 2027 bắt đầu lại từ cộng ngang, ghi lại các điều chỉnh năm trước để đầu kỳ khớp số đã chốt."
+                    ]
+                },
+                {
+                    "t": "Bước 1: Cộng ngang",
+                    "y": [
+                        "Cộng số dư từng tài khoản của công ty mẹ và các công ty con.",
+                        "Công ty liên kết không có mặt trong cộng ngang.",
+                        "Số cộng ngang chưa phải số hợp nhất: còn khoản đầu tư, vốn công ty con và giao dịch nội bộ."
+                    ]
+                },
+                {
+                    "t": "Loại trừ đầu tư và lợi thế thương mại",
+                    "y": [
+                        "Khoản đầu tư của mẹ và vốn của con tại ngày mua là hai mặt của cùng một số: xóa cùng nhau.",
+                        "LTTM = Giá gốc − Tỷ lệ sở hữu × Tài sản thuần tại ngày mua.",
+                        "Phân bổ LTTM tối đa 10 năm (TT202 Điều 10 khoản 9 điểm a). Tập đoàn mẫu: LTTM gốc 1.411,76, phân bổ 141,18 mỗi năm."
+                    ],
+                    "bt": [
+                        {
+                            "ten": "Loại trừ đầu tư tại ngày mua",
+                            "no": [
+                                "411, 421 – Vốn và lãi của con tại ngày mua",
+                                "279 – Lợi thế thương mại"
+                            ],
+                            "co": [
+                                "221 – Đầu tư vào công ty con",
+                                "429 – Lợi ích cổ đông không kiểm soát"
+                            ]
+                        }
+                    ]
+                },
+                {
+                    "t": "Lãi chưa thực hiện trong hàng tồn kho",
+                    "y": [
+                        "Cát Tường bán hàng cho Đại An, biên lãi 20%. Với tập đoàn, lãi chỉ có khi hàng bán ra ngoài.",
+                        "Loại doanh thu và giá vốn nội bộ; loại lãi trong tồn kho cuối kỳ kèm thuế hoãn lại (TT202 Điều 26).",
+                        "Ví dụ 2026: tồn 3.750 × 20% = 750 lãi chưa thực hiện, thuế hoãn lại 150, sau thuế 600.",
+                        "Năm sau hoàn nhập phần lãi đầu kỳ khi hàng đã bán ra ngoài."
+                    ]
+                },
+                {
+                    "t": "Công nợ và vay nội bộ",
+                    "y": [
+                        "Phải thu và phải trả trong tập đoàn bù trừ về 0.",
+                        "Hai bên ghi lệch: tìm nguyên nhân trước (tiền đang chuyển, ghi nhầm đối tượng), không bù trừ cho khớp.",
+                        "Lập ma trận công nợ theo từng cặp: tổng khớp vẫn có thể che lỗi (TT202 Điều 32 khoản 2).",
+                        "Vay nội bộ (TT202 Điều 31): loại cả gốc vay và lãi vay, phân loại ngắn hạn, dài hạn giống nhau ở hai bên."
+                    ]
+                },
+                {
+                    "t": "Cổ tức nội bộ",
+                    "y": [
+                        "Cổ tức con trả cho mẹ chỉ là chuyển tiền trong tập đoàn: loại khỏi doanh thu tài chính (TT202 Điều 30).",
+                        "Phần trả cho cổ đông không kiểm soát làm giảm NCI (TT202 Điều 22).",
+                        "Cổ tức bằng cổ phiếu: mẹ không thuộc sở hữu Nhà nước không ghi doanh thu (TT202 Điều 30 khoản 2 điểm b)."
+                    ]
+                },
+                {
+                    "t": "Lợi ích cổ đông không kiểm soát (NCI)",
+                    "y": [
+                        "Công ty con hợp nhất 100% số liệu, rồi tách phần không thuộc công ty mẹ sang NCI.",
+                        "NCI = phần tài sản thuần tại ngày mua + phần lãi sau ngày mua − cổ tức đã nhận.",
+                        "Lãi chưa thực hiện nằm ở con bán hàng thì NCI chịu phần tương ứng (TT202 Điều 26 khoản 1).",
+                        "NCI nằm trong vốn chủ sở hữu và có thể âm khi con lỗ lớn (TT202 Điều 21 khoản 1, 2)."
+                    ]
+                },
+                {
+                    "t": "Công ty liên kết: phương pháp vốn chủ",
+                    "y": [
+                        "Không cộng ngang. Khoản đầu tư ghi giá gốc, tăng theo phần lãi, giảm theo cổ tức nhận.",
+                        "LTTM của liên kết nằm trong giá trị đầu tư, không phân bổ (TT202 Điều 62, Điều 65).",
+                        "Lỗ vượt giá trị đầu tư: ghi đến 0 rồi dừng, trừ khi có nghĩa vụ trả thay (TT202 Điều 62 khoản 8)."
+                    ]
+                },
+                {
+                    "t": "Bảng hợp nhất",
+                    "y": [
+                        "Preliminary: cộng ngang số các đơn vị.",
+                        "AJE: bút toán điều chỉnh, mỗi bút toán gắn chỉ mục giấy làm việc (WP).",
+                        "Final = Preliminary + AJE, là số lên báo cáo hợp nhất."
+                    ]
+                },
+                {
+                    "t": "Mang số chốt 2026 sang 2027",
+                    "y": [
+                        "Bảng hợp nhất không có số dư đầu kỳ để kế thừa: mỗi năm bắt đầu lại từ cộng ngang.",
+                        "Ghi lại các điều chỉnh năm trước vào lợi nhuận chưa phân phối (bút toán có chữ a).",
+                        "Ví dụ: LTTM đã phân bổ, lãi chưa thực hiện đầu kỳ, phần lãi liên kết lũy kế, NCI đầu kỳ."
+                    ]
+                },
+                {
+                    "t": "Báo cáo hợp nhất và kiểm tra",
+                    "y": [
+                        "Báo cáo tình hình tài chính, kết quả kinh doanh, lưu chuyển tiền tệ hợp nhất, thuyết minh.",
+                        "Kiểm tra: Nợ = Có trên từng bút toán; tài sản = nguồn vốn; công nợ nội bộ còn 0.",
+                        "Lợi nhuận chia hai phần: thuộc công ty mẹ và thuộc cổ đông không kiểm soát."
+                    ]
+                },
+                {
+                    "t": "Ghi nhớ",
+                    "y": [
+                        "Nhìn tập đoàn như một doanh nghiệp: giao dịch nội bộ không tạo ra lãi hay công nợ.",
+                        "Mọi chênh lệch phải có nguyên nhân, không bù trừ cho khớp.",
+                        "Mỗi năm làm lại từ đầu, nhưng đầu kỳ phải khớp số đã chốt.",
+                        "Học tiếp trên web: bài 1 đến 11 với năm 2026, rồi năm 2027, rồi phần nâng cao."
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "huong-dan",
+            "ten": "Hướng dẫn học trên website",
+            "phu": "Lộ trình các bài và cách dùng các chức năng của website học hợp nhất BCTC.",
+            "slide": [
+                {
+                    "t": "Học trên web này thế nào",
+                    "y": [
+                        "Website học hợp nhất BCTC bằng một tập đoàn mẫu giả lập: công ty mẹ Đại An, 11 công ty con và cháu, 6 công ty liên kết.",
+                        "Học theo hai năm liên tiếp 2026 và 2027 theo TT99, TT202 và VAS 25. Số liệu giả lập, đơn vị triệu VND.",
+                        "Mỗi bài: đọc lý thuyết, xem bảng số, tự làm câu hỏi, đối chiếu WP mẫu."
+                    ]
+                },
+                {
+                    "t": "Lộ trình 4 chặng",
+                    "buoc": [
+                        "Cơ bản 2026, chốt số",
+                        "Cơ bản năm 2027",
+                        "Nâng cao, chuyên đề",
+                        "Tổng hợp"
+                    ],
+                    "y": [
+                        "Bài 1 đến 11 làm với năm 2026 đến khi ra báo cáo hợp nhất, rồi chốt số.",
+                        "Năm 2027 làm lại từ cộng ngang; số đầu kỳ phải khớp số đã chốt.",
+                        "Sau đó học bài 12 đến 33 theo thứ tự."
+                    ]
+                },
+                {
+                    "t": "Danh sách bài",
+                    "bang": {
+                        "cot": [
+                            "Nhóm",
+                            "Bài",
+                            "Nội dung"
+                        ],
+                        "dong": [
+                            [
+                                "Cơ bản",
+                                "1 – 11",
+                                "Tập đoàn mẫu, cộng ngang, đầu tư và LTTM, tồn kho, công nợ, cổ tức, NCI, liên kết, bảng và báo cáo hợp nhất"
+                            ],
+                            [
+                                "Nâng cao: đầu tư và vốn",
+                                "12 – 20",
+                                "Phạm vi, tỷ lệ, Make up và Revert, mua nhiều lần, đổi trạng thái, chuyển giao, sáp nhập"
+                            ],
+                            [
+                                "Nâng cao: giao dịch nội bộ",
+                                "21 – 25",
+                                "Thu chi khác chỉ tiêu, dự phòng, hàng thành TSCĐ, ngân hàng thành viên, công trình"
+                            ],
+                            [
+                                "Chuyên đề",
+                                "26 – 29",
+                                "Ngoại tệ, chuẩn hóa số liệu, khép sổ, thuyết minh"
+                            ],
+                            [
+                                "Tổng hợp",
+                                "30 – 33",
+                                "Thay đổi theo TT99, hợp nhất mở rộng, từ cộng ngang đến hợp nhất, bắt lỗi"
+                            ]
+                        ]
+                    },
+                    "y": [
+                        "Bài 6 Ma trận công nợ là tình huống riêng, không vào số final."
+                    ]
+                },
+                {
+                    "t": "Các bước trong một bài cơ bản",
+                    "buoc": [
+                        "Đọc lý thuyết",
+                        "Xem số và bút toán",
+                        "Làm câu hỏi",
+                        "Trắc nghiệm cuối bài"
+                    ],
+                    "y": [
+                        "Bút toán lấy từ bộ số của năm đang xem; bật, tắt từng bút toán để thấy bảng hợp nhất đổi.",
+                        "Ô câu hỏi: nhập số rồi bấm Kiểm tra; sai thì hiện cách tính.",
+                        "Trả lời đúng hết trắc nghiệm mới mở được bài sau."
+                    ]
+                },
+                {
+                    "t": "Bắt đầu",
+                    "y": [
+                        "Trang đầu: Bắt đầu học hoặc Xem slide.",
+                        "Đăng nhập bằng tài khoản được cấp. Tiến độ, câu trả lời và ghi chú lưu theo tài khoản, học tiếp được trên máy khác.",
+                        "Chưa đăng nhập được thì tiến độ chỉ lưu trên trình duyệt đang dùng."
+                    ]
+                },
+                {
+                    "t": "Thanh trên và danh sách bài",
+                    "y": [
+                        "Nút 2026, 2027 chọn năm đang xem. Năm 2027 mở sau khi chốt số 2026.",
+                        "Cột trái: tiến độ, danh sách bài theo nhóm; bài có ổ khóa là chưa mở, dấu tích là đã học.",
+                        "Trên điện thoại: bấm tên bài ở thanh trên để mở danh sách."
+                    ]
+                },
+                {
+                    "t": "Mỗi năm làm riêng",
+                    "y": [
+                        "Câu trả lời nhập ở năm 2026 chỉ lưu cho năm 2026; sang 2027 ô trống, phải tính lại theo số 2027.",
+                        "Bút toán năm 2027 có thêm bút toán cuốn chiếu 'các năm trước' ghi qua 421.",
+                        "Hộp 'Vế 421 nằm ở đâu?' ở các bài LTTM, tồn kho, NCI, liên kết giải thích chỗ này."
+                    ]
+                },
+                {
+                    "t": "Chốt số 2026",
+                    "y": [
+                        "Cuối bài 11 Báo cáo hợp nhất có nút Chốt số 2026 và sang năm 2027.",
+                        "Chốt xong, báo cáo năm 2026 là số so sánh của năm 2027.",
+                        "Bài 1 đến 11 năm 2027 mở lại từ đầu để học tiếp."
+                    ]
+                },
+                {
+                    "t": "Công cụ trong bài",
+                    "bang": {
+                        "cot": [
+                            "Nút",
+                            "Dùng để"
+                        ],
+                        "dong": [
+                            [
+                                "📌 Ghim",
+                                "Ghim một bảng lên trên để vừa xem vừa làm; kéo chuột để xem bảng nhiều cột; Bỏ ghim để tắt"
+                            ],
+                            [
+                                "📝 Ghi chú phần này",
+                                "Ghi chú riêng cho từng phần, lưu cùng tiến độ"
+                            ],
+                            [
+                                "Ẩn ghi chú",
+                                "Ẩn, hiện toàn bộ ghi chú"
+                            ],
+                            [
+                                "Slide bài này",
+                                "Mở bộ slide tóm tắt của bài"
+                            ],
+                            [
+                                "Chọn từng bút toán",
+                                "Bật, tắt bút toán để xem ảnh hưởng"
+                            ],
+                            [
+                                "Xóa tiến độ đã lưu",
+                                "Học lại từ đầu (không hoàn tác được)"
+                            ]
+                        ]
+                    }
+                },
+                {
+                    "t": "Hồ sơ làm việc (WP) mẫu",
+                    "y": [
+                        "Mỗi bút toán ghi mã WP, ví dụ 23700.T03. Bấm để xem nhanh hoặc tải file Excel.",
+                        "WP năm 2026 và 2027 là hai bộ riêng; bấm danh mục WP để xem toàn bộ.",
+                        "Ô nền vàng là ô nhập; số mẫu lấy từ bộ số giả lập."
+                    ]
+                },
+                {
+                    "t": "File Excel luyện tập",
+                    "y": [
+                        "Phần cơ bản: tự ghi bút toán năm 2026, 2027 ở sheet BT, bảng hợp nhất tự cộng ở sheet Tu lam; so với sheet Dap an.",
+                        "Phần hợp nhất: tình huống, năm đầu áp dụng TT99, đổi mã TT99.",
+                        "Link tải nằm trong bài tương ứng."
+                    ]
+                },
+                {
+                    "t": "Cách học hiệu quả",
+                    "y": [
+                        "Học đúng thứ tự: năm 2026 hết bài 11 rồi mới sang 2027.",
+                        "Tự tính trước khi bấm Kiểm tra; sai thì đọc cách tính rồi làm lại.",
+                        "Đối chiếu số trên web với WP mẫu và file Excel; cuối cùng làm bài 33 Bắt lỗi bảng hợp nhất."
+                    ]
+                }
+            ]
+        }
+    ]
 }
