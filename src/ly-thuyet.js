@@ -318,15 +318,6 @@ const LY_THUYET = {
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 11 khoản 6, Điều 21, Điều 33.',
   },
-  'Lưu chuyển tiền tệ hợp nhất': {
-    y: 'Báo cáo lưu chuyển tiền tệ hợp nhất chỉ phản ánh dòng tiền giữa tập đoàn với bên ngoài.',
-    n: [
-      'Cộng từng chỉ tiêu dòng tiền của mẹ và các con, rồi loại phần thu, chi giữa các đơn vị trong tập đoàn.',
-      'Cổ tức trả cho cổ đông không kiểm soát vẫn là dòng tiền ra; cổ tức nhận từ liên kết vẫn là dòng tiền vào.',
-      'Mua hoặc bán công ty con trong kỳ được trình bày thành một dòng riêng trong hoạt động đầu tư, trừ đi tiền của công ty con đó.',
-    ],
-    c: 'VAS 24 đoạn 16, 26, 27, 28; Thông tư 202/2014/TT-BTC Điều 68 đến Điều 76.',
-  },
   'Thuyết minh và bên liên quan': {
     y: 'Thuyết minh hợp nhất cho biết những điều con số không tự nói được, trong đó có giao dịch với bên liên quan.',
     n: [
@@ -372,112 +363,6 @@ const LY_THUYET = {
       'Kiểm tra biến động vốn chủ và phần của cổ đông không kiểm soát.',
     ],
     c: 'Thông tư 202/2014/TT-BTC Điều 11 khoản 6, Điều 12, Điều 21.',
-  },
-  'Giá trị hợp lý khác ghi sổ': {
-    y: 'LTTM và phần của cổ đông không kiểm soát tính trên giá trị hợp lý tài sản thuần của con tại ngày mua, không phải số trên sổ của con.',
-    n: [
-      'Chênh lệch giữa giá trị hợp lý và giá trị ghi sổ ghi thẳng vào tài sản trong bút toán loại trừ đầu tư.',
-      'Cổ đông không kiểm soát được phần chênh lệch theo tỷ lệ của mình.',
-      'Các năm sau khấu hao thêm phần chênh lệch, và phần lãi của cổ đông không kiểm soát tính trên lợi nhuận đã trừ khấu hao thêm.',
-    ],
-    b: [
-      'Loại trừ đầu tư: Nợ 4111, Nợ 421, Nợ 211 – Phần chênh lệch giá trị hợp lý, Nợ 279 / Có 221, Có 429',
-      'Khấu hao thêm: Nợ 642 / Có 214',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 14, 16, 19; Phụ lục 3 Ví dụ 4.',
-  },
-  'Cổ tức trước ngày mua': {
-    y: 'Cổ tức con chia từ lợi nhuận có trước ngày mua không phải thu nhập của mẹ, mà ghi giảm giá gốc khoản đầu tư.',
-    n: [
-      'Mẹ đã trả tiền cho phần lợi nhuận đó khi mua, nên nhận lại là thu hồi vốn đầu tư.',
-      'Giá phí và phần tài sản thuần của mẹ tại ngày mua cùng giảm, nên LTTM không đổi.',
-      'Cổ tức từ lợi nhuận sau ngày mua mới là thu nhập của mẹ và được loại như cổ tức nội bộ.',
-    ],
-    b: [
-      'Mẹ đã ghi nhầm vào thu nhập: Nợ 515 / Có 221',
-    ],
-    c: 'Thông tư 99/2025/TT-BTC Phụ lục II, tài khoản 221; Thông tư 202/2014/TT-BTC Điều 30 khoản 1; Phụ lục 3 Ví dụ 4.2.',
-  },
-  'Bán TSCĐ cũ trong nội bộ': {
-    y: 'Khi bán TSCĐ trong nội bộ, tập đoàn giữ nguyên nguyên giá và hao mòn cũ; lãi bán chỉ được thực hiện dần qua khấu hao.',
-    n: [
-      'Loại thu nhập khác và chi phí khác của bên bán, đưa nguyên giá và hao mòn về số trước khi bán.',
-      'Mỗi năm giảm khấu hao của bên mua đúng bằng lãi bị loại chia cho thời gian khấu hao còn lại.',
-      'Ghi thuế hoãn lại cho lãi bị loại, rồi giảm dần theo phần khấu hao được điều chỉnh.',
-      'Các năm sau ghi lại phần của năm trước qua lợi nhuận chưa phân phối.',
-    ],
-    b: [
-      'Loại lãi bán: Nợ 211, Nợ 711 / Có 811, Có 214',
-      'Giảm khấu hao: Nợ 214 / Có 642',
-      'Thuế hoãn lại: Nợ 243 / Có 821',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 27; Phụ lục 3 Ví dụ 9.',
-  },
-  'Giao dịch với liên kết': {
-    y: 'Với công ty liên kết, chỉ loại phần lãi chưa thực hiện tương ứng với tỷ lệ của nhà đầu tư, không loại toàn bộ như công ty con.',
-    n: [
-      'Lãi chưa thực hiện = lãi của giao dịch × phần hàng chưa bán ra ngoài × tỷ lệ của nhà đầu tư.',
-      'Bán xuôi: giảm doanh thu và giá vốn của nhà đầu tư, phần lãi ghi vào doanh thu chưa thực hiện, kèm thuế hoãn lại.',
-      'Bán ngược: giảm phần lãi liên kết và giá trị khoản đầu tư.',
-      'Công nợ với công ty liên kết không bù trừ (VAS 21 đoạn 25).',
-    ],
-    b: [
-      'Bán xuôi: Nợ 511 / Có 632, Có 3387 – Doanh thu chưa thực hiện',
-      'Bán ngược: Nợ LK – Phần lãi liên kết / Có 222',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 67; Phụ lục 3 Ví dụ 22.',
-  },
-  'Cổ phiếu quỹ ở con và liên kết': {
-    y: 'Khi con hoặc liên kết mua cổ phiếu quỹ, tỷ lệ của mẹ tăng dù mẹ không mua thêm, và liên kết có thể thành công ty con.',
-    n: [
-      'Cổ phiếu quỹ không có quyền biểu quyết, nên tỷ lệ tính trên số cổ phiếu đang lưu hành.',
-      'Con mua cổ phiếu quỹ từ cổ đông không kiểm soát: giảm NCI theo số tiền trả, phần chênh lệch với phần tài sản thuần ghi vào lợi nhuận chưa phân phối.',
-      'Liên kết thành con: đánh giá lại khoản đầu tư cũ theo giá trị hợp lý, chênh lệch so với giá trị theo vốn chủ vào doanh thu tài chính, rồi tính LTTM.',
-      'Phần chênh lệch giữa giá trị theo vốn chủ và giá gốc của khoản đầu tư cũ ghi thẳng vào các chỉ tiêu vốn chủ sở hữu (TT202 Điều 15 khoản 1 điểm b).',
-    ],
-    b: [
-      'Con mua cổ phiếu quỹ: Nợ 429 / Có 419',
-      'Phần của mẹ giảm: Nợ 421 / Có 429',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 17; Phụ lục 3 Ví dụ 3.',
-  },
-  'Cổ phiếu ưu đãi và NCI': {
-    y: 'Khi con có cổ phiếu ưu đãi phân loại là vốn chủ, phần của cổ đông không kiểm soát phải tính riêng cho từng loại cổ phiếu.',
-    n: [
-      'Phần ưu đãi của NCI gồm mệnh giá cổ phiếu ưu đãi họ giữ và cổ tức ưu đãi tương ứng.',
-      'Thặng dư và lợi nhuận giữ lại chia theo tỷ lệ cổ phiếu phổ thông.',
-      'Cổ tức ưu đãi trừ trước, phần lợi nhuận còn lại mới chia cho cổ phiếu phổ thông.',
-      'Cổ phiếu ưu đãi phân loại là nợ phải trả thì cổ tức là chi phí tài chính, không tách vào NCI.',
-    ],
-    b: [
-      'Tách NCI đầu kỳ: Nợ 4111, Nợ 4112, Nợ 421 / Có 429',
-      'Cổ tức trả cho NCI: Nợ 429 / Có 421',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 9 khoản 4, Điều 23, Điều 24; Phụ lục 3 Ví dụ 7.',
-  },
-  'Công ty con cấp 2': {
-    y: 'Ở công ty con cấp 2, NCI gồm phần trực tiếp và phần gián tiếp qua cấp 1; LTTM trên hợp nhất chỉ là phần của tập đoàn.',
-    n: [
-      'Tỷ lệ của tập đoàn tại cấp 2 = tỷ lệ của mẹ tại cấp 1 × tỷ lệ của cấp 1 tại cấp 2.',
-      'LTTM do cấp 1 mua cấp 2 phải bỏ phần thuộc NCI ở cấp 1.',
-      'Cổ tức cấp 2 trả lên cấp 1 bị loại thì phần lãi của NCI ở cấp 1 cũng phải tính lại.',
-      'Lãi chưa thực hiện do cấp 2 bán thì NCI chịu theo tỷ lệ NCI tại cấp 2.',
-    ],
-    b: [
-      'Bỏ phần LTTM của NCI cấp 1: Nợ 429 / Có 279',
-      'Tính lại NCI cấp 1 sau khi loại cổ tức cấp 2: Nợ 429 / Có NCI – Lãi của NCI',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 44, 45; Phụ lục 3 Ví dụ 16.',
-  },
-  'Lưu chuyển tiền khi mua, bán con': {
-    y: 'Mua, bán công ty con trên lưu chuyển tiền tệ hợp nhất chỉ ghi phần trả hoặc thu bằng tiền, sau khi trừ tiền của chính công ty con đó.',
-    n: [
-      'Phần thanh toán bằng cổ phiếu, trái phiếu, tài sản phi tiền tệ không phải dòng tiền.',
-      'Tiền thu thanh lý thuần = tiền thu − tiền của công ty con bị bán; tiền chi mua thuần = tiền trả − tiền của công ty con được mua.',
-      'Khi lập theo biến động, loại tài sản và nợ của công ty con mua, bán trong kỳ khỏi số đầu kỳ trước khi tính.',
-      'Bán công ty con không tạo ra tiền thu thanh lý TSCĐ.',
-    ],
-    c: 'Thông tư 202/2014/TT-BTC Điều 70 đến Điều 74; Phụ lục 3 Ví dụ 23.',
   },
 };
 // v52 2026-12-03 (Ngo Ba Hung): them 6 muc cuoi (Phu luc 3 TT202). Khong de chu thich trong LY_THUYET vi build.py doc bang ast.literal_eval

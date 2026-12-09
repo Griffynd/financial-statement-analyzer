@@ -4,6 +4,9 @@ Từ v38, mỗi phiên bản là một git tag (`v38`, `v39`, ...). Bài học s
 
 | Bản | Ngày | Thay đổi |
 |---|---|---|
+| v111 | 2026-12-09 | Bỏ nhóm 8 bài theo Phụ lục 3 TT202 (bài 34 đến 41), cùng lý thuyết, trắc nghiệm, lời dẫn của các bài; còn 33 bài. Tiến độ của các bài này bị bỏ khỏi bản lưu. |
+| v110 | 2026-12-09 | Bài Bắt lỗi bảng hợp nhất: bỏ tình huống và nguyên nhân về BCC, vì đã không còn bài BCC. Bảng đổi tài khoản TT99 ghi 2281 không có bài riêng. |
+| v109 | 2026-12-09 | Bỏ bài Lưu chuyển tiền tệ hợp nhất (bài 29 cũ, chuyên đề), cùng lý thuyết và câu trắc nghiệm của bài; còn 41 bài. Tiến độ và ghi chú đã lưu tự dời số bài. Bài Lưu chuyển tiền khi mua, bán con giữ nguyên, liên kết đầu bài trỏ về Báo cáo hợp nhất. |
 | v108 | 2026-12-09 | Câu trả lời (ô nhập số, trắc nghiệm, ma trận công nợ, chọn nguyên nhân, ô tự đổi số) lưu riêng theo năm đang xem; nhập ở năm 2026 không còn hiện và báo sai ở năm 2027. Dữ liệu đã lưu trước đây được gán cho năm 2026, riêng câu trắc nghiệm giữ cho cả hai năm. |
 | v107 | 2026-12-09 | Bài Đầu tư và LTTM, Hàng tồn kho nội bộ, Cổ đông không kiểm soát, Công ty liên kết: thêm hộp "Vế 421 nằm ở đâu?" theo năm. Năm 2026 giải thích bút toán vào tài khoản kết quả kinh doanh đi vào 421 qua lợi nhuận năm nay; năm 2027 đối chiếu bút toán các năm trước ghi thẳng 421. |
 | v106 | 2026-12-09 | Chuyển toàn bộ sang TT99: bộ số đổi thành năm 2026, 2027 (ngày mua 31/12/2025, số tiền giữ nguyên). Bảng cân đối kế toán đổi tên thành Báo cáo tình hình tài chính; LTTM mã 279. TT200 chỉ còn ở bài Thay đổi theo TT99 để đối chiếu. WP sinh lại cho năm 2026 (`wp/2026/`) và 2027. File Excel luyện tập đổi năm, sheet và mã. Slide sinh lại. Tiến độ cũ theo năm 2024, 2025 tự chuyển sang 2026, 2027. |
